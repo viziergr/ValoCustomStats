@@ -68,6 +68,7 @@ $form = [
 
 $result = null;
 $errorMessage = null;
+$downloadPayload = null;
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     $form['method'] = strtoupper(trim((string) ($_POST['method'] ?? 'GET')));
@@ -149,8 +150,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             'headers' => trim($responseHeadersRaw),
             'body' => json_last_error() === JSON_ERROR_NONE ? $decodedBody : $responseBodyRaw,
         ];
+        $downloadPayload = json_encode($result, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES);
     } catch (Throwable $exception) {
         $errorMessage = $exception->getMessage();
+        $downloadPayload = $errorMessage;
     }
 }
 ?>
@@ -240,6 +243,30 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             font-weight: 700;
         }
 
+        .result-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
+
+        .result-actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .secondary-button {
+            background: #6d5b4c;
+        }
+
+        .toolbar {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
         pre {
             white-space: pre-wrap;
             word-break: break-word;
@@ -281,10 +308,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         <section class="panel">
             <h2>Test d'appel API</h2>
             <form method="post">
+                <div class="toolbar">
+                    <button type="button" id="quick-cast-button" class="secondary-button">Quick Cast</button>
+                </div>
                 <div class="grid">
                     <label>
                         Methode
-                        <select name="method">
+                        <select name="method" id="request-method">
                             <?php foreach (['GET', 'POST', 'PUT', 'PATCH', 'DELETE'] as $method): ?>
                                 <option value="<?= $method ?>" <?= $form['method'] === $method ? 'selected' : '' ?>><?= $method ?></option>
                             <?php endforeach; ?>
@@ -293,23 +323,23 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
                     <label>
                         Endpoint
-                        <input type="text" name="path" value="<?= htmlspecialchars($form['path'], ENT_QUOTES, 'UTF-8') ?>" required>
+                        <input type="text" name="path" id="request-path" value="<?= htmlspecialchars($form['path'], ENT_QUOTES, 'UTF-8') ?>" required>
                     </label>
                 </div>
 
                 <label>
                     Query params JSON
-                    <textarea name="query"><?= htmlspecialchars($form['query'], ENT_QUOTES, 'UTF-8') ?></textarea>
+                    <textarea name="query" id="request-query"><?= htmlspecialchars($form['query'], ENT_QUOTES, 'UTF-8') ?></textarea>
                 </label>
 
                 <label>
                     Headers supplementaires JSON
-                    <textarea name="headers"><?= htmlspecialchars($form['headers'], ENT_QUOTES, 'UTF-8') ?></textarea>
+                    <textarea name="headers" id="request-headers"><?= htmlspecialchars($form['headers'], ENT_QUOTES, 'UTF-8') ?></textarea>
                 </label>
 
                 <label>
                     Body brut ou JSON
-                    <textarea name="body"><?= htmlspecialchars($form['body'], ENT_QUOTES, 'UTF-8') ?></textarea>
+                    <textarea name="body" id="request-body"><?= htmlspecialchars($form['body'], ENT_QUOTES, 'UTF-8') ?></textarea>
                 </label>
 
                 <button type="submit">Envoyer la requete</button>
@@ -317,7 +347,19 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         </section>
 
         <section class="panel">
-            <h2>Resultat</h2>
+            <div class="result-header">
+                <h2>Resultat</h2>
+                <div class="result-actions">
+                    <button
+                        type="button"
+                        id="download-output"
+                        class="secondary-button"
+                        <?= $downloadPayload === null ? 'disabled' : '' ?>
+                    >
+                        Telecharger la sortie
+                    </button>
+                </div>
+            </div>
             <?php if ($errorMessage !== null): ?>
                 <p class="error"><?= htmlspecialchars($errorMessage, ENT_QUOTES, 'UTF-8') ?></p>
             <?php elseif ($result !== null): ?>
@@ -332,5 +374,56 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             <?php endif; ?>
         </section>
     </main>
+    <script>
+        (function () {
+            const quickCastButton = document.getElementById('quick-cast-button');
+            const form = document.querySelector('form[method="post"]');
+            const methodField = document.getElementById('request-method');
+            const pathField = document.getElementById('request-path');
+            const queryField = document.getElementById('request-query');
+            const headersField = document.getElementById('request-headers');
+            const bodyField = document.getElementById('request-body');
+
+            if (quickCastButton && form && methodField && pathField && queryField && headersField && bodyField) {
+                quickCastButton.addEventListener('click', function () {
+                    methodField.value = 'GET';
+                    pathField.value = '/valorant/v4/by-puuid/matches/eu/pc/c6057bc6-3cdb-5df5-81f5-6cc859ec670d';
+                    queryField.value = '{}';
+                    headersField.value = '{}';
+                    bodyField.value = '';
+                    form.submit();
+                });
+            }
+        })();
+
+        (function () {
+            const button = document.getElementById('download-output');
+            if (!button) {
+                return;
+            }
+
+            const payload = <?= json_encode($downloadPayload, JSON_UNESCAPED_SLASHES) ?>;
+            if (!payload) {
+                return;
+            }
+
+            button.addEventListener('click', function () {
+                const extension = payload.trim().startsWith('{') || payload.trim().startsWith('[') ? 'json' : 'txt';
+                const blob = new Blob([payload], {
+                    type: extension === 'json' ? 'application/json;charset=utf-8' : 'text/plain;charset=utf-8'
+                });
+                const url = URL.createObjectURL(blob);
+                const link = document.createElement('a');
+                const timestamp = new Date().toISOString().replace(/[:.]/g, '-');
+
+                link.href = url;
+                link.download = 'valo-api-output-' + timestamp + '.' + extension;
+                document.body.appendChild(link);
+                link.click();
+                document.body.removeChild(link);
+                URL.revokeObjectURL(url);
+            });
+        })();
+    </script>
 </body>
 </html>
