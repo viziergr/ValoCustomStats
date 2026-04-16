@@ -1,0 +1,107 @@
+Joueurs clusterises: 14
+
+Clusters regionaux
+
+Fort contre Ameriques | Cluster 0 (2 joueurs)
+  Ce groupe performe nettement mieux contre les compositions ennemies dominees par Ameriques que contre Oceanie.
+  Meilleure region: Ameriques (66.67%) | Plus difficile: Oceanie (0.00%)
+  Joueurs: Ben1ØLaden#Pog, autostopom#al7qp
+  Regions:
+    Afrique: win_rate=0.00% score=0.0
+    Ameriques: win_rate=66.67% score=5781.0
+    Asie de l'Est: win_rate=0.00% score=4133.3
+    Asie du Sud: win_rate=0.00% score=0.0
+    Asie du Sud-Est: win_rate=0.00% score=2037.0
+    Europe: win_rate=50.00% score=5774.9
+    Inconnu: win_rate=0.00% score=4282.5
+    Moyen-Orient: win_rate=0.00% score=2037.0
+    Oceanie: win_rate=0.00% score=0.0
+
+Fort contre Oceanie | Cluster 1 (6 joueurs)
+  Ce groupe performe nettement mieux contre les compositions ennemies dominees par Oceanie que contre Moyen-Orient.
+  Meilleure region: Oceanie (81.67%) | Plus difficile: Moyen-Orient (31.03%)
+  Joueurs: Lagia#0102, demooo#0000, Hallux goûtu#MIAM, Kaisen#9999, 3ceraptor#EUW, Natew#EUW
+  Regions:
+    Afrique: win_rate=53.41% score=4381.4
+    Ameriques: win_rate=51.50% score=4324.8
+    Asie de l'Est: win_rate=50.01% score=4436.7
+    Asie du Sud: win_rate=33.33% score=3739.1
+    Asie du Sud-Est: win_rate=58.19% score=3827.5
+    Europe: win_rate=49.45% score=4400.3
+    Inconnu: win_rate=62.98% score=4309.3
+    Moyen-Orient: win_rate=31.03% score=3931.9
+    Oceanie: win_rate=81.67% score=4493.2
+
+Fort contre Inconnu | Cluster 2 (4 joueurs)
+  Ce groupe performe nettement mieux contre les compositions ennemies dominees par Inconnu que contre Oceanie.
+  Meilleure region: Inconnu (89.44%) | Plus difficile: Oceanie (20.83%)
+  Joueurs: Lox#728, myo#mezzo, Xern0#EUW, Gabriel#sau6
+  Regions:
+    Afrique: win_rate=36.67% score=3842.0
+    Ameriques: win_rate=60.99% score=2882.9
+    Asie de l'Est: win_rate=71.08% score=4146.6
+    Asie du Sud: win_rate=33.33% score=1626.0
+    Asie du Sud-Est: win_rate=42.50% score=4027.7
+    Europe: win_rate=42.50% score=3663.3
+    Inconnu: win_rate=89.44% score=4134.3
+    Moyen-Orient: win_rate=64.29% score=3646.0
+    Oceanie: win_rate=20.83% score=4704.7
+
+Fort contre Afrique | Cluster 3 (2 joueurs)
+  Ce groupe performe nettement mieux contre les compositions ennemies dominees par Afrique que contre Asie du Sud-Est.
+  Meilleure region: Afrique (66.67%) | Plus difficile: Asie du Sud-Est (0.00%)
+  Joueurs: Ang3lFall#003, caca prime#prout
+  Regions:
+    Afrique: win_rate=66.67% score=1869.0
+    Ameriques: win_rate=58.93% score=1775.4
+    Asie de l'Est: win_rate=50.00% score=1928.7
+    Asie du Sud: win_rate=0.00% score=1088.0
+    Asie du Sud-Est: win_rate=0.00% score=1424.6
+    Europe: win_rate=56.67% score=1795.9
+    Inconnu: win_rate=56.82% score=1751.6
+    Moyen-Orient: win_rate=12.50% score=1562.0
+    Oceanie: win_rate=50.00% score=2299.5
+
+Joueurs
+
+Lox#728 | matchs=83 | cluster=2 | agents=Jett x15, Breach x11, Skye x9, Sova x8
+  Mieux contre Inconnu: 80.00% | Plus dur contre Asie du Sud: 33.33%
+
+Lagia#0102 | matchs=59 | cluster=1 | agents=Omen x53, Reyna x2, Neon x1, Viper x1
+  Mieux contre Oceanie: 80.00% | Plus dur contre Asie du Sud: 0.00%
+
+demooo#0000 | matchs=58 | cluster=1 | agents=Jett x33, Miks x7, Iso x5, Chamber x4
+  Mieux contre Oceanie: 100.00% | Plus dur contre Asie du Sud: 33.33%
+
+Hallux goûtu#MIAM | matchs=53 | cluster=1 | agents=Cypher x36, Deadlock x8, Killjoy x3, Gekko x3
+  Mieux contre Inconnu: 78.57% | Plus dur contre Asie du Sud: 0.00%
+
+Ang3lFall#003 | matchs=48 | cluster=3 | agents=Tejo x16, KAY/O x8, Fade x6, Deadlock x5
+  Mieux contre Afrique: 66.67% | Plus dur contre Asie du Sud-Est: 0.00%
+
+Kaisen#9999 | matchs=47 | cluster=1 | agents=Skye x36, Clove x5, Reyna x2, Breach x1
+  Mieux contre Oceanie: 100.00% | Plus dur contre Moyen-Orient: 20.00%
+
+myo#mezzo | matchs=40 | cluster=2 | agents=Skye x3, Waylay x3, Chamber x3, Fade x3
+  Mieux contre Inconnu: 77.78% | Plus dur contre Oceanie: 33.33%
+
+3ceraptor#EUW | matchs=34 | cluster=1 | agents=Sage x20, Neon x6, Killjoy x3, Reyna x2
+  Mieux contre Oceanie: 100.00% | Plus dur contre Moyen-Orient: 33.33%
+
+Xern0#EUW | matchs=28 | cluster=2 | agents=Omen x6, Phoenix x5, Brimstone x4, Miks x3
+  Mieux contre Inconnu: 100.00% | Plus dur contre Oceanie: 0.00%
+
+Natew#EUW | matchs=25 | cluster=1 | agents=Raze x16, Chamber x2, Sage x2, Gekko x1
+  Mieux contre Asie du Sud: 100.00% | Plus dur contre Moyen-Orient: 0.00%
+
+Ben1ØLaden#Pog | matchs=6 | cluster=0 | agents=Jett x2, Reyna x1, Skye x1, Astra x1
+  Mieux contre Europe: 50.00% | Plus dur contre Moyen-Orient: 0.00%
+
+autostopom#al7qp | matchs=6 | cluster=0 | agents=Jett x5, Omen x1
+  Mieux contre Ameriques: 100.00% | Plus dur contre Europe: 50.00%
+
+Gabriel#sau6 | matchs=5 | cluster=2 | agents=Jett x1, Neon x1, Raze x1, Yoru x1
+  Mieux contre Ameriques: 100.00% | Plus dur contre Oceanie: 0.00%
+
+caca prime#prout | matchs=5 | cluster=3 | agents=Miks x1, Veto x1, Breach x1, Fade x1
+  Mieux contre Ameriques: 75.00% | Plus dur contre Moyen-Orient: 0.00%

@@ -1,0 +1,2711 @@
+{
+  "player_count": 14,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "size": 2,
+      "players": [
+        "Ben1ØLaden#Pog",
+        "autostopom#al7qp"
+      ],
+      "region_means": {
+        "Afrique": {
+          "avg_win_rate": 0.0,
+          "avg_score": 0.0
+        },
+        "Ameriques": {
+          "avg_win_rate": 0.6666666666666666,
+          "avg_score": 5781.0
+        },
+        "Asie de l'Est": {
+          "avg_win_rate": 0.0,
+          "avg_score": 4133.333333333333
+        },
+        "Asie du Sud": {
+          "avg_win_rate": 0.0,
+          "avg_score": 0.0
+        },
+        "Asie du Sud-Est": {
+          "avg_win_rate": 0.0,
+          "avg_score": 2037.0
+        },
+        "Europe": {
+          "avg_win_rate": 0.5,
+          "avg_score": 5774.875
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.0,
+          "avg_score": 4282.5
+        },
+        "Moyen-Orient": {
+          "avg_win_rate": 0.0,
+          "avg_score": 2037.0
+        },
+        "Oceanie": {
+          "avg_win_rate": 0.0,
+          "avg_score": 0.0
+        }
+      },
+      "best_region": "Ameriques",
+      "best_region_win_rate": 0.6666666666666666,
+      "worst_region": "Oceanie",
+      "worst_region_win_rate": 0.0,
+      "label": "Fort contre Ameriques",
+      "description": "Ce groupe performe nettement mieux contre les compositions ennemies dominees par Ameriques que contre Oceanie."
+    },
+    {
+      "cluster_id": 1,
+      "size": 6,
+      "players": [
+        "Lagia#0102",
+        "demooo#0000",
+        "Hallux goûtu#MIAM",
+        "Kaisen#9999",
+        "3ceraptor#EUW",
+        "Natew#EUW"
+      ],
+      "region_means": {
+        "Afrique": {
+          "avg_win_rate": 0.5341269841269841,
+          "avg_score": 4381.373809523809
+        },
+        "Ameriques": {
+          "avg_win_rate": 0.5149689992956247,
+          "avg_score": 4324.806938618084
+        },
+        "Asie de l'Est": {
+          "avg_win_rate": 0.5000517598343686,
+          "avg_score": 4436.7253364389235
+        },
+        "Asie du Sud": {
+          "avg_win_rate": 0.3333333333333333,
+          "avg_score": 3739.1388888888887
+        },
+        "Asie du Sud-Est": {
+          "avg_win_rate": 0.5819444444444445,
+          "avg_score": 3827.4847222222215
+        },
+        "Europe": {
+          "avg_win_rate": 0.49451933551198257,
+          "avg_score": 4400.314362550575
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.6297619047619047,
+          "avg_score": 4309.259027777778
+        },
+        "Moyen-Orient": {
+          "avg_win_rate": 0.31031746031746027,
+          "avg_score": 3931.9365079365084
+        },
+        "Oceanie": {
+          "avg_win_rate": 0.8166666666666668,
+          "avg_score": 4493.249999999999
+        }
+      },
+      "best_region": "Oceanie",
+      "best_region_win_rate": 0.8166666666666668,
+      "worst_region": "Moyen-Orient",
+      "worst_region_win_rate": 0.31031746031746027,
+      "label": "Fort contre Oceanie",
+      "description": "Ce groupe performe nettement mieux contre les compositions ennemies dominees par Oceanie que contre Moyen-Orient."
+    },
+    {
+      "cluster_id": 2,
+      "size": 4,
+      "players": [
+        "Lox#728",
+        "myo#mezzo",
+        "Xern0#EUW",
+        "Gabriel#sau6"
+      ],
+      "region_means": {
+        "Afrique": {
+          "avg_win_rate": 0.3666666666666667,
+          "avg_score": 3842.0333333333333
+        },
+        "Ameriques": {
+          "avg_win_rate": 0.6098856209150327,
+          "avg_score": 2882.910539215686
+        },
+        "Asie de l'Est": {
+          "avg_win_rate": 0.7107657967032968,
+          "avg_score": 4146.6320398351645
+        },
+        "Asie du Sud": {
+          "avg_win_rate": 0.3333333333333333,
+          "avg_score": 1626.0
+        },
+        "Asie du Sud-Est": {
+          "avg_win_rate": 0.425,
+          "avg_score": 4027.6833333333334
+        },
+        "Europe": {
+          "avg_win_rate": 0.425,
+          "avg_score": 3663.2947916666662
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.8944444444444445,
+          "avg_score": 4134.2522222222215
+        },
+        "Moyen-Orient": {
+          "avg_win_rate": 0.6428571428571429,
+          "avg_score": 3646.047619047619
+        },
+        "Oceanie": {
+          "avg_win_rate": 0.20833333333333331,
+          "avg_score": 4704.666666666666
+        }
+      },
+      "best_region": "Inconnu",
+      "best_region_win_rate": 0.8944444444444445,
+      "worst_region": "Oceanie",
+      "worst_region_win_rate": 0.20833333333333331,
+      "label": "Fort contre Inconnu",
+      "description": "Ce groupe performe nettement mieux contre les compositions ennemies dominees par Inconnu que contre Oceanie."
+    },
+    {
+      "cluster_id": 3,
+      "size": 2,
+      "players": [
+        "Ang3lFall#003",
+        "caca prime#prout"
+      ],
+      "region_means": {
+        "Afrique": {
+          "avg_win_rate": 0.6666666666666666,
+          "avg_score": 1869.0
+        },
+        "Ameriques": {
+          "avg_win_rate": 0.5892857142857143,
+          "avg_score": 1775.4345238095239
+        },
+        "Asie de l'Est": {
+          "avg_win_rate": 0.5,
+          "avg_score": 1928.7142857142858
+        },
+        "Asie du Sud": {
+          "avg_win_rate": 0.0,
+          "avg_score": 1088.0
+        },
+        "Asie du Sud-Est": {
+          "avg_win_rate": 0.0,
+          "avg_score": 1424.625
+        },
+        "Europe": {
+          "avg_win_rate": 0.5666666666666667,
+          "avg_score": 1795.9333333333334
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.5681818181818181,
+          "avg_score": 1751.6363636363635
+        },
+        "Moyen-Orient": {
+          "avg_win_rate": 0.125,
+          "avg_score": 1562.0
+        },
+        "Oceanie": {
+          "avg_win_rate": 0.5,
+          "avg_score": 2299.5
+        }
+      },
+      "best_region": "Afrique",
+      "best_region_win_rate": 0.6666666666666666,
+      "worst_region": "Asie du Sud-Est",
+      "worst_region_win_rate": 0.0,
+      "label": "Fort contre Afrique",
+      "description": "Ce groupe performe nettement mieux contre les compositions ennemies dominees par Afrique que contre Asie du Sud-Est."
+    }
+  ],
+  "players": [
+    {
+      "riot_id": "Lox#728",
+      "match_count": 83,
+      "favorite_agents": [
+        [
+          "Jett",
+          15
+        ],
+        [
+          "Breach",
+          11
+        ],
+        [
+          "Skye",
+          9
+        ],
+        [
+          "Sova",
+          8
+        ],
+        [
+          "Neon",
+          5
+        ],
+        [
+          "Reyna",
+          4
+        ],
+        [
+          "Gekko",
+          3
+        ],
+        [
+          "Harbor",
+          3
+        ],
+        [
+          "Deadlock",
+          2
+        ],
+        [
+          "Brimstone",
+          2
+        ],
+        [
+          "Omen",
+          2
+        ],
+        [
+          "Yoru",
+          2
+        ],
+        [
+          "Killjoy",
+          2
+        ],
+        [
+          "Chamber",
+          2
+        ],
+        [
+          "Raze",
+          2
+        ],
+        [
+          "Phoenix",
+          2
+        ],
+        [
+          "Clove",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Astra",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "Waylay",
+          1
+        ],
+        [
+          "Viper",
+          1
+        ],
+        [
+          "Sage",
+          1
+        ],
+        [
+          "Veto",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 10,
+          "win_rate": 0.5,
+          "avg_score": 3472.9,
+          "avg_kills": 11.6,
+          "avg_deaths": 11.9,
+          "avg_assists": 4.2
+        },
+        "Ameriques": {
+          "match_count": 36,
+          "win_rate": 0.5277777777777778,
+          "avg_score": 3542.9166666666665,
+          "avg_kills": 12.305555555555555,
+          "avg_deaths": 10.972222222222221,
+          "avg_assists": 3.3055555555555554
+        },
+        "Asie de l'Est": {
+          "match_count": 32,
+          "win_rate": 0.65625,
+          "avg_score": 4202.1875,
+          "avg_kills": 14.6875,
+          "avg_deaths": 11.1875,
+          "avg_assists": 3.71875
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 1017.6666666666666,
+          "avg_kills": 3.3333333333333335,
+          "avg_deaths": 7.333333333333333,
+          "avg_assists": 2.6666666666666665
+        },
+        "Asie du Sud-Est": {
+          "match_count": 10,
+          "win_rate": 0.7,
+          "avg_score": 3911.4,
+          "avg_kills": 13.8,
+          "avg_deaths": 11.1,
+          "avg_assists": 3.9
+        },
+        "Europe": {
+          "match_count": 48,
+          "win_rate": 0.4791666666666667,
+          "avg_score": 3846.7083333333335,
+          "avg_kills": 13.166666666666666,
+          "avg_deaths": 12.333333333333334,
+          "avg_assists": 3.9375
+        },
+        "Inconnu": {
+          "match_count": 25,
+          "win_rate": 0.8,
+          "avg_score": 4129.12,
+          "avg_kills": 14.24,
+          "avg_deaths": 11.52,
+          "avg_assists": 4.08
+        },
+        "Moyen-Orient": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 4163.142857142857,
+          "avg_kills": 13.857142857142858,
+          "avg_deaths": 14.142857142857142,
+          "avg_assists": 4.0
+        },
+        "Oceanie": {
+          "match_count": 8,
+          "win_rate": 0.5,
+          "avg_score": 3846.0,
+          "avg_kills": 13.5,
+          "avg_deaths": 11.25,
+          "avg_assists": 3.75
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 20,
+          "win_rate": 0.55,
+          "avg_score": 3242.4,
+          "avg_kills": 11.05,
+          "avg_deaths": 10.15,
+          "avg_assists": 3.0
+        },
+        "Ameriques": {
+          "match_count": 61,
+          "win_rate": 0.5409836065573771,
+          "avg_score": 3477.754098360656,
+          "avg_kills": 12.081967213114755,
+          "avg_deaths": 10.557377049180328,
+          "avg_assists": 3.557377049180328
+        },
+        "Asie de l'Est": {
+          "match_count": 60,
+          "win_rate": 0.6,
+          "avg_score": 3987.3333333333335,
+          "avg_kills": 13.816666666666666,
+          "avg_deaths": 11.483333333333333,
+          "avg_assists": 4.083333333333333
+        },
+        "Asie du Sud": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 966.0,
+          "avg_kills": 3.2857142857142856,
+          "avg_deaths": 6.571428571428571,
+          "avg_assists": 2.4285714285714284
+        },
+        "Asie du Sud-Est": {
+          "match_count": 33,
+          "win_rate": 0.5454545454545454,
+          "avg_score": 3881.151515151515,
+          "avg_kills": 13.454545454545455,
+          "avg_deaths": 10.848484848484848,
+          "avg_assists": 3.6666666666666665
+        },
+        "Europe": {
+          "match_count": 64,
+          "win_rate": 0.453125,
+          "avg_score": 3615.109375,
+          "avg_kills": 12.375,
+          "avg_deaths": 11.796875,
+          "avg_assists": 3.921875
+        },
+        "Inconnu": {
+          "match_count": 55,
+          "win_rate": 0.6363636363636364,
+          "avg_score": 3934.836363636364,
+          "avg_kills": 13.472727272727273,
+          "avg_deaths": 11.381818181818181,
+          "avg_assists": 4.054545454545455
+        },
+        "Moyen-Orient": {
+          "match_count": 13,
+          "win_rate": 0.46153846153846156,
+          "avg_score": 4304.692307692308,
+          "avg_kills": 14.23076923076923,
+          "avg_deaths": 13.307692307692308,
+          "avg_assists": 4.3076923076923075
+        },
+        "Oceanie": {
+          "match_count": 16,
+          "win_rate": 0.625,
+          "avg_score": 4299.8125,
+          "avg_kills": 15.0625,
+          "avg_deaths": 12.125,
+          "avg_assists": 4.75
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 59,
+      "favorite_agents": [
+        [
+          "Omen",
+          53
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Neon",
+          1
+        ],
+        [
+          "Viper",
+          1
+        ],
+        [
+          "Sage",
+          1
+        ],
+        [
+          "Brimstone",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 5,
+          "win_rate": 0.4,
+          "avg_score": 3681.8,
+          "avg_kills": 12.8,
+          "avg_deaths": 16.8,
+          "avg_assists": 6.8
+        },
+        "Ameriques": {
+          "match_count": 24,
+          "win_rate": 0.625,
+          "avg_score": 3835.5,
+          "avg_kills": 13.0,
+          "avg_deaths": 13.041666666666666,
+          "avg_assists": 6.333333333333333
+        },
+        "Asie de l'Est": {
+          "match_count": 20,
+          "win_rate": 0.5,
+          "avg_score": 4161.75,
+          "avg_kills": 14.15,
+          "avg_deaths": 14.85,
+          "avg_assists": 6.8
+        },
+        "Asie du Sud": {
+          "match_count": 2,
+          "win_rate": 0.0,
+          "avg_score": 4031.5,
+          "avg_kills": 13.5,
+          "avg_deaths": 15.5,
+          "avg_assists": 5.5
+        },
+        "Asie du Sud-Est": {
+          "match_count": 8,
+          "win_rate": 0.5,
+          "avg_score": 2969.75,
+          "avg_kills": 10.25,
+          "avg_deaths": 12.375,
+          "avg_assists": 5.625
+        },
+        "Europe": {
+          "match_count": 36,
+          "win_rate": 0.5555555555555556,
+          "avg_score": 3994.3611111111113,
+          "avg_kills": 13.527777777777779,
+          "avg_deaths": 14.63888888888889,
+          "avg_assists": 6.944444444444445
+        },
+        "Inconnu": {
+          "match_count": 16,
+          "win_rate": 0.625,
+          "avg_score": 3813.6875,
+          "avg_kills": 13.125,
+          "avg_deaths": 14.125,
+          "avg_assists": 7.0
+        },
+        "Moyen-Orient": {
+          "match_count": 5,
+          "win_rate": 0.4,
+          "avg_score": 3901.4,
+          "avg_kills": 13.8,
+          "avg_deaths": 14.8,
+          "avg_assists": 7.0
+        },
+        "Oceanie": {
+          "match_count": 5,
+          "win_rate": 0.8,
+          "avg_score": 3330.6,
+          "avg_kills": 10.2,
+          "avg_deaths": 11.0,
+          "avg_assists": 7.6
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 11,
+          "win_rate": 0.36363636363636365,
+          "avg_score": 4412.181818181818,
+          "avg_kills": 15.272727272727273,
+          "avg_deaths": 15.545454545454545,
+          "avg_assists": 5.818181818181818
+        },
+        "Ameriques": {
+          "match_count": 38,
+          "win_rate": 0.5789473684210527,
+          "avg_score": 3922.7105263157896,
+          "avg_kills": 13.421052631578947,
+          "avg_deaths": 13.947368421052632,
+          "avg_assists": 6.447368421052632
+        },
+        "Asie de l'Est": {
+          "match_count": 45,
+          "win_rate": 0.5555555555555556,
+          "avg_score": 4132.844444444445,
+          "avg_kills": 13.911111111111111,
+          "avg_deaths": 15.155555555555555,
+          "avg_assists": 7.4222222222222225
+        },
+        "Asie du Sud": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 4830.25,
+          "avg_kills": 16.5,
+          "avg_deaths": 15.25,
+          "avg_assists": 6.25
+        },
+        "Asie du Sud-Est": {
+          "match_count": 21,
+          "win_rate": 0.6190476190476191,
+          "avg_score": 3892.6190476190477,
+          "avg_kills": 13.333333333333334,
+          "avg_deaths": 14.476190476190476,
+          "avg_assists": 7.0476190476190474
+        },
+        "Europe": {
+          "match_count": 48,
+          "win_rate": 0.5208333333333334,
+          "avg_score": 4036.0625,
+          "avg_kills": 13.770833333333334,
+          "avg_deaths": 14.75,
+          "avg_assists": 6.770833333333333
+        },
+        "Inconnu": {
+          "match_count": 37,
+          "win_rate": 0.6216216216216216,
+          "avg_score": 4164.108108108108,
+          "avg_kills": 14.27027027027027,
+          "avg_deaths": 14.378378378378379,
+          "avg_assists": 7.054054054054054
+        },
+        "Moyen-Orient": {
+          "match_count": 8,
+          "win_rate": 0.5,
+          "avg_score": 3933.25,
+          "avg_kills": 13.75,
+          "avg_deaths": 15.25,
+          "avg_assists": 7.625
+        },
+        "Oceanie": {
+          "match_count": 12,
+          "win_rate": 0.75,
+          "avg_score": 3847.8333333333335,
+          "avg_kills": 12.083333333333334,
+          "avg_deaths": 13.833333333333334,
+          "avg_assists": 9.0
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 58,
+      "favorite_agents": [
+        [
+          "Jett",
+          33
+        ],
+        [
+          "Miks",
+          7
+        ],
+        [
+          "Iso",
+          5
+        ],
+        [
+          "Chamber",
+          4
+        ],
+        [
+          "Raze",
+          2
+        ],
+        [
+          "Waylay",
+          1
+        ],
+        [
+          "Astra",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Deadlock",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 6221.5,
+          "avg_kills": 22.666666666666668,
+          "avg_deaths": 14.0,
+          "avg_assists": 5.166666666666667
+        },
+        "Ameriques": {
+          "match_count": 21,
+          "win_rate": 0.5238095238095238,
+          "avg_score": 5635.190476190476,
+          "avg_kills": 19.571428571428573,
+          "avg_deaths": 13.19047619047619,
+          "avg_assists": 5.428571428571429
+        },
+        "Asie de l'Est": {
+          "match_count": 23,
+          "win_rate": 0.5217391304347826,
+          "avg_score": 6073.391304347826,
+          "avg_kills": 21.304347826086957,
+          "avg_deaths": 13.0,
+          "avg_assists": 5.130434782608695
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 5147.333333333333,
+          "avg_kills": 19.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 1.6666666666666667
+        },
+        "Asie du Sud-Est": {
+          "match_count": 10,
+          "win_rate": 0.6,
+          "avg_score": 4777.3,
+          "avg_kills": 17.3,
+          "avg_deaths": 10.0,
+          "avg_assists": 3.2
+        },
+        "Europe": {
+          "match_count": 36,
+          "win_rate": 0.4722222222222222,
+          "avg_score": 6213.694444444444,
+          "avg_kills": 21.52777777777778,
+          "avg_deaths": 14.75,
+          "avg_assists": 5.166666666666667
+        },
+        "Inconnu": {
+          "match_count": 16,
+          "win_rate": 0.625,
+          "avg_score": 5948.5,
+          "avg_kills": 21.1875,
+          "avg_deaths": 12.25,
+          "avg_assists": 5.125
+        },
+        "Moyen-Orient": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 4920.285714285715,
+          "avg_kills": 17.142857142857142,
+          "avg_deaths": 12.142857142857142,
+          "avg_assists": 6.285714285714286
+        },
+        "Oceanie": {
+          "match_count": 3,
+          "win_rate": 1.0,
+          "avg_score": 6951.666666666667,
+          "avg_kills": 25.333333333333332,
+          "avg_deaths": 9.0,
+          "avg_assists": 3.3333333333333335
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 9,
+          "win_rate": 0.4444444444444444,
+          "avg_score": 5740.0,
+          "avg_kills": 20.333333333333332,
+          "avg_deaths": 13.777777777777779,
+          "avg_assists": 4.222222222222222
+        },
+        "Ameriques": {
+          "match_count": 38,
+          "win_rate": 0.5,
+          "avg_score": 6087.236842105263,
+          "avg_kills": 21.0,
+          "avg_deaths": 13.894736842105264,
+          "avg_assists": 4.815789473684211
+        },
+        "Asie de l'Est": {
+          "match_count": 48,
+          "win_rate": 0.5208333333333334,
+          "avg_score": 6297.0625,
+          "avg_kills": 21.8125,
+          "avg_deaths": 14.604166666666666,
+          "avg_assists": 5.208333333333333
+        },
+        "Asie du Sud": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 5978.75,
+          "avg_kills": 22.0,
+          "avg_deaths": 15.25,
+          "avg_assists": 2.25
+        },
+        "Asie du Sud-Est": {
+          "match_count": 22,
+          "win_rate": 0.5909090909090909,
+          "avg_score": 5746.818181818182,
+          "avg_kills": 20.09090909090909,
+          "avg_deaths": 13.863636363636363,
+          "avg_assists": 4.136363636363637
+        },
+        "Europe": {
+          "match_count": 46,
+          "win_rate": 0.45652173913043476,
+          "avg_score": 6424.521739130435,
+          "avg_kills": 22.130434782608695,
+          "avg_deaths": 15.173913043478262,
+          "avg_assists": 5.1521739130434785
+        },
+        "Inconnu": {
+          "match_count": 36,
+          "win_rate": 0.5833333333333334,
+          "avg_score": 6293.277777777777,
+          "avg_kills": 21.944444444444443,
+          "avg_deaths": 14.083333333333334,
+          "avg_assists": 5.0
+        },
+        "Moyen-Orient": {
+          "match_count": 12,
+          "win_rate": 0.5,
+          "avg_score": 5769.75,
+          "avg_kills": 20.083333333333332,
+          "avg_deaths": 13.833333333333334,
+          "avg_assists": 5.416666666666667
+        },
+        "Oceanie": {
+          "match_count": 8,
+          "win_rate": 0.875,
+          "avg_score": 6996.125,
+          "avg_kills": 24.875,
+          "avg_deaths": 13.625,
+          "avg_assists": 4.5
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 53,
+      "favorite_agents": [
+        [
+          "Cypher",
+          36
+        ],
+        [
+          "Deadlock",
+          8
+        ],
+        [
+          "Killjoy",
+          3
+        ],
+        [
+          "Gekko",
+          3
+        ],
+        [
+          "Brimstone",
+          1
+        ],
+        [
+          "Harbor",
+          1
+        ],
+        [
+          "Phoenix",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 5,
+          "win_rate": 0.4,
+          "avg_score": 3121.8,
+          "avg_kills": 9.8,
+          "avg_deaths": 13.6,
+          "avg_assists": 4.0
+        },
+        "Ameriques": {
+          "match_count": 22,
+          "win_rate": 0.5,
+          "avg_score": 3351.1363636363635,
+          "avg_kills": 11.409090909090908,
+          "avg_deaths": 13.363636363636363,
+          "avg_assists": 4.2272727272727275
+        },
+        "Asie de l'Est": {
+          "match_count": 20,
+          "win_rate": 0.55,
+          "avg_score": 3331.35,
+          "avg_kills": 11.25,
+          "avg_deaths": 13.3,
+          "avg_assists": 4.4
+        },
+        "Asie du Sud": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 2518.0,
+          "avg_kills": 7.0,
+          "avg_deaths": 16.0,
+          "avg_assists": 4.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 8,
+          "win_rate": 0.5,
+          "avg_score": 3289.75,
+          "avg_kills": 11.125,
+          "avg_deaths": 11.875,
+          "avg_assists": 3.625
+        },
+        "Europe": {
+          "match_count": 34,
+          "win_rate": 0.5,
+          "avg_score": 3767.5588235294117,
+          "avg_kills": 12.794117647058824,
+          "avg_deaths": 13.911764705882353,
+          "avg_assists": 4.823529411764706
+        },
+        "Inconnu": {
+          "match_count": 14,
+          "win_rate": 0.7857142857142857,
+          "avg_score": 3461.714285714286,
+          "avg_kills": 12.0,
+          "avg_deaths": 11.714285714285714,
+          "avg_assists": 4.142857142857143
+        },
+        "Moyen-Orient": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 2863.3333333333335,
+          "avg_kills": 9.666666666666666,
+          "avg_deaths": 12.0,
+          "avg_assists": 3.8333333333333335
+        },
+        "Oceanie": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 3567.4,
+          "avg_kills": 12.0,
+          "avg_deaths": 14.8,
+          "avg_assists": 4.8
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 12,
+          "win_rate": 0.4166666666666667,
+          "avg_score": 3527.0,
+          "avg_kills": 11.666666666666666,
+          "avg_deaths": 13.5,
+          "avg_assists": 4.083333333333333
+        },
+        "Ameriques": {
+          "match_count": 35,
+          "win_rate": 0.4857142857142857,
+          "avg_score": 3445.8571428571427,
+          "avg_kills": 11.628571428571428,
+          "avg_deaths": 13.257142857142858,
+          "avg_assists": 4.4
+        },
+        "Asie de l'Est": {
+          "match_count": 39,
+          "win_rate": 0.48717948717948717,
+          "avg_score": 3514.5128205128203,
+          "avg_kills": 11.820512820512821,
+          "avg_deaths": 13.948717948717949,
+          "avg_assists": 4.641025641025641
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 4766.333333333333,
+          "avg_kills": 17.333333333333332,
+          "avg_deaths": 12.0,
+          "avg_assists": 5.666666666666667
+        },
+        "Asie du Sud-Est": {
+          "match_count": 22,
+          "win_rate": 0.6363636363636364,
+          "avg_score": 4069.681818181818,
+          "avg_kills": 14.227272727272727,
+          "avg_deaths": 13.0,
+          "avg_assists": 4.454545454545454
+        },
+        "Europe": {
+          "match_count": 42,
+          "win_rate": 0.4523809523809524,
+          "avg_score": 3680.6428571428573,
+          "avg_kills": 12.571428571428571,
+          "avg_deaths": 14.166666666666666,
+          "avg_assists": 4.5476190476190474
+        },
+        "Inconnu": {
+          "match_count": 33,
+          "win_rate": 0.5757575757575758,
+          "avg_score": 3622.787878787879,
+          "avg_kills": 12.545454545454545,
+          "avg_deaths": 13.030303030303031,
+          "avg_assists": 4.454545454545454
+        },
+        "Moyen-Orient": {
+          "match_count": 10,
+          "win_rate": 0.5,
+          "avg_score": 2947.9,
+          "avg_kills": 9.8,
+          "avg_deaths": 13.7,
+          "avg_assists": 4.3
+        },
+        "Oceanie": {
+          "match_count": 10,
+          "win_rate": 0.7,
+          "avg_score": 4283.0,
+          "avg_kills": 14.7,
+          "avg_deaths": 14.1,
+          "avg_assists": 5.6
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 48,
+      "favorite_agents": [
+        [
+          "Tejo",
+          16
+        ],
+        [
+          "KAY/O",
+          8
+        ],
+        [
+          "Fade",
+          6
+        ],
+        [
+          "Deadlock",
+          5
+        ],
+        [
+          "Sova",
+          4
+        ],
+        [
+          "Breach",
+          2
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Clove",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Killjoy",
+          1
+        ],
+        [
+          "Sage",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 1869.0,
+          "avg_kills": 5.666666666666667,
+          "avg_deaths": 15.333333333333334,
+          "avg_assists": 6.333333333333333
+        },
+        "Ameriques": {
+          "match_count": 21,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 2216.6190476190477,
+          "avg_kills": 7.666666666666667,
+          "avg_deaths": 14.714285714285714,
+          "avg_assists": 4.523809523809524
+        },
+        "Asie de l'Est": {
+          "match_count": 14,
+          "win_rate": 0.5,
+          "avg_score": 2036.4285714285713,
+          "avg_kills": 6.785714285714286,
+          "avg_deaths": 14.428571428571429,
+          "avg_assists": 5.428571428571429
+        },
+        "Asie du Sud": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 1088.0,
+          "avg_kills": 2.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 5.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 4,
+          "win_rate": 0.0,
+          "avg_score": 1707.25,
+          "avg_kills": 5.5,
+          "avg_deaths": 16.0,
+          "avg_assists": 3.25
+        },
+        "Europe": {
+          "match_count": 30,
+          "win_rate": 0.4666666666666667,
+          "avg_score": 2208.5333333333333,
+          "avg_kills": 7.366666666666666,
+          "avg_deaths": 15.166666666666666,
+          "avg_assists": 5.4
+        },
+        "Inconnu": {
+          "match_count": 11,
+          "win_rate": 0.6363636363636364,
+          "avg_score": 1682.2727272727273,
+          "avg_kills": 5.636363636363637,
+          "avg_deaths": 13.0,
+          "avg_assists": 4.909090909090909
+        },
+        "Moyen-Orient": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 1982.0,
+          "avg_kills": 7.5,
+          "avg_deaths": 13.0,
+          "avg_assists": 3.0
+        },
+        "Oceanie": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 2299.5,
+          "avg_kills": 8.0,
+          "avg_deaths": 17.5,
+          "avg_assists": 7.0
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 11,
+          "win_rate": 0.45454545454545453,
+          "avg_score": 2014.0,
+          "avg_kills": 6.2727272727272725,
+          "avg_deaths": 14.181818181818182,
+          "avg_assists": 5.2727272727272725
+        },
+        "Ameriques": {
+          "match_count": 35,
+          "win_rate": 0.5142857142857142,
+          "avg_score": 2212.714285714286,
+          "avg_kills": 7.571428571428571,
+          "avg_deaths": 14.571428571428571,
+          "avg_assists": 4.857142857142857
+        },
+        "Asie de l'Est": {
+          "match_count": 38,
+          "win_rate": 0.47368421052631576,
+          "avg_score": 2182.2368421052633,
+          "avg_kills": 7.394736842105263,
+          "avg_deaths": 14.763157894736842,
+          "avg_assists": 4.868421052631579
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 2235.3333333333335,
+          "avg_kills": 6.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 9.333333333333334
+        },
+        "Asie du Sud-Est": {
+          "match_count": 17,
+          "win_rate": 0.5294117647058824,
+          "avg_score": 2309.235294117647,
+          "avg_kills": 7.823529411764706,
+          "avg_deaths": 15.352941176470589,
+          "avg_assists": 4.882352941176471
+        },
+        "Europe": {
+          "match_count": 38,
+          "win_rate": 0.47368421052631576,
+          "avg_score": 2228.4473684210525,
+          "avg_kills": 7.447368421052632,
+          "avg_deaths": 15.078947368421053,
+          "avg_assists": 5.052631578947368
+        },
+        "Inconnu": {
+          "match_count": 29,
+          "win_rate": 0.5862068965517241,
+          "avg_score": 2151.9310344827586,
+          "avg_kills": 7.413793103448276,
+          "avg_deaths": 13.689655172413794,
+          "avg_assists": 5.068965517241379
+        },
+        "Moyen-Orient": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 2586.4285714285716,
+          "avg_kills": 10.142857142857142,
+          "avg_deaths": 13.428571428571429,
+          "avg_assists": 2.4285714285714284
+        },
+        "Oceanie": {
+          "match_count": 5,
+          "win_rate": 0.8,
+          "avg_score": 2562.2,
+          "avg_kills": 8.4,
+          "avg_deaths": 16.0,
+          "avg_assists": 7.4
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 47,
+      "favorite_agents": [
+        [
+          "Skye",
+          36
+        ],
+        [
+          "Clove",
+          5
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Breach",
+          1
+        ],
+        [
+          "Phoenix",
+          1
+        ],
+        [
+          "Miks",
+          1
+        ],
+        [
+          "Jett",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 5179.142857142857,
+          "avg_kills": 18.428571428571427,
+          "avg_deaths": 14.285714285714286,
+          "avg_assists": 7.428571428571429
+        },
+        "Ameriques": {
+          "match_count": 19,
+          "win_rate": 0.47368421052631576,
+          "avg_score": 4527.263157894737,
+          "avg_kills": 15.421052631578947,
+          "avg_deaths": 14.894736842105264,
+          "avg_assists": 6.7368421052631575
+        },
+        "Asie de l'Est": {
+          "match_count": 16,
+          "win_rate": 0.5,
+          "avg_score": 4834.875,
+          "avg_kills": 16.875,
+          "avg_deaths": 15.75,
+          "avg_assists": 5.9375
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 3667.3333333333335,
+          "avg_kills": 13.0,
+          "avg_deaths": 14.333333333333334,
+          "avg_assists": 5.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 4887.4,
+          "avg_kills": 16.6,
+          "avg_deaths": 13.0,
+          "avg_assists": 8.6
+        },
+        "Europe": {
+          "match_count": 32,
+          "win_rate": 0.46875,
+          "avg_score": 4550.40625,
+          "avg_kills": 15.625,
+          "avg_deaths": 15.21875,
+          "avg_assists": 6.5
+        },
+        "Inconnu": {
+          "match_count": 14,
+          "win_rate": 0.6428571428571429,
+          "avg_score": 4807.285714285715,
+          "avg_kills": 16.857142857142858,
+          "avg_deaths": 14.0,
+          "avg_assists": 6.357142857142857
+        },
+        "Moyen-Orient": {
+          "match_count": 5,
+          "win_rate": 0.2,
+          "avg_score": 4885.6,
+          "avg_kills": 16.6,
+          "avg_deaths": 15.6,
+          "avg_assists": 8.0
+        },
+        "Oceanie": {
+          "match_count": 2,
+          "win_rate": 1.0,
+          "avg_score": 4157.0,
+          "avg_kills": 15.0,
+          "avg_deaths": 13.5,
+          "avg_assists": 5.0
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 10,
+          "win_rate": 0.5,
+          "avg_score": 5009.1,
+          "avg_kills": 17.5,
+          "avg_deaths": 14.9,
+          "avg_assists": 7.3
+        },
+        "Ameriques": {
+          "match_count": 29,
+          "win_rate": 0.5172413793103449,
+          "avg_score": 4663.931034482759,
+          "avg_kills": 16.06896551724138,
+          "avg_deaths": 14.724137931034482,
+          "avg_assists": 6.827586206896552
+        },
+        "Asie de l'Est": {
+          "match_count": 36,
+          "win_rate": 0.5,
+          "avg_score": 4535.222222222223,
+          "avg_kills": 15.555555555555555,
+          "avg_deaths": 15.777777777777779,
+          "avg_assists": 6.972222222222222
+        },
+        "Asie du Sud": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 4165.25,
+          "avg_kills": 14.75,
+          "avg_deaths": 14.75,
+          "avg_assists": 6.25
+        },
+        "Asie du Sud-Est": {
+          "match_count": 16,
+          "win_rate": 0.5625,
+          "avg_score": 4747.1875,
+          "avg_kills": 16.125,
+          "avg_deaths": 15.875,
+          "avg_assists": 8.125
+        },
+        "Europe": {
+          "match_count": 40,
+          "win_rate": 0.45,
+          "avg_score": 4610.35,
+          "avg_kills": 15.7,
+          "avg_deaths": 15.6,
+          "avg_assists": 6.8
+        },
+        "Inconnu": {
+          "match_count": 30,
+          "win_rate": 0.6,
+          "avg_score": 4556.566666666667,
+          "avg_kills": 15.6,
+          "avg_deaths": 14.9,
+          "avg_assists": 6.8
+        },
+        "Moyen-Orient": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 4751.571428571428,
+          "avg_kills": 16.285714285714285,
+          "avg_deaths": 15.428571428571429,
+          "avg_assists": 8.714285714285714
+        },
+        "Oceanie": {
+          "match_count": 8,
+          "win_rate": 0.625,
+          "avg_score": 4384.75,
+          "avg_kills": 14.75,
+          "avg_deaths": 16.375,
+          "avg_assists": 5.625
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "myo#mezzo",
+      "match_count": 40,
+      "favorite_agents": [
+        [
+          "Skye",
+          3
+        ],
+        [
+          "Waylay",
+          3
+        ],
+        [
+          "Chamber",
+          3
+        ],
+        [
+          "Fade",
+          3
+        ],
+        [
+          "Veto",
+          2
+        ],
+        [
+          "Neon",
+          2
+        ],
+        [
+          "Raze",
+          2
+        ],
+        [
+          "Breach",
+          2
+        ],
+        [
+          "Jett",
+          2
+        ],
+        [
+          "Iso",
+          2
+        ],
+        [
+          "Gekko",
+          2
+        ],
+        [
+          "Clove",
+          2
+        ],
+        [
+          "Yoru",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Omen",
+          1
+        ],
+        [
+          "Sage",
+          1
+        ],
+        [
+          "Brimstone",
+          1
+        ],
+        [
+          "Phoenix",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Reyna",
+          1
+        ],
+        [
+          "Deadlock",
+          1
+        ],
+        [
+          "Harbor",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 2231.2,
+          "avg_kills": 8.8,
+          "avg_deaths": 5.0,
+          "avg_assists": 2.0
+        },
+        "Ameriques": {
+          "match_count": 17,
+          "win_rate": 0.4117647058823529,
+          "avg_score": 2161.0588235294117,
+          "avg_kills": 8.235294117647058,
+          "avg_deaths": 5.235294117647059,
+          "avg_assists": 1.7647058823529411
+        },
+        "Asie de l'Est": {
+          "match_count": 13,
+          "win_rate": 0.6153846153846154,
+          "avg_score": 2476.769230769231,
+          "avg_kills": 9.307692307692308,
+          "avg_deaths": 5.538461538461538,
+          "avg_assists": 1.9230769230769231
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 2234.3333333333335,
+          "avg_kills": 8.333333333333334,
+          "avg_deaths": 5.666666666666667,
+          "avg_assists": 3.3333333333333335
+        },
+        "Asie du Sud-Est": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 2194.6666666666665,
+          "avg_kills": 8.666666666666666,
+          "avg_deaths": 5.333333333333333,
+          "avg_assists": 2.3333333333333335
+        },
+        "Europe": {
+          "match_count": 20,
+          "win_rate": 0.45,
+          "avg_score": 1934.45,
+          "avg_kills": 7.2,
+          "avg_deaths": 5.4,
+          "avg_assists": 2.15
+        },
+        "Inconnu": {
+          "match_count": 9,
+          "win_rate": 0.7777777777777778,
+          "avg_score": 2860.222222222222,
+          "avg_kills": 10.777777777777779,
+          "avg_deaths": 5.333333333333333,
+          "avg_assists": 2.6666666666666665
+        },
+        "Moyen-Orient": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 3013.0,
+          "avg_kills": 11.0,
+          "avg_deaths": 6.0,
+          "avg_assists": 5.0
+        },
+        "Oceanie": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 2567.6666666666665,
+          "avg_kills": 10.0,
+          "avg_deaths": 5.0,
+          "avg_assists": 1.3333333333333333
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 12,
+          "win_rate": 0.5833333333333334,
+          "avg_score": 1881.8333333333333,
+          "avg_kills": 7.25,
+          "avg_deaths": 5.416666666666667,
+          "avg_assists": 1.9166666666666667
+        },
+        "Ameriques": {
+          "match_count": 31,
+          "win_rate": 0.45161290322580644,
+          "avg_score": 2060.0,
+          "avg_kills": 7.67741935483871,
+          "avg_deaths": 5.451612903225806,
+          "avg_assists": 1.935483870967742
+        },
+        "Asie de l'Est": {
+          "match_count": 25,
+          "win_rate": 0.56,
+          "avg_score": 2039.32,
+          "avg_kills": 7.6,
+          "avg_deaths": 5.64,
+          "avg_assists": 1.84
+        },
+        "Asie du Sud": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 2109.5714285714284,
+          "avg_kills": 7.857142857142857,
+          "avg_deaths": 5.285714285714286,
+          "avg_assists": 2.2857142857142856
+        },
+        "Asie du Sud-Est": {
+          "match_count": 16,
+          "win_rate": 0.5,
+          "avg_score": 2058.3125,
+          "avg_kills": 7.75,
+          "avg_deaths": 5.3125,
+          "avg_assists": 2.0625
+        },
+        "Europe": {
+          "match_count": 30,
+          "win_rate": 0.43333333333333335,
+          "avg_score": 1967.2666666666667,
+          "avg_kills": 7.2,
+          "avg_deaths": 5.6,
+          "avg_assists": 1.9666666666666666
+        },
+        "Inconnu": {
+          "match_count": 25,
+          "win_rate": 0.64,
+          "avg_score": 2505.36,
+          "avg_kills": 9.24,
+          "avg_deaths": 5.48,
+          "avg_assists": 2.4
+        },
+        "Moyen-Orient": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 2840.2,
+          "avg_kills": 10.4,
+          "avg_deaths": 6.4,
+          "avg_assists": 3.2
+        },
+        "Oceanie": {
+          "match_count": 6,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 2822.6666666666665,
+          "avg_kills": 10.666666666666666,
+          "avg_deaths": 5.166666666666667,
+          "avg_assists": 1.8333333333333333
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 34,
+      "favorite_agents": [
+        [
+          "Sage",
+          20
+        ],
+        [
+          "Neon",
+          6
+        ],
+        [
+          "Killjoy",
+          3
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Sova",
+          1
+        ],
+        [
+          "Brimstone",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 2984.3333333333335,
+          "avg_kills": 11.0,
+          "avg_deaths": 12.666666666666666,
+          "avg_assists": 3.6666666666666665
+        },
+        "Ameriques": {
+          "match_count": 17,
+          "win_rate": 0.4117647058823529,
+          "avg_score": 2888.529411764706,
+          "avg_kills": 9.647058823529411,
+          "avg_deaths": 13.941176470588236,
+          "avg_assists": 4.705882352941177
+        },
+        "Asie de l'Est": {
+          "match_count": 14,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 2789.285714285714,
+          "avg_kills": 9.571428571428571,
+          "avg_deaths": 12.785714285714286,
+          "avg_assists": 5.714285714285714
+        },
+        "Asie du Sud": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 3208.6666666666665,
+          "avg_kills": 11.333333333333334,
+          "avg_deaths": 14.0,
+          "avg_assists": 3.6666666666666665
+        },
+        "Asie du Sud-Est": {
+          "match_count": 8,
+          "win_rate": 0.625,
+          "avg_score": 1924.375,
+          "avg_kills": 6.75,
+          "avg_deaths": 10.25,
+          "avg_assists": 3.5
+        },
+        "Europe": {
+          "match_count": 17,
+          "win_rate": 0.47058823529411764,
+          "avg_score": 2942.294117647059,
+          "avg_kills": 9.882352941176471,
+          "avg_deaths": 14.588235294117647,
+          "avg_assists": 5.176470588235294
+        },
+        "Inconnu": {
+          "match_count": 10,
+          "win_rate": 0.6,
+          "avg_score": 2830.7,
+          "avg_kills": 10.0,
+          "avg_deaths": 12.8,
+          "avg_assists": 5.9
+        },
+        "Moyen-Orient": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 2061.0,
+          "avg_kills": 8.0,
+          "avg_deaths": 7.666666666666667,
+          "avg_assists": 2.3333333333333335
+        },
+        "Oceanie": {
+          "match_count": 3,
+          "win_rate": 1.0,
+          "avg_score": 3209.3333333333335,
+          "avg_kills": 11.333333333333334,
+          "avg_deaths": 11.0,
+          "avg_assists": 8.333333333333334
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 3012.0,
+          "avg_kills": 10.428571428571429,
+          "avg_deaths": 14.428571428571429,
+          "avg_assists": 4.714285714285714
+        },
+        "Ameriques": {
+          "match_count": 24,
+          "win_rate": 0.4166666666666667,
+          "avg_score": 3078.6666666666665,
+          "avg_kills": 10.333333333333334,
+          "avg_deaths": 14.708333333333334,
+          "avg_assists": 5.083333333333333
+        },
+        "Asie de l'Est": {
+          "match_count": 25,
+          "win_rate": 0.52,
+          "avg_score": 3143.0,
+          "avg_kills": 10.72,
+          "avg_deaths": 14.48,
+          "avg_assists": 5.44
+        },
+        "Asie du Sud": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 2903.75,
+          "avg_kills": 10.0,
+          "avg_deaths": 15.25,
+          "avg_assists": 4.5
+        },
+        "Asie du Sud-Est": {
+          "match_count": 16,
+          "win_rate": 0.6875,
+          "avg_score": 2491.25,
+          "avg_kills": 8.25,
+          "avg_deaths": 14.125,
+          "avg_assists": 4.8125
+        },
+        "Europe": {
+          "match_count": 25,
+          "win_rate": 0.44,
+          "avg_score": 3155.8,
+          "avg_kills": 10.44,
+          "avg_deaths": 15.32,
+          "avg_assists": 5.6
+        },
+        "Inconnu": {
+          "match_count": 19,
+          "win_rate": 0.47368421052631576,
+          "avg_score": 2901.8947368421054,
+          "avg_kills": 9.789473684210526,
+          "avg_deaths": 14.473684210526315,
+          "avg_assists": 5.473684210526316
+        },
+        "Moyen-Orient": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 2513.0,
+          "avg_kills": 9.0,
+          "avg_deaths": 10.75,
+          "avg_assists": 5.0
+        },
+        "Oceanie": {
+          "match_count": 6,
+          "win_rate": 0.8333333333333334,
+          "avg_score": 2730.0,
+          "avg_kills": 9.333333333333334,
+          "avg_deaths": 14.666666666666666,
+          "avg_assists": 7.5
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 28,
+      "favorite_agents": [
+        [
+          "Omen",
+          6
+        ],
+        [
+          "Phoenix",
+          5
+        ],
+        [
+          "Brimstone",
+          4
+        ],
+        [
+          "Miks",
+          3
+        ],
+        [
+          "Yoru",
+          3
+        ],
+        [
+          "Viper",
+          2
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Iso",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Ameriques": {
+          "match_count": 10,
+          "win_rate": 0.5,
+          "avg_score": 2924.0,
+          "avg_kills": 9.5,
+          "avg_deaths": 13.6,
+          "avg_assists": 5.2
+        },
+        "Asie de l'Est": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 4277.571428571428,
+          "avg_kills": 15.285714285714286,
+          "avg_deaths": 16.714285714285715,
+          "avg_assists": 5.714285714285714
+        },
+        "Asie du Sud-Est": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 4182.666666666667,
+          "avg_kills": 14.0,
+          "avg_deaths": 17.333333333333332,
+          "avg_assists": 6.0
+        },
+        "Europe": {
+          "match_count": 16,
+          "win_rate": 0.4375,
+          "avg_score": 4018.6875,
+          "avg_kills": 14.1875,
+          "avg_deaths": 15.8125,
+          "avg_assists": 5.875
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 1.0,
+          "avg_score": 3917.6666666666665,
+          "avg_kills": 14.0,
+          "avg_deaths": 11.0,
+          "avg_assists": 5.666666666666667
+        },
+        "Moyen-Orient": {
+          "match_count": 2,
+          "win_rate": 1.0,
+          "avg_score": 3762.0,
+          "avg_kills": 14.0,
+          "avg_deaths": 11.0,
+          "avg_assists": 4.0
+        },
+        "Oceanie": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 6583.0,
+          "avg_kills": 23.0,
+          "avg_deaths": 21.0,
+          "avg_assists": 10.0
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 1810.6666666666667,
+          "avg_kills": 6.0,
+          "avg_deaths": 13.666666666666666,
+          "avg_assists": 2.3333333333333335
+        },
+        "Ameriques": {
+          "match_count": 19,
+          "win_rate": 0.47368421052631576,
+          "avg_score": 3394.7894736842104,
+          "avg_kills": 11.31578947368421,
+          "avg_deaths": 14.736842105263158,
+          "avg_assists": 5.578947368421052
+        },
+        "Asie de l'Est": {
+          "match_count": 21,
+          "win_rate": 0.47619047619047616,
+          "avg_score": 3790.3809523809523,
+          "avg_kills": 13.142857142857142,
+          "avg_deaths": 16.19047619047619,
+          "avg_assists": 4.9523809523809526
+        },
+        "Asie du Sud-Est": {
+          "match_count": 9,
+          "win_rate": 0.4444444444444444,
+          "avg_score": 3842.777777777778,
+          "avg_kills": 12.666666666666666,
+          "avg_deaths": 17.0,
+          "avg_assists": 8.444444444444445
+        },
+        "Europe": {
+          "match_count": 21,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 3778.095238095238,
+          "avg_kills": 13.0,
+          "avg_deaths": 15.904761904761905,
+          "avg_assists": 5.761904761904762
+        },
+        "Inconnu": {
+          "match_count": 17,
+          "win_rate": 0.6470588235294118,
+          "avg_score": 3726.0,
+          "avg_kills": 13.058823529411764,
+          "avg_deaths": 15.0,
+          "avg_assists": 4.411764705882353
+        },
+        "Moyen-Orient": {
+          "match_count": 5,
+          "win_rate": 0.8,
+          "avg_score": 3566.8,
+          "avg_kills": 12.0,
+          "avg_deaths": 15.2,
+          "avg_assists": 5.6
+        },
+        "Oceanie": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 4472.333333333333,
+          "avg_kills": 15.833333333333334,
+          "avg_deaths": 15.5,
+          "avg_assists": 7.166666666666667
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 25,
+      "favorite_agents": [
+        [
+          "Raze",
+          16
+        ],
+        [
+          "Chamber",
+          2
+        ],
+        [
+          "Sage",
+          2
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Omen",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Veto",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 5099.666666666667,
+          "avg_kills": 17.333333333333332,
+          "avg_deaths": 17.0,
+          "avg_assists": 5.0
+        },
+        "Ameriques": {
+          "match_count": 9,
+          "win_rate": 0.5555555555555556,
+          "avg_score": 5711.222222222223,
+          "avg_kills": 20.555555555555557,
+          "avg_deaths": 15.11111111111111,
+          "avg_assists": 4.888888888888889
+        },
+        "Asie de l'Est": {
+          "match_count": 10,
+          "win_rate": 0.5,
+          "avg_score": 5429.7,
+          "avg_kills": 18.8,
+          "avg_deaths": 17.0,
+          "avg_assists": 5.0
+        },
+        "Asie du Sud": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 3862.0,
+          "avg_kills": 14.0,
+          "avg_deaths": 12.0,
+          "avg_assists": 5.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 5116.333333333333,
+          "avg_kills": 18.333333333333332,
+          "avg_deaths": 14.666666666666666,
+          "avg_assists": 6.333333333333333
+        },
+        "Europe": {
+          "match_count": 14,
+          "win_rate": 0.5,
+          "avg_score": 4933.571428571428,
+          "avg_kills": 16.428571428571427,
+          "avg_deaths": 16.142857142857142,
+          "avg_assists": 5.928571428571429
+        },
+        "Inconnu": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 4993.666666666667,
+          "avg_kills": 17.833333333333332,
+          "avg_deaths": 16.833333333333332,
+          "avg_assists": 4.5
+        },
+        "Moyen-Orient": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 4960.0,
+          "avg_kills": 15.0,
+          "avg_deaths": 23.0,
+          "avg_assists": 8.0
+        },
+        "Oceanie": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 5743.5,
+          "avg_kills": 20.5,
+          "avg_deaths": 16.0,
+          "avg_assists": 7.0
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 5,
+          "win_rate": 0.4,
+          "avg_score": 4881.8,
+          "avg_kills": 15.4,
+          "avg_deaths": 17.0,
+          "avg_assists": 5.8
+        },
+        "Ameriques": {
+          "match_count": 16,
+          "win_rate": 0.6875,
+          "avg_score": 5183.9375,
+          "avg_kills": 18.0625,
+          "avg_deaths": 14.25,
+          "avg_assists": 5.625
+        },
+        "Asie de l'Est": {
+          "match_count": 23,
+          "win_rate": 0.6086956521739131,
+          "avg_score": 5119.913043478261,
+          "avg_kills": 17.391304347826086,
+          "avg_deaths": 15.26086956521739,
+          "avg_assists": 5.608695652173913
+        },
+        "Asie du Sud": {
+          "match_count": 2,
+          "win_rate": 1.0,
+          "avg_score": 5057.0,
+          "avg_kills": 17.5,
+          "avg_deaths": 13.0,
+          "avg_assists": 6.5
+        },
+        "Asie du Sud-Est": {
+          "match_count": 9,
+          "win_rate": 0.4444444444444444,
+          "avg_score": 4977.222222222223,
+          "avg_kills": 17.11111111111111,
+          "avg_deaths": 16.333333333333332,
+          "avg_assists": 5.333333333333333
+        },
+        "Europe": {
+          "match_count": 18,
+          "win_rate": 0.5,
+          "avg_score": 5255.611111111111,
+          "avg_kills": 17.833333333333332,
+          "avg_deaths": 15.833333333333334,
+          "avg_assists": 5.722222222222222
+        },
+        "Inconnu": {
+          "match_count": 15,
+          "win_rate": 0.7333333333333333,
+          "avg_score": 4943.066666666667,
+          "avg_kills": 17.0,
+          "avg_deaths": 14.933333333333334,
+          "avg_assists": 5.6
+        },
+        "Moyen-Orient": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 6823.5,
+          "avg_kills": 24.0,
+          "avg_deaths": 16.5,
+          "avg_assists": 6.0
+        },
+        "Oceanie": {
+          "match_count": 7,
+          "win_rate": 0.7142857142857143,
+          "avg_score": 5522.571428571428,
+          "avg_kills": 19.428571428571427,
+          "avg_deaths": 15.285714285714286,
+          "avg_assists": 5.142857142857143
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 6,
+      "favorite_agents": [
+        [
+          "Jett",
+          2
+        ],
+        [
+          "Reyna",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Astra",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Ameriques": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 5719.0,
+          "avg_kills": 18.333333333333332,
+          "avg_deaths": 15.666666666666666,
+          "avg_assists": 4.333333333333333
+        },
+        "Asie de l'Est": {
+          "match_count": 3,
+          "win_rate": 0.0,
+          "avg_score": 4133.333333333333,
+          "avg_kills": 13.333333333333334,
+          "avg_deaths": 15.666666666666666,
+          "avg_assists": 3.6666666666666665
+        },
+        "Asie du Sud-Est": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 2037.0,
+          "avg_kills": 6.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 2.0
+        },
+        "Europe": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 5587.0,
+          "avg_kills": 19.5,
+          "avg_deaths": 17.0,
+          "avg_assists": 3.0
+        },
+        "Inconnu": {
+          "match_count": 2,
+          "win_rate": 0.0,
+          "avg_score": 4282.5,
+          "avg_kills": 13.5,
+          "avg_deaths": 16.5,
+          "avg_assists": 3.5
+        },
+        "Moyen-Orient": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 2037.0,
+          "avg_kills": 6.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 2.0
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 2664.0,
+          "avg_kills": 8.0,
+          "avg_deaths": 13.0,
+          "avg_assists": 2.0
+        },
+        "Ameriques": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 6573.5,
+          "avg_kills": 22.0,
+          "avg_deaths": 16.5,
+          "avg_assists": 4.25
+        },
+        "Asie de l'Est": {
+          "match_count": 5,
+          "win_rate": 0.2,
+          "avg_score": 5144.4,
+          "avg_kills": 16.4,
+          "avg_deaths": 16.0,
+          "avg_assists": 4.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 5510.0,
+          "avg_kills": 17.666666666666668,
+          "avg_deaths": 16.333333333333332,
+          "avg_assists": 4.333333333333333
+        },
+        "Europe": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 7090.0,
+          "avg_kills": 23.5,
+          "avg_deaths": 18.0,
+          "avg_assists": 4.5
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.0,
+          "avg_score": 3743.0,
+          "avg_kills": 11.666666666666666,
+          "avg_deaths": 15.333333333333334,
+          "avg_assists": 3.0
+        },
+        "Moyen-Orient": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 2037.0,
+          "avg_kills": 6.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 2.0
+        }
+      },
+      "cluster_id": 0
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 6,
+      "favorite_agents": [
+        [
+          "Jett",
+          5
+        ],
+        [
+          "Omen",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Ameriques": {
+          "match_count": 2,
+          "win_rate": 1.0,
+          "avg_score": 5843.0,
+          "avg_kills": 20.5,
+          "avg_deaths": 13.0,
+          "avg_assists": 5.0
+        },
+        "Europe": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 5962.75,
+          "avg_kills": 20.5,
+          "avg_deaths": 15.0,
+          "avg_assists": 6.25
+        }
+      },
+      "vs_presence_region": {
+        "Ameriques": {
+          "match_count": 5,
+          "win_rate": 0.8,
+          "avg_score": 5641.4,
+          "avg_kills": 20.0,
+          "avg_deaths": 12.8,
+          "avg_assists": 5.8
+        },
+        "Asie de l'Est": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 5599.0,
+          "avg_kills": 19.75,
+          "avg_deaths": 12.75,
+          "avg_assists": 6.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 6702.5,
+          "avg_kills": 22.5,
+          "avg_deaths": 18.0,
+          "avg_assists": 5.5
+        },
+        "Europe": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 5932.4,
+          "avg_kills": 20.6,
+          "avg_deaths": 14.6,
+          "avg_assists": 6.0
+        },
+        "Inconnu": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 5892.4,
+          "avg_kills": 20.2,
+          "avg_deaths": 14.4,
+          "avg_assists": 6.0
+        },
+        "Oceanie": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 6570.5,
+          "avg_kills": 22.0,
+          "avg_deaths": 17.5,
+          "avg_assists": 5.5
+        }
+      },
+      "cluster_id": 0
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 5,
+      "favorite_agents": [
+        [
+          "Jett",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ],
+        [
+          "Raze",
+          1
+        ],
+        [
+          "Yoru",
+          1
+        ],
+        [
+          "Omen",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Afrique": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 5822.0,
+          "avg_kills": 21.0,
+          "avg_deaths": 13.0,
+          "avg_assists": 0.0
+        },
+        "Ameriques": {
+          "match_count": 3,
+          "win_rate": 1.0,
+          "avg_score": 2903.6666666666665,
+          "avg_kills": 11.333333333333334,
+          "avg_deaths": 8.333333333333334,
+          "avg_assists": 2.0
+        },
+        "Asie de l'Est": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 5630.0,
+          "avg_kills": 22.0,
+          "avg_deaths": 16.0,
+          "avg_assists": 4.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 5822.0,
+          "avg_kills": 21.0,
+          "avg_deaths": 13.0,
+          "avg_assists": 0.0
+        },
+        "Europe": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 4853.333333333333,
+          "avg_kills": 18.0,
+          "avg_deaths": 14.666666666666666,
+          "avg_assists": 2.0
+        },
+        "Inconnu": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 5630.0,
+          "avg_kills": 22.0,
+          "avg_deaths": 16.0,
+          "avg_assists": 4.0
+        },
+        "Oceanie": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 5822.0,
+          "avg_kills": 21.0,
+          "avg_deaths": 13.0,
+          "avg_assists": 0.0
+        }
+      },
+      "vs_presence_region": {
+        "Afrique": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 5822.0,
+          "avg_kills": 21.0,
+          "avg_deaths": 13.0,
+          "avg_assists": 0.0
+        },
+        "Ameriques": {
+          "match_count": 3,
+          "win_rate": 1.0,
+          "avg_score": 2903.6666666666665,
+          "avg_kills": 11.333333333333334,
+          "avg_deaths": 8.333333333333334,
+          "avg_assists": 2.0
+        },
+        "Asie de l'Est": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 4369.0,
+          "avg_kills": 16.5,
+          "avg_deaths": 15.5,
+          "avg_assists": 3.0
+        },
+        "Asie du Sud-Est": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 5822.0,
+          "avg_kills": 21.0,
+          "avg_deaths": 13.0,
+          "avg_assists": 0.0
+        },
+        "Europe": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 3960.0,
+          "avg_kills": 14.75,
+          "avg_deaths": 12.5,
+          "avg_assists": 1.5
+        },
+        "Inconnu": {
+          "match_count": 2,
+          "win_rate": 1.0,
+          "avg_score": 3715.5,
+          "avg_kills": 14.5,
+          "avg_deaths": 9.5,
+          "avg_assists": 3.0
+        },
+        "Oceanie": {
+          "match_count": 2,
+          "win_rate": 0.0,
+          "avg_score": 4465.0,
+          "avg_kills": 16.0,
+          "avg_deaths": 14.0,
+          "avg_assists": 1.0
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "caca prime#prout",
+      "match_count": 5,
+      "favorite_agents": [
+        [
+          "Miks",
+          1
+        ],
+        [
+          "Veto",
+          1
+        ],
+        [
+          "Breach",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ]
+      ],
+      "vs_dominant_region": {
+        "Ameriques": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 1334.25,
+          "avg_kills": 5.0,
+          "avg_deaths": 5.5,
+          "avg_assists": 5.0
+        },
+        "Asie de l'Est": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 1821.0,
+          "avg_kills": 6.5,
+          "avg_deaths": 11.0,
+          "avg_assists": 8.5
+        },
+        "Asie du Sud-Est": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 1142.0,
+          "avg_kills": 4.0,
+          "avg_deaths": 17.0,
+          "avg_assists": 1.0
+        },
+        "Europe": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 1383.3333333333333,
+          "avg_kills": 5.0,
+          "avg_deaths": 8.333333333333334,
+          "avg_assists": 6.333333333333333
+        },
+        "Inconnu": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 1821.0,
+          "avg_kills": 6.5,
+          "avg_deaths": 11.0,
+          "avg_assists": 8.5
+        },
+        "Moyen-Orient": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 1142.0,
+          "avg_kills": 4.0,
+          "avg_deaths": 17.0,
+          "avg_assists": 1.0
+        }
+      },
+      "vs_presence_region": {
+        "Ameriques": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 1334.25,
+          "avg_kills": 5.0,
+          "avg_deaths": 5.5,
+          "avg_assists": 5.0
+        },
+        "Asie de l'Est": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 1492.75,
+          "avg_kills": 5.5,
+          "avg_deaths": 9.0,
+          "avg_assists": 4.75
+        },
+        "Asie du Sud-Est": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 825.0,
+          "avg_kills": 3.0,
+          "avg_deaths": 10.0,
+          "avg_assists": 1.5
+        },
+        "Europe": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 1295.8,
+          "avg_kills": 4.8,
+          "avg_deaths": 7.8,
+          "avg_assists": 4.2
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 1313.0,
+          "avg_kills": 4.666666666666667,
+          "avg_deaths": 9.0,
+          "avg_assists": 6.0
+        },
+        "Moyen-Orient": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 1142.0,
+          "avg_kills": 4.0,
+          "avg_deaths": 17.0,
+          "avg_assists": 1.0
+        }
+      },
+      "cluster_id": 3
+    }
+  ]
+}

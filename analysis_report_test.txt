@@ -1,0 +1,2259 @@
+Joueurs analyses: 743
+Joueurs clusterises: 14
+
+Clusters
+
+Carry agressif | Cluster 0 (2 joueurs)
+  Profils tres offensifs, gros volume de kills et score eleve, souvent centres sur l'impact mecanique.
+  score=5971.55 kills=20.21 deaths=15.49 assists=4.41 win_rate=41.67% hs_rate=21.62%
+  agents: Jett x35, Miks x7, Iso x5, Chamber x4, Raze x2
+  joueurs: demooo#0000, Ben1ØLaden#Pog
+
+Support controle | Cluster 1 (5 joueurs)
+  Profils plus structures, avec davantage d'assists et un impact souvent lie a l'utilitaire ou au jeu d'equipe.
+  score=4177.07 kills=14.26 deaths=14.84 assists=5.87 win_rate=52.87% hs_rate=13.39%
+  agents: Omen x60, Cypher x38, Skye x36, Raze x16, Deadlock x8
+  joueurs: Lagia#0102, Hallux goûtu#MIAM, Kaisen#9999, Xern0#EUW, Natew#EUW
+
+Dueliste propre | Cluster 2 (4 joueurs)
+  Profils efficaces dans les duels, plutot propres mecaniquement, avec une bonne conversion des tirs.
+  score=3827.15 kills=13.61 deaths=10.42 assists=3.33 win_rate=58.35% hs_rate=28.78%
+  agents: Jett x23, Breach x13, Skye x12, Sova x8, Neon x8
+  joueurs: Lox#728, myo#mezzo, autostopom#al7qp, Gabriel#sau6
+
+Impact limite | Cluster 3 (3 joueurs)
+  Profils qui pesent moins statistiquement dans l'echantillon, avec un impact offensif plus faible.
+  score=2164.03 kills=7.43 deaths=12.36 assists=4.81 win_rate=52.35% hs_rate=15.45%
+  agents: Sage x21, Tejo x17, KAY/O x8, Fade x7, Neon x7
+  joueurs: Ang3lFall#003, 3ceraptor#EUW, caca prime#prout
+
+Joueurs
+
+Lox#728 | matchs=83 | cluster=2 | win_rate=54.22% | avg_score=3687.2 | K/D/A=12.7/11.2/3.8 | hs=23.68%
+  agents: Jett x15, Breach x11, Skye x9, Sova x8, Neon x5
+
+Lagia#0102 | matchs=59 | cluster=1 | win_rate=54.24% | avg_score=4075.1 | K/D/A=13.9/14.6/6.8 | hs=12.94%
+  agents: Omen x53, Reyna x2, Neon x1, Viper x1, Sage x1
+
+demooo#0000 | matchs=58 | cluster=0 | win_rate=50.00% | avg_score=6133.3 | K/D/A=21.3/14.5/4.8 | hs=18.90%
+  agents: Jett x33, Miks x7, Iso x5, Chamber x4, Raze x2
+
+Hallux goûtu#MIAM | matchs=53 | cluster=1 | win_rate=49.06% | avg_score=3640.4 | K/D/A=12.4/13.7/4.5 | hs=10.21%
+  agents: Cypher x36, Deadlock x8, Killjoy x3, Gekko x3, Brimstone x1
+
+Ang3lFall#003 | matchs=48 | cluster=3 | win_rate=50.00% | avg_score=2218.2 | K/D/A=7.5/14.6/5.0 | hs=10.79%
+  agents: Tejo x16, KAY/O x8, Fade x6, Deadlock x5, Sova x4
+
+Kaisen#9999 | matchs=47 | cluster=1 | win_rate=51.06% | avg_score=4546.3 | K/D/A=15.6/15.4/6.9 | hs=12.99%
+  agents: Skye x36, Clove x5, Reyna x2, Jett x1, Breach x1
+
+myo#mezzo | matchs=40 | cluster=2 | win_rate=52.50% | avg_score=2170.4 | K/D/A=8.1/5.5/2.0 | hs=25.23%
+  agents: Skye x3, Chamber x3, Waylay x3, Fade x3, Breach x2
+
+3ceraptor#EUW | matchs=34 | cluster=3 | win_rate=47.06% | avg_score=2978.1 | K/D/A=10.0/14.7/5.3 | hs=12.64%
+  agents: Sage x20, Neon x6, Killjoy x3, Reyna x2, Brimstone x1
+
+Xern0#EUW | matchs=28 | cluster=1 | win_rate=50.00% | avg_score=3497.8 | K/D/A=11.9/15.3/5.6 | hs=15.16%
+  agents: Omen x6, Phoenix x5, Brimstone x4, Yoru x3, Miks x3
+
+Natew#EUW | matchs=25 | cluster=1 | win_rate=60.00% | avg_score=5125.9 | K/D/A=17.5/15.3/5.6 | hs=15.68%
+  agents: Raze x16, Chamber x2, Sage x2, Omen x1, Gekko x1
+
+Ben1ØLaden#Pog | matchs=6 | cluster=0 | win_rate=33.33% | avg_score=5809.8 | K/D/A=19.2/16.5/4.0 | hs=24.34%
+  agents: Jett x2, Astra x1, Reyna x1, Skye x1, Cypher x1
+
+autostopom#al7qp | matchs=6 | cluster=2 | win_rate=66.67% | avg_score=5922.8 | K/D/A=20.5/14.3/5.8 | hs=27.78%
+  agents: Jett x5, Omen x1
+
+Gabriel#sau6 | matchs=5 | cluster=2 | win_rate=60.00% | avg_score=3528.2 | K/D/A=13.2/10.6/1.6 | hs=38.41%
+  agents: Jett x1, Yoru x1, Raze x1, Neon x1, Omen x1
+
+caca prime#prout | matchs=5 | cluster=3 | win_rate=60.00% | avg_score=1295.8 | K/D/A=4.8/7.8/4.2 | hs=22.92%
+  agents: Veto x1, Fade x1, Breach x1, Miks x1, Cypher x1
+
+Hush#SYBAU | matchs=3 | cluster=None | win_rate=66.67% | avg_score=1469.3 | K/D/A=5.3/4.7/2.7 | hs=18.18%
+  agents: Astra x1, Phoenix x1, KAY/O x1
+
+dumbn4m3#1316 | matchs=3 | cluster=None | win_rate=0.00% | avg_score=968.3 | K/D/A=4.0/6.0/1.0 | hs=6.25%
+  agents: Skye x1, Breach x1, Yoru x1
+
+AZ Zoo#6063 | matchs=2 | cluster=None | win_rate=100.00% | avg_score=2158.5 | K/D/A=8.0/2.5/3.5 | hs=55.17%
+  agents: KAY/O x1, Clove x1
+
+Aegon#1683 | matchs=2 | cluster=None | win_rate=100.00% | avg_score=6388.5 | K/D/A=22.5/15.0/3.5 | hs=32.80%
+  agents: Raze x1, Neon x1
+
+BladeO#KCORP | matchs=2 | cluster=None | win_rate=50.00% | avg_score=4381.0 | K/D/A=15.5/18.5/7.5 | hs=30.43%
+  agents: KAY/O x1, Skye x1
+
+Clav121#EUW | matchs=2 | cluster=None | win_rate=50.00% | avg_score=1069.0 | K/D/A=3.5/5.5/2.5 | hs=15.38%
+  agents: Tejo x1, Iso x1
+
+Cosmaudd#1812 | matchs=2 | cluster=None | win_rate=0.00% | avg_score=1904.0 | K/D/A=5.5/14.0/2.0 | hs=30.77%
+  agents: Raze x1, Phoenix x1
+
+Garbage Collecto#Love | matchs=2 | cluster=None | win_rate=50.00% | avg_score=757.5 | K/D/A=3.0/4.5/0.5 | hs=27.78%
+  agents: Chamber x1, Astra x1
+
+J J#Jason | matchs=2 | cluster=None | win_rate=50.00% | avg_score=2695.0 | K/D/A=9.5/4.5/4.5 | hs=23.64%
+  agents: Tejo x1, Phoenix x1
+
+LeeeKrist#3061 | matchs=2 | cluster=None | win_rate=100.00% | avg_score=2482.0 | K/D/A=8.5/9.5/1.0 | hs=13.46%
+  agents: Gekko x1, Astra x1
+
+Malenia#CM50 | matchs=2 | cluster=None | win_rate=50.00% | avg_score=2665.0 | K/D/A=10.0/3.0/2.5 | hs=19.23%
+  agents: Omen x1, Phoenix x1
+
+Orixar#1tap | matchs=2 | cluster=None | win_rate=100.00% | avg_score=6047.5 | K/D/A=23.0/8.5/3.0 | hs=22.73%
+  agents: Jett x1, Neon x1
+
+Valkeram生#JME | matchs=2 | cluster=None | win_rate=0.00% | avg_score=4943.0 | K/D/A=18.0/13.0/1.5 | hs=28.21%
+  agents: Miks x1, Reyna x1
+
+YoLooo13400#play | matchs=2 | cluster=None | win_rate=0.00% | avg_score=2406.0 | K/D/A=7.5/15.0/3.0 | hs=13.95%
+  agents: Sage x1, Raze x1
+
+atcadd#9241 | matchs=2 | cluster=None | win_rate=100.00% | avg_score=1718.5 | K/D/A=7.5/5.5/1.0 | hs=10.42%
+  agents: KAY/O x1, Raze x1
+
+headbandKlay#0003 | matchs=2 | cluster=None | win_rate=0.00% | avg_score=1184.0 | K/D/A=4.0/5.5/2.0 | hs=8.33%
+  agents: Killjoy x1, Sage x1
+
+inflas#3005 | matchs=2 | cluster=None | win_rate=0.00% | avg_score=1697.0 | K/D/A=6.0/14.0/2.5 | hs=42.11%
+  agents: Phoenix x1, Jett x1
+
+typeonegative#277 | matchs=2 | cluster=None | win_rate=50.00% | avg_score=793.5 | K/D/A=3.0/3.5/1.0 | hs=21.05%
+  agents: Cypher x1, Phoenix x1
+
+xCafé85#EUW | matchs=2 | cluster=None | win_rate=0.00% | avg_score=823.5 | K/D/A=3.5/6.0/1.5 | hs=8.00%
+  agents: Reyna x1, Astra x1
+
+0718#YVL | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6979.0 | K/D/A=26.0/15.0/2.0 | hs=32.26%
+  agents: Chamber x1
+
+12angryburgers#8600 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1800.0 | K/D/A=7.0/5.0/0.0 | hs=11.54%
+  agents: Phoenix x1
+
+1Tap2026#3332 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3663.0 | K/D/A=11.0/23.0/5.0 | hs=21.43%
+  agents: Sage x1
+
+207xc#1234 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3468.0 | K/D/A=12.0/18.0/2.0 | hs=22.22%
+  agents: Chamber x1
+
+2145263765214325#fall | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1190.0 | K/D/A=4.0/7.0/2.0 | hs=12.50%
+  agents: Cypher x1
+
+3arbigrosac#REYNA | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4434.0 | K/D/A=14.0/20.0/5.0 | hs=21.31%
+  agents: Neon x1
+
+A Killjoy#2140 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=7171.0 | K/D/A=25.0/17.0/3.0 | hs=28.17%
+  agents: Neon x1
+
+AAA半甲战神petitlang#ARES | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5293.0 | K/D/A=21.0/9.0/3.0 | hs=26.92%
+  agents: Viper x1
+
+AAA洛宁顾府馍馍特供#2635 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1186.0 | K/D/A=4.0/12.0/9.0 | hs=5.56%
+  agents: Sage x1
+
+ADTPanda#9259 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1074.0 | K/D/A=4.0/4.0/2.0 | hs=7.69%
+  agents: Astra x1
+
+ANTON69#26041 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3970.0 | K/D/A=12.0/20.0/6.0 | hs=11.39%
+  agents: Skye x1
+
+ARS#HZ40 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5192.0 | K/D/A=17.0/14.0/1.0 | hs=33.33%
+  agents: Cypher x1
+
+ASchiito#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1412.0 | K/D/A=4.0/6.0/4.0 | hs=16.00%
+  agents: Cypher x1
+
+AdrianManea#1045 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7204.0 | K/D/A=26.0/12.0/7.0 | hs=19.44%
+  agents: Sova x1
+
+AgentMamaie#EUNE | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1623.0 | K/D/A=4.0/13.0/11.0 | hs=21.74%
+  agents: Sage x1
+
+Aidxn#1738 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4368.0 | K/D/A=18.0/8.0/2.0 | hs=42.86%
+  agents: Reyna x1
+
+AkisSpikis#AkBOK | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1514.0 | K/D/A=5.0/7.0/4.0 | hs=28.57%
+  agents: Sova x1
+
+AlwaysBottomツ#Bonni | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1012.0 | K/D/A=2.0/7.0/6.0 | hs=6.25%
+  agents: Brimstone x1
+
+AlwaysWatching#2000 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2178.0 | K/D/A=9.0/3.0/0.0 | hs=25.00%
+  agents: Deadlock x1
+
+Anxiety#Bean | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2319.0 | K/D/A=9.0/5.0/4.0 | hs=21.21%
+  agents: Deadlock x1
+
+Apfelsaft#11111 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1669.0 | K/D/A=4.0/7.0/3.0 | hs=9.68%
+  agents: Neon x1
+
+Aphlios#606 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=36.0 | K/D/A=0.0/5.0/0.0 | hs=0.00%
+  agents: Vyse x1
+
+Archidion#Beans | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2212.0 | K/D/A=8.0/7.0/0.0 | hs=37.50%
+  agents: Iso x1
+
+Arlenka09#EUWL | matchs=1 | cluster=None | win_rate=100.00% | avg_score=441.0 | K/D/A=2.0/6.0/0.0 | hs=16.67%
+  agents: Chamber x1
+
+Armihh#Annie | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3572.0 | K/D/A=11.0/17.0/15.0 | hs=10.00%
+  agents: Miks x1
+
+ArracheurDeCul#goo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2862.0 | K/D/A=8.0/16.0/7.0 | hs=17.50%
+  agents: Miks x1
+
+ArracheurDeShlag#6153 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2366.0 | K/D/A=8.0/16.0/1.0 | hs=11.36%
+  agents: Killjoy x1
+
+ArracheurDeShnek#ACE | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4282.0 | K/D/A=14.0/15.0/4.0 | hs=16.95%
+  agents: Gekko x1
+
+Arracheuse2Tana#slp | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3172.0 | K/D/A=10.0/15.0/4.0 | hs=19.05%
+  agents: Phoenix x1
+
+Artemiliia#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4324.0 | K/D/A=13.0/16.0/5.0 | hs=8.24%
+  agents: Neon x1
+
+Aru#8675 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5835.0 | K/D/A=20.0/10.0/14.0 | hs=21.67%
+  agents: Miks x1
+
+Asahi#2758 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1691.0 | K/D/A=5.0/7.0/2.0 | hs=16.67%
+  agents: Veto x1
+
+Ash#OSG | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4738.0 | K/D/A=16.0/18.0/6.0 | hs=18.37%
+  agents: Iso x1
+
+AstlibraWhite#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6043.0 | K/D/A=23.0/10.0/4.0 | hs=17.72%
+  agents: Neon x1
+
+Astérix#Furax | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2808.0 | K/D/A=10.0/16.0/2.0 | hs=11.63%
+  agents: KAY/O x1
+
+AtyPrimE#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=886.0 | K/D/A=3.0/7.0/2.0 | hs=10.00%
+  agents: Breach x1
+
+Ayumii01#TI24 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5425.0 | K/D/A=23.0/14.0/2.0 | hs=40.43%
+  agents: Cypher x1
+
+Ayzi#0000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3919.0 | K/D/A=13.0/20.0/2.0 | hs=11.32%
+  agents: Chamber x1
+
+BDBDBD#1079 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3896.0 | K/D/A=12.0/19.0/5.0 | hs=28.57%
+  agents: Chamber x1
+
+BIGIBIGILAU#5848 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2060.0 | K/D/A=7.0/6.0/4.0 | hs=12.00%
+  agents: Veto x1
+
+BLOOP#MNSTR | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2357.0 | K/D/A=8.0/13.0/4.0 | hs=8.33%
+  agents: Gekko x1
+
+BOOSTER#TROLL | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3010.0 | K/D/A=10.0/14.0/1.0 | hs=9.68%
+  agents: Killjoy x1
+
+BabyRelaxo#wurst | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1865.0 | K/D/A=7.0/14.0/4.0 | hs=5.88%
+  agents: Cypher x1
+
+BabySpank#Spank | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1519.0 | K/D/A=5.0/6.0/1.0 | hs=43.75%
+  agents: Veto x1
+
+BackSheep#SHEEP | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3784.0 | K/D/A=15.0/6.0/1.0 | hs=19.44%
+  agents: Iso x1
+
+Balor#EIRE | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1419.0 | K/D/A=4.0/7.0/5.0 | hs=9.52%
+  agents: Phoenix x1
+
+Bananenbieger69#666 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=9096.0 | K/D/A=30.0/19.0/4.0 | hs=44.26%
+  agents: Reyna x1
+
+Bandito594#9594 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2145.0 | K/D/A=7.0/16.0/4.0 | hs=27.27%
+  agents: Deadlock x1
+
+Barbie#bbz | matchs=1 | cluster=None | win_rate=0.00% | avg_score=980.0 | K/D/A=2.0/6.0/1.0 | hs=15.79%
+  agents: Astra x1
+
+BassemGOAT#213 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4145.0 | K/D/A=15.0/19.0/4.0 | hs=33.33%
+  agents: Clove x1
+
+BayHarborButcher#7777 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1501.0 | K/D/A=6.0/1.0/4.0 | hs=21.43%
+  agents: Sova x1
+
+BeMyDaddy#4297 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3780.0 | K/D/A=13.0/19.0/1.0 | hs=18.18%
+  agents: Jett x1
+
+BeaZ#BeaZ | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7725.0 | K/D/A=28.0/18.0/3.0 | hs=26.09%
+  agents: Jett x1
+
+Beduu#Beduu | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5848.0 | K/D/A=21.0/17.0/5.0 | hs=41.86%
+  agents: Vyse x1
+
+BestWaifuZoro#007 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1376.0 | K/D/A=5.0/5.0/2.0 | hs=5.88%
+  agents: Clove x1
+
+Beteu#Beteu | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6659.0 | K/D/A=27.0/11.0/3.0 | hs=27.27%
+  agents: Gekko x1
+
+Bezyque#sypač | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3181.0 | K/D/A=11.0/6.0/3.0 | hs=24.44%
+  agents: Yoru x1
+
+BierigerBieber#Bier | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2092.0 | K/D/A=6.0/10.0/21.0 | hs=17.65%
+  agents: Skye x1
+
+BigManShaqger#6969 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3167.0 | K/D/A=10.0/21.0/10.0 | hs=5.88%
+  agents: Miks x1
+
+Birnezentauer#8108 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1084.0 | K/D/A=2.0/6.0/3.0 | hs=18.75%
+  agents: Clove x1
+
+Blackluck#8924 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6050.0 | K/D/A=21.0/18.0/6.0 | hs=5.45%
+  agents: Breach x1
+
+Blacky#1954 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6496.0 | K/D/A=23.0/14.0/5.0 | hs=22.50%
+  agents: Sova x1
+
+BlinksLover#love | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3705.0 | K/D/A=12.0/17.0/9.0 | hs=18.75%
+  agents: Fade x1
+
+BobTheBuilder#4467 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5409.0 | K/D/A=20.0/16.0/4.0 | hs=45.24%
+  agents: Sova x1
+
+Bombasticbanana#rat | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6302.0 | K/D/A=22.0/19.0/7.0 | hs=18.33%
+  agents: Jett x1
+
+Bottom frag king#ahhhh | matchs=1 | cluster=None | win_rate=100.00% | avg_score=692.0 | K/D/A=2.0/3.0/3.0 | hs=0.00%
+  agents: Brimstone x1
+
+Bruce VVayne#001 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4250.0 | K/D/A=14.0/12.0/17.0 | hs=26.67%
+  agents: Miks x1
+
+Bylka#7271 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3028.0 | K/D/A=10.0/19.0/5.0 | hs=30.77%
+  agents: Reyna x1
+
+CETNIK1389#BBRS | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1457.0 | K/D/A=3.0/16.0/3.0 | hs=9.09%
+  agents: Yoru x1
+
+CIGOJ#wow | matchs=1 | cluster=None | win_rate=0.00% | avg_score=340.0 | K/D/A=1.0/5.0/0.0 | hs=16.67%
+  agents: Killjoy x1
+
+COOLXTEHAMI#1837 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6711.0 | K/D/A=25.0/15.0/5.0 | hs=23.73%
+  agents: Chamber x1
+
+COtter#1887 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1713.0 | K/D/A=6.0/4.0/3.0 | hs=8.33%
+  agents: Breach x1
+
+CaliKoï#chat | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5938.0 | K/D/A=20.0/16.0/9.0 | hs=21.67%
+  agents: Fade x1
+
+CallmeDaddy#new | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3709.0 | K/D/A=13.0/17.0/3.0 | hs=10.81%
+  agents: Chamber x1
+
+Careless#15722 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=996.0 | K/D/A=4.0/2.0/6.0 | hs=11.11%
+  agents: Deadlock x1
+
+Carl Gallagher#6969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5594.0 | K/D/A=19.0/18.0/4.0 | hs=48.72%
+  agents: Jett x1
+
+ChaseKS#HRT | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6434.0 | K/D/A=24.0/12.0/5.0 | hs=33.33%
+  agents: Jett x1
+
+Chicago#C96 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5947.0 | K/D/A=21.0/17.0/9.0 | hs=34.78%
+  agents: Miks x1
+
+Chimpanzé#cona | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4135.0 | K/D/A=14.0/17.0/9.0 | hs=6.35%
+  agents: Tejo x1
+
+Chino Moreno#Pony | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4963.0 | K/D/A=16.0/11.0/11.0 | hs=21.67%
+  agents: Phoenix x1
+
+ChoquitoCósmico#3724 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5089.0 | K/D/A=17.0/18.0/8.0 | hs=21.82%
+  agents: Gekko x1
+
+ChorizoTactico#A0410 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1796.0 | K/D/A=8.0/2.0/4.0 | hs=46.67%
+  agents: Waylay x1
+
+Cid ツ#UWU | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5577.0 | K/D/A=19.0/19.0/7.0 | hs=35.09%
+  agents: Clove x1
+
+Cinnamøroll#yin | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4255.0 | K/D/A=16.0/11.0/2.0 | hs=34.29%
+  agents: Deadlock x1
+
+Citte#HELL | matchs=1 | cluster=None | win_rate=100.00% | avg_score=9759.0 | K/D/A=35.0/19.0/4.0 | hs=17.80%
+  agents: Phoenix x1
+
+Clutchnooob#noob | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3552.0 | K/D/A=11.0/21.0/12.0 | hs=11.36%
+  agents: Brimstone x1
+
+CmoiBechir#Flexx | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3964.0 | K/D/A=15.0/20.0/4.0 | hs=48.28%
+  agents: Skye x1
+
+Coconut toast#BAO | matchs=1 | cluster=None | win_rate=0.00% | avg_score=70.0 | K/D/A=0.0/6.0/0.0 | hs=0.00%
+  agents: Viper x1
+
+CocretitaDeJamon#wadfo | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6250.0 | K/D/A=23.0/17.0/9.0 | hs=29.09%
+  agents: Waylay x1
+
+Crac#teo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4008.0 | K/D/A=13.0/21.0/3.0 | hs=26.32%
+  agents: Tejo x1
+
+Crackkatze#EZWIN | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4472.0 | K/D/A=16.0/7.0/4.0 | hs=22.00%
+  agents: Tejo x1
+
+Cyberninja#1104 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3873.0 | K/D/A=13.0/11.0/7.0 | hs=35.29%
+  agents: Omen x1
+
+Cymric#1234 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4711.0 | K/D/A=18.0/15.0/6.0 | hs=16.67%
+  agents: Omen x1
+
+D A R K#fd1 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=935.0 | K/D/A=4.0/6.0/2.0 | hs=14.29%
+  agents: KAY/O x1
+
+D0X#2001 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3094.0 | K/D/A=11.0/5.0/3.0 | hs=40.74%
+  agents: Iso x1
+
+D1berius#TBEU0 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4324.0 | K/D/A=15.0/19.0/3.0 | hs=31.71%
+  agents: Tejo x1
+
+DGamet#DEV | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1602.0 | K/D/A=4.0/7.0/5.0 | hs=13.33%
+  agents: Neon x1
+
+DMN keta#farlo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=0.0 | K/D/A=0.0/1.0/0.0 | hs=0.00%
+  agents: Sage x1
+
+Da Big Tiger#KJUL | matchs=1 | cluster=None | win_rate=0.00% | avg_score=565.0 | K/D/A=2.0/9.0/1.0 | hs=20.00%
+  agents: Iso x1
+
+Damjan549#5715 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4288.0 | K/D/A=14.0/10.0/8.0 | hs=32.50%
+  agents: Phoenix x1
+
+DarkDiedDeath#Death | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1415.0 | K/D/A=4.0/7.0/2.0 | hs=10.00%
+  agents: Harbor x1
+
+Darnty#3337 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4674.0 | K/D/A=16.0/16.0/3.0 | hs=24.53%
+  agents: Harbor x1
+
+David01#5957 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=519.0 | K/D/A=2.0/5.0/0.0 | hs=11.11%
+  agents: Yoru x1
+
+Deaconfrost#0709 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2727.0 | K/D/A=12.0/11.0/2.0 | hs=15.79%
+  agents: Deadlock x1
+
+DedyLot#9216 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=902.0 | K/D/A=4.0/4.0/2.0 | hs=62.50%
+  agents: Veto x1
+
+DeinAistZueng#1871 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1707.0 | K/D/A=6.0/9.0/4.0 | hs=19.05%
+  agents: Reyna x1
+
+Deli#555 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1865.0 | K/D/A=6.0/13.0/4.0 | hs=14.81%
+  agents: Omen x1
+
+DemGorlsAintLoya#Gorls | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1608.0 | K/D/A=7.0/5.0/0.0 | hs=35.71%
+  agents: Yoru x1
+
+Detake#361 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5817.0 | K/D/A=19.0/16.0/6.0 | hs=22.41%
+  agents: Phoenix x1
+
+Dhuma#12ga | matchs=1 | cluster=None | win_rate=100.00% | avg_score=507.0 | K/D/A=2.0/1.0/1.0 | hs=42.86%
+  agents: Yoru x1
+
+Die lit だ#yvl | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7474.0 | K/D/A=25.0/20.0/3.0 | hs=30.38%
+  agents: Neon x1
+
+DieHeart#123 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5163.0 | K/D/A=21.0/16.0/4.0 | hs=28.30%
+  agents: Phoenix x1
+
+Diessipatore#013 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2875.0 | K/D/A=10.0/2.0/2.0 | hs=13.16%
+  agents: Iso x1
+
+Diluc#0812 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3339.0 | K/D/A=13.0/5.0/2.0 | hs=20.00%
+  agents: Killjoy x1
+
+Dimaa7#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4173.0 | K/D/A=13.0/15.0/2.0 | hs=16.07%
+  agents: Viper x1
+
+Don junior#Mafia | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6780.0 | K/D/A=23.0/18.0/4.0 | hs=25.64%
+  agents: Clove x1
+
+DrPaper#4471 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2327.0 | K/D/A=8.0/13.0/1.0 | hs=35.00%
+  agents: Reyna x1
+
+DracoSapio#0109 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=160.0 | K/D/A=0.0/5.0/4.0 | hs=0.00%
+  agents: Waylay x1
+
+Dragon#ReZR0 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4748.0 | K/D/A=15.0/17.0/10.0 | hs=19.18%
+  agents: Clove x1
+
+DrahteselDennis#6969 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4476.0 | K/D/A=17.0/10.0/1.0 | hs=23.08%
+  agents: Jett x1
+
+Drico#2xx | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2477.0 | K/D/A=8.0/12.0/1.0 | hs=26.92%
+  agents: Jett x1
+
+Driozz#1602 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4590.0 | K/D/A=16.0/17.0/3.0 | hs=50.00%
+  agents: Chamber x1
+
+DrippyNippy#1137 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=202.0 | K/D/A=1.0/3.0/0.0 | hs=0.00%
+  agents: Deadlock x1
+
+E corp Lover#Saul | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1266.0 | K/D/A=4.0/7.0/0.0 | hs=2.04%
+  agents: Waylay x1
+
+E1nfachVr0n1#Prof | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3613.0 | K/D/A=11.0/19.0/9.0 | hs=14.81%
+  agents: Miks x1
+
+E60#hollw | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2865.0 | K/D/A=11.0/5.0/1.0 | hs=40.00%
+  agents: Jett x1
+
+EKlBYO#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2909.0 | K/D/A=10.0/9.0/4.0 | hs=2.22%
+  agents: Sova x1
+
+EZYY#6361 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=225.0 | K/D/A=0.0/4.0/1.0 | hs=0.00%
+  agents: KAY/O x1
+
+Eissa69#3250 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=800.0 | K/D/A=3.0/9.0/2.0 | hs=28.57%
+  agents: Yoru x1
+
+Eph 2 89#777 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2469.0 | K/D/A=8.0/11.0/0.0 | hs=42.11%
+  agents: Omen x1
+
+EpsyPok#29666 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1095.0 | K/D/A=4.0/7.0/0.0 | hs=50.00%
+  agents: Yoru x1
+
+Ercantzz#tanga | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1410.0 | K/D/A=6.0/4.0/0.0 | hs=21.43%
+  agents: Jett x1
+
+ErdbeerstandEmil#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2932.0 | K/D/A=11.0/8.0/5.0 | hs=21.88%
+  agents: Vyse x1
+
+Erza#1427 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1006.0 | K/D/A=3.0/8.0/1.0 | hs=4.55%
+  agents: Veto x1
+
+Evya#7419 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5393.0 | K/D/A=18.0/16.0/7.0 | hs=27.59%
+  agents: Skye x1
+
+Exel#2008 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=449.0 | K/D/A=2.0/8.0/1.0 | hs=33.33%
+  agents: Reyna x1
+
+EziRio#8724 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=557.0 | K/D/A=2.0/8.0/1.0 | hs=14.29%
+  agents: Waylay x1
+
+Ezio#hoi | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1533.0 | K/D/A=5.0/8.0/4.0 | hs=4.55%
+  agents: Breach x1
+
+FBI OPEN UP BOOM#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4233.0 | K/D/A=15.0/17.0/4.0 | hs=26.19%
+  agents: Deadlock x1
+
+FCS BabaYaga#8947 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5700.0 | K/D/A=19.0/13.0/13.0 | hs=24.56%
+  agents: Miks x1
+
+FFKS reapter#FFKS | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2059.0 | K/D/A=9.0/11.0/5.0 | hs=22.73%
+  agents: Sage x1
+
+FNC M4tad0ra#AURA | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3821.0 | K/D/A=13.0/19.0/1.0 | hs=26.09%
+  agents: Neon x1
+
+FNC saglomos#0302 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1979.0 | K/D/A=8.0/4.0/1.0 | hs=31.58%
+  agents: Vyse x1
+
+FRUMSNAB#DZD | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1170.0 | K/D/A=5.0/6.0/3.0 | hs=4.00%
+  agents: Neon x1
+
+Factboy921#2591 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4541.0 | K/D/A=14.0/20.0/7.0 | hs=17.72%
+  agents: Viper x1
+
+Ferb#vldt | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3719.0 | K/D/A=13.0/13.0/3.0 | hs=25.71%
+  agents: Clove x1
+
+Fitz Chevalerie#Fan | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2645.0 | K/D/A=8.0/16.0/2.0 | hs=6.25%
+  agents: Jett x1
+
+Fives#Chama | matchs=1 | cluster=None | win_rate=0.00% | avg_score=759.0 | K/D/A=2.0/8.0/2.0 | hs=50.00%
+  agents: Brimstone x1
+
+Flamara#eevee | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2595.0 | K/D/A=9.0/19.0/2.0 | hs=4.76%
+  agents: Iso x1
+
+FlexFexx#DVI | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5099.0 | K/D/A=17.0/11.0/6.0 | hs=20.00%
+  agents: Vyse x1
+
+FrankTheFrog#2739 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3848.0 | K/D/A=12.0/7.0/3.0 | hs=37.93%
+  agents: Neon x1
+
+FrazerisDAboss#BOSS | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2332.0 | K/D/A=7.0/9.0/2.0 | hs=38.10%
+  agents: Veto x1
+
+Freedom#6262 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7417.0 | K/D/A=25.0/18.0/5.0 | hs=17.50%
+  agents: Raze x1
+
+FuusenGamu#cutie | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4805.0 | K/D/A=16.0/17.0/13.0 | hs=15.25%
+  agents: Miks x1
+
+GHARRAD#UL gg | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1437.0 | K/D/A=5.0/7.0/5.0 | hs=28.57%
+  agents: Gekko x1
+
+GODGHOST#UWU | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6233.0 | K/D/A=22.0/13.0/4.0 | hs=12.68%
+  agents: Reyna x1
+
+GOJO#XG90 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=992.0 | K/D/A=3.0/4.0/2.0 | hs=21.43%
+  agents: Phoenix x1
+
+Gabriel#swag | matchs=1 | cluster=None | win_rate=100.00% | avg_score=820.0 | K/D/A=3.0/8.0/1.0 | hs=37.50%
+  agents: Veto x1
+
+Gamertia#1904 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1267.0 | K/D/A=4.0/13.0/3.0 | hs=11.76%
+  agents: Miks x1
+
+GareKsFR#63380 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3589.0 | K/D/A=12.0/23.0/3.0 | hs=34.48%
+  agents: Deadlock x1
+
+GemaltO#GEM83 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1431.0 | K/D/A=6.0/7.0/0.0 | hs=0.00%
+  agents: Phoenix x1
+
+GhostofDrip#5398 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2840.0 | K/D/A=10.0/6.0/2.0 | hs=11.86%
+  agents: Jett x1
+
+Giany#6876 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4712.0 | K/D/A=16.0/15.0/12.0 | hs=29.41%
+  agents: Omen x1
+
+GoNext#bro | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5683.0 | K/D/A=20.0/14.0/7.0 | hs=15.52%
+  agents: Jett x1
+
+GoSOLOSayYOLO#LFT | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1417.0 | K/D/A=5.0/3.0/2.0 | hs=4.17%
+  agents: Killjoy x1
+
+Gold Demon#7845 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3592.0 | K/D/A=14.0/13.0/4.0 | hs=15.00%
+  agents: Jett x1
+
+Gottlos#1111 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7363.0 | K/D/A=29.0/12.0/7.0 | hs=38.10%
+  agents: Clove x1
+
+Gotyyy999#999 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5099.0 | K/D/A=18.0/11.0/5.0 | hs=25.81%
+  agents: Reyna x1
+
+Gouru#2934 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2516.0 | K/D/A=10.0/3.0/4.0 | hs=20.00%
+  agents: Reyna x1
+
+Gureses#3475 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=8732.0 | K/D/A=33.0/12.0/4.0 | hs=30.99%
+  agents: Iso x1
+
+H4T6thH#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3456.0 | K/D/A=12.0/17.0/4.0 | hs=19.57%
+  agents: Breach x1
+
+HACK3D#444 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=594.0 | K/D/A=2.0/5.0/5.0 | hs=20.00%
+  agents: Fade x1
+
+HFL barto#JoJo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2927.0 | K/D/A=11.0/15.0/2.0 | hs=26.92%
+  agents: KAY/O x1
+
+Halal#ceo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1952.0 | K/D/A=7.0/5.0/1.0 | hs=19.23%
+  agents: Harbor x1
+
+Han#2416 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=39.0 | K/D/A=0.0/9.0/0.0 | hs=0.00%
+  agents: Omen x1
+
+Hani#1101 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3199.0 | K/D/A=13.0/17.0/6.0 | hs=29.41%
+  agents: Sage x1
+
+HannahMorgana#dsny | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1464.0 | K/D/A=4.0/8.0/3.0 | hs=0.00%
+  agents: Iso x1
+
+HarpooN#1903 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3415.0 | K/D/A=11.0/7.0/4.0 | hs=21.21%
+  agents: Waylay x1
+
+Harry#2PAC | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1811.0 | K/D/A=7.0/5.0/0.0 | hs=47.06%
+  agents: Cypher x1
+
+Haybabam#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3263.0 | K/D/A=10.0/18.0/14.0 | hs=16.00%
+  agents: Skye x1
+
+Heavenly#Inf | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1323.0 | K/D/A=4.0/2.0/6.0 | hs=11.76%
+  agents: Phoenix x1
+
+Helmerinoz#Rizz | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5000.0 | K/D/A=18.0/16.0/3.0 | hs=23.81%
+  agents: Iso x1
+
+Hitman0fGods#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2904.0 | K/D/A=10.0/13.0/5.0 | hs=14.71%
+  agents: Skye x1
+
+HodeoFachkraft#8697 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5395.0 | K/D/A=19.0/15.0/8.0 | hs=45.45%
+  agents: Sova x1
+
+Hooty#8452 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4811.0 | K/D/A=16.0/14.0/4.0 | hs=35.71%
+  agents: Jett x1
+
+Hxli#2305 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=725.0 | K/D/A=3.0/5.0/5.0 | hs=7.14%
+  agents: Harbor x1
+
+I Raise You#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4171.0 | K/D/A=13.0/6.0/3.0 | hs=15.38%
+  agents: Raze x1
+
+I miss her#ULP | matchs=1 | cluster=None | win_rate=0.00% | avg_score=7254.0 | K/D/A=27.0/19.0/1.0 | hs=54.35%
+  agents: Jett x1
+
+IGotNoBrain#5322 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4710.0 | K/D/A=18.0/11.0/1.0 | hs=56.67%
+  agents: Jett x1
+
+IMA#1212 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=955.0 | K/D/A=3.0/2.0/2.0 | hs=14.29%
+  agents: Sova x1
+
+INoScopedWingman#Meow | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5741.0 | K/D/A=21.0/11.0/7.0 | hs=27.78%
+  agents: Sage x1
+
+IPiirox#420 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3212.0 | K/D/A=11.0/20.0/3.0 | hs=31.71%
+  agents: Fade x1
+
+IS1b3b45d074018e#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2696.0 | K/D/A=9.0/16.0/5.0 | hs=26.67%
+  agents: KAY/O x1
+
+IWhiffForWomen#Mika | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1906.0 | K/D/A=7.0/4.0/7.0 | hs=6.25%
+  agents: Iso x1
+
+Ichi#5205 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3076.0 | K/D/A=12.0/19.0/6.0 | hs=34.62%
+  agents: Skye x1
+
+Icyy#cute | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1752.0 | K/D/A=6.0/7.0/3.0 | hs=33.33%
+  agents: Deadlock x1
+
+Im Fvcking Tired#Sleep | matchs=1 | cluster=None | win_rate=100.00% | avg_score=697.0 | K/D/A=3.0/4.0/2.0 | hs=60.00%
+  agents: Deadlock x1
+
+Intercorn#1337 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1133.0 | K/D/A=5.0/4.0/1.0 | hs=11.76%
+  agents: Chamber x1
+
+Ippy#2002 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1613.0 | K/D/A=6.0/5.0/2.0 | hs=55.56%
+  agents: Sage x1
+
+IraPitzz#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3885.0 | K/D/A=15.0/10.0/5.0 | hs=22.22%
+  agents: Brimstone x1
+
+Iroha#suki | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6446.0 | K/D/A=24.0/12.0/8.0 | hs=20.25%
+  agents: Cypher x1
+
+Itsuun#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1443.0 | K/D/A=4.0/19.0/3.0 | hs=20.00%
+  agents: Fade x1
+
+J I M#HEHE | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2359.0 | K/D/A=9.0/5.0/1.0 | hs=33.33%
+  agents: Neon x1
+
+JeanJoester#bean | matchs=1 | cluster=None | win_rate=0.00% | avg_score=675.0 | K/D/A=2.0/7.0/0.0 | hs=33.33%
+  agents: KAY/O x1
+
+Jerry#tmbte | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3937.0 | K/D/A=13.0/7.0/5.0 | hs=24.49%
+  agents: Sova x1
+
+JetiTV#jeti | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6341.0 | K/D/A=22.0/17.0/10.0 | hs=32.31%
+  agents: Miks x1
+
+Jimy#7474 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=110.0 | K/D/A=0.0/4.0/0.0 | hs=0.00%
+  agents: Cypher x1
+
+John Doe#069 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4068.0 | K/D/A=13.0/14.0/5.0 | hs=23.08%
+  agents: Harbor x1
+
+JohnPork#92i | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3609.0 | K/D/A=10.0/14.0/3.0 | hs=24.56%
+  agents: Neon x1
+
+Joklops#9247 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4465.0 | K/D/A=15.0/9.0/7.0 | hs=23.73%
+  agents: Phoenix x1
+
+JonasMHW#12345 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3104.0 | K/D/A=12.0/17.0/3.0 | hs=15.00%
+  agents: Omen x1
+
+Jugo de Mipalo#3078 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6249.0 | K/D/A=24.0/17.0/5.0 | hs=21.52%
+  agents: Chamber x1
+
+KEEFKeta#999 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2691.0 | K/D/A=10.0/7.0/2.0 | hs=15.38%
+  agents: Astra x1
+
+KIRA#xCLS | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1258.0 | K/D/A=5.0/8.0/3.0 | hs=3.85%
+  agents: Gekko x1
+
+KODA1020#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2104.0 | K/D/A=7.0/7.0/6.0 | hs=7.41%
+  agents: Yoru x1
+
+KaiizoU UwU#4771 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3877.0 | K/D/A=12.0/16.0/9.0 | hs=8.06%
+  agents: Jett x1
+
+Kame4#EUNE | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1195.0 | K/D/A=5.0/5.0/2.0 | hs=15.00%
+  agents: Neon x1
+
+Kapitän von Nick#394 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1516.0 | K/D/A=5.0/6.0/1.0 | hs=20.00%
+  agents: Omen x1
+
+Katotas#0216 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6946.0 | K/D/A=22.0/21.0/5.0 | hs=26.44%
+  agents: Reyna x1
+
+Kctya#0000 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2916.0 | K/D/A=9.0/18.0/6.0 | hs=27.78%
+  agents: Clove x1
+
+Keksae#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2702.0 | K/D/A=9.0/20.0/7.0 | hs=12.07%
+  agents: Sage x1
+
+Kistzu#Love | matchs=1 | cluster=None | win_rate=0.00% | avg_score=0.0 | K/D/A=0.0/5.0/0.0 | hs=0.00%
+  agents: Jett x1
+
+Kiwi εïз#4936 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=779.0 | K/D/A=2.0/6.0/6.0 | hs=0.00%
+  agents: Iso x1
+
+Kkbhai#22090 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2503.0 | K/D/A=7.0/19.0/2.0 | hs=25.00%
+  agents: Neon x1
+
+KlemmbrettUschi#34774 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4470.0 | K/D/A=17.0/10.0/3.0 | hs=39.53%
+  agents: Sova x1
+
+Klippom#2501 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7122.0 | K/D/A=26.0/10.0/5.0 | hs=10.78%
+  agents: Neon x1
+
+Kohaku Ichimura#Moon | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2990.0 | K/D/A=11.0/15.0/1.0 | hs=48.15%
+  agents: Jett x1
+
+Krispy09#1999 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=916.0 | K/D/A=4.0/5.0/3.0 | hs=0.00%
+  agents: Raze x1
+
+Kroma#coco | matchs=1 | cluster=None | win_rate=0.00% | avg_score=852.0 | K/D/A=2.0/14.0/4.0 | hs=14.29%
+  agents: Fade x1
+
+Kuckie#6969 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5654.0 | K/D/A=21.0/6.0/1.0 | hs=16.18%
+  agents: Deadlock x1
+
+Kukoldio#sac | matchs=1 | cluster=None | win_rate=100.00% | avg_score=610.0 | K/D/A=2.0/3.0/1.0 | hs=10.00%
+  agents: Phoenix x1
+
+Kuromi ッ#KRM | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2682.0 | K/D/A=8.0/19.0/3.0 | hs=36.00%
+  agents: Jett x1
+
+KöldökGod#LYUK | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3003.0 | K/D/A=10.0/9.0/5.0 | hs=23.33%
+  agents: Sage x1
+
+L9 SL4VERY#BOB | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6711.0 | K/D/A=22.0/21.0/6.0 | hs=33.87%
+  agents: Clove x1
+
+LBC Blue#LBC | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2689.0 | K/D/A=9.0/13.0/3.0 | hs=16.67%
+  agents: Tejo x1
+
+LBC Icarus#Jura1 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3530.0 | K/D/A=11.0/16.0/7.0 | hs=25.53%
+  agents: Miks x1
+
+LBC Shadow#0606 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=921.0 | K/D/A=2.0/17.0/6.0 | hs=15.38%
+  agents: Deadlock x1
+
+LETMECOOK#jwgsb | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4460.0 | K/D/A=16.0/10.0/5.0 | hs=29.73%
+  agents: Reyna x1
+
+LLphEi#6660 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3791.0 | K/D/A=12.0/14.0/4.0 | hs=17.54%
+  agents: Reyna x1
+
+LaBecane73i#6292 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5403.0 | K/D/A=21.0/16.0/2.0 | hs=26.00%
+  agents: Chamber x1
+
+LaGyss#potat | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6640.0 | K/D/A=22.0/16.0/2.0 | hs=26.23%
+  agents: Chamber x1
+
+Lady and a cramp#444 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=794.0 | K/D/A=3.0/7.0/3.0 | hs=5.56%
+  agents: Clove x1
+
+LasseMcFly#Döner | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6297.0 | K/D/A=22.0/19.0/2.0 | hs=35.19%
+  agents: Iso x1
+
+Lastclutch#1501 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3543.0 | K/D/A=12.0/14.0/6.0 | hs=14.04%
+  agents: Sage x1
+
+Lauren2008#Twitc | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5150.0 | K/D/A=20.0/12.0/7.0 | hs=34.09%
+  agents: Sage x1
+
+LazeN#roti | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1629.0 | K/D/A=6.0/20.0/2.0 | hs=12.50%
+  agents: Jett x1
+
+Lexdysic#BEAN | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2947.0 | K/D/A=10.0/5.0/4.0 | hs=7.32%
+  agents: Cypher x1
+
+LilKennedy#7700 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=545.0 | K/D/A=2.0/7.0/1.0 | hs=25.00%
+  agents: Skye x1
+
+Lo0kupCz#5110 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1238.0 | K/D/A=3.0/5.0/1.0 | hs=9.09%
+  agents: Chamber x1
+
+Lost from Light#180 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1839.0 | K/D/A=7.0/9.0/4.0 | hs=30.43%
+  agents: Breach x1
+
+LoveYourself#tgirl | matchs=1 | cluster=None | win_rate=0.00% | avg_score=592.0 | K/D/A=1.0/6.0/1.0 | hs=0.00%
+  agents: Omen x1
+
+Low perforMANce#999 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2772.0 | K/D/A=9.0/14.0/2.0 | hs=25.00%
+  agents: Jett x1
+
+LuaTane#1273 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6222.0 | K/D/A=21.0/14.0/4.0 | hs=22.39%
+  agents: Raze x1
+
+Luro#5272 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4296.0 | K/D/A=16.0/9.0/4.0 | hs=14.55%
+  agents: Cypher x1
+
+LuurdClassic#5795 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=7498.0 | K/D/A=28.0/15.0/3.0 | hs=17.57%
+  agents: Breach x1
+
+Lux Exodus#balou | matchs=1 | cluster=None | win_rate=100.00% | avg_score=9192.0 | K/D/A=35.0/9.0/9.0 | hs=17.89%
+  agents: Sage x1
+
+M8 Wick3nd#M8WIN | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3030.0 | K/D/A=9.0/14.0/4.0 | hs=20.00%
+  agents: Sage x1
+
+MARGIELA#INRI | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4535.0 | K/D/A=16.0/13.0/4.0 | hs=25.00%
+  agents: Waylay x1
+
+MO23#7254 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=846.0 | K/D/A=3.0/6.0/4.0 | hs=0.00%
+  agents: Reyna x1
+
+MS24#2002 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3099.0 | K/D/A=12.0/4.0/2.0 | hs=27.78%
+  agents: Killjoy x1
+
+MSA Ruling#4736 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1178.0 | K/D/A=4.0/5.0/1.0 | hs=15.38%
+  agents: Omen x1
+
+Mabli#555 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3913.0 | K/D/A=12.0/14.0/4.0 | hs=43.33%
+  agents: Clove x1
+
+MadMax#2227 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=277.0 | K/D/A=1.0/8.0/0.0 | hs=0.00%
+  agents: Raze x1
+
+Madalina#6907 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=498.0 | K/D/A=3.0/1.0/0.0 | hs=14.29%
+  agents: Harbor x1
+
+Maeliszzz#5189 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1040.0 | K/D/A=3.0/13.0/2.0 | hs=13.33%
+  agents: Omen x1
+
+Mahes#69000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5279.0 | K/D/A=19.0/16.0/3.0 | hs=27.27%
+  agents: Fade x1
+
+Maigret#1931 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3088.0 | K/D/A=10.0/9.0/4.0 | hs=12.00%
+  agents: Brimstone x1
+
+Maitre RibZ#2201 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3609.0 | K/D/A=12.0/14.0/3.0 | hs=24.14%
+  agents: Chamber x1
+
+Malboro Silver#2008 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6536.0 | K/D/A=22.0/20.0/1.0 | hs=30.36%
+  agents: Iso x1
+
+Mama mia#0003 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1000.0 | K/D/A=4.0/5.0/0.0 | hs=12.50%
+  agents: Chamber x1
+
+Mariaa#2222 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5650.0 | K/D/A=20.0/18.0/16.0 | hs=30.91%
+  agents: Miks x1
+
+Marocks#marok | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1206.0 | K/D/A=5.0/6.0/0.0 | hs=45.45%
+  agents: KAY/O x1
+
+Marsolino#123 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6121.0 | K/D/A=25.0/10.0/3.0 | hs=36.59%
+  agents: Jett x1
+
+Mart#7260 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=518.0 | K/D/A=2.0/5.0/1.0 | hs=40.00%
+  agents: Viper x1
+
+Master Mu#010 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2705.0 | K/D/A=9.0/14.0/9.0 | hs=10.00%
+  agents: Breach x1
+
+Mattaitas#4024 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1244.0 | K/D/A=3.0/6.0/6.0 | hs=18.52%
+  agents: KAY/O x1
+
+MatthewX46#4527 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1171.0 | K/D/A=4.0/10.0/1.0 | hs=33.33%
+  agents: Cypher x1
+
+Max#67420 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1609.0 | K/D/A=4.0/5.0/2.0 | hs=41.18%
+  agents: Astra x1
+
+Maxys#667 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3859.0 | K/D/A=13.0/17.0/6.0 | hs=13.79%
+  agents: Omen x1
+
+Meatloaf#food | matchs=1 | cluster=None | win_rate=100.00% | avg_score=365.0 | K/D/A=0.0/5.0/4.0 | hs=0.00%
+  agents: Reyna x1
+
+Meeri3333#7634 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2181.0 | K/D/A=8.0/6.0/1.0 | hs=11.54%
+  agents: Iso x1
+
+Melanie#kirk | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4405.0 | K/D/A=14.0/18.0/7.0 | hs=19.15%
+  agents: Chamber x1
+
+Metro Redux#EUNE | matchs=1 | cluster=None | win_rate=100.00% | avg_score=278.0 | K/D/A=1.0/3.0/1.0 | hs=33.33%
+  agents: Chamber x1
+
+Mial#6996 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1967.0 | K/D/A=7.0/6.0/5.0 | hs=25.00%
+  agents: Chamber x1
+
+Midas#B3333 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5601.0 | K/D/A=21.0/9.0/1.0 | hs=15.15%
+  agents: Chamber x1
+
+Mikeymanj2008#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=444.0 | K/D/A=1.0/7.0/3.0 | hs=0.00%
+  agents: Gekko x1
+
+Miles#CR777 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3525.0 | K/D/A=13.0/6.0/0.0 | hs=52.38%
+  agents: Jett x1
+
+Minazuki#972 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4631.0 | K/D/A=17.0/13.0/3.0 | hs=27.66%
+  agents: Killjoy x1
+
+MinoriNao#762 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=985.0 | K/D/A=4.0/6.0/2.0 | hs=6.25%
+  agents: Brimstone x1
+
+Misapisa007#4300 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=745.0 | K/D/A=2.0/5.0/1.0 | hs=11.11%
+  agents: Yoru x1
+
+Mks#027 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5917.0 | K/D/A=21.0/16.0/3.0 | hs=6.41%
+  agents: Raze x1
+
+Modded#9999 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=10423.0 | K/D/A=36.0/20.0/2.0 | hs=32.56%
+  agents: Jett x1
+
+Moesenmoerser#UWU | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1697.0 | K/D/A=7.0/7.0/1.0 | hs=40.00%
+  agents: Waylay x1
+
+Mokhtar05#0619 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1538.0 | K/D/A=4.0/6.0/4.0 | hs=22.22%
+  agents: Sova x1
+
+MommyChill#Beast | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4938.0 | K/D/A=18.0/18.0/4.0 | hs=25.53%
+  agents: Sage x1
+
+MommyEnjoyer#OPMBB | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4747.0 | K/D/A=17.0/17.0/5.0 | hs=42.86%
+  agents: Phoenix x1
+
+Monicα#BING | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2535.0 | K/D/A=10.0/5.0/0.0 | hs=25.00%
+  agents: Skye x1
+
+MonkyFonky#RAP | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1235.0 | K/D/A=5.0/6.0/1.0 | hs=5.26%
+  agents: Harbor x1
+
+MorticiaAddams#6969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=633.0 | K/D/A=2.0/5.0/2.0 | hs=8.33%
+  agents: Veto x1
+
+Mr Ace#Zenin | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3816.0 | K/D/A=14.0/14.0/12.0 | hs=40.74%
+  agents: Miks x1
+
+MrSisterFister12#1112 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4348.0 | K/D/A=16.0/16.0/3.0 | hs=7.84%
+  agents: Chamber x1
+
+Mrs Cherry#Cake | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4401.0 | K/D/A=14.0/16.0/1.0 | hs=8.22%
+  agents: Raze x1
+
+Mubariz#3434 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=654.0 | K/D/A=2.0/5.0/1.0 | hs=0.00%
+  agents: Cypher x1
+
+Mugiwara#7Ryuu | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3242.0 | K/D/A=11.0/15.0/5.0 | hs=13.64%
+  agents: Gekko x1
+
+Muruenen#7834 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1908.0 | K/D/A=7.0/13.0/12.0 | hs=10.00%
+  agents: Sage x1
+
+MyAimSuck#heh | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3460.0 | K/D/A=11.0/21.0/3.0 | hs=31.03%
+  agents: Reyna x1
+
+Mαrlon#xxx | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2227.0 | K/D/A=8.0/15.0/3.0 | hs=15.38%
+  agents: Jett x1
+
+N1TRO ツ#ESP | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4939.0 | K/D/A=19.0/12.0/1.0 | hs=48.39%
+  agents: Iso x1
+
+NEsTHoR#1798 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2962.0 | K/D/A=11.0/5.0/1.0 | hs=39.39%
+  agents: Viper x1
+
+NONO#6954 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2361.0 | K/D/A=8.0/7.0/2.0 | hs=19.35%
+  agents: Yoru x1
+
+NagiSeishirôô#000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3993.0 | K/D/A=13.0/17.0/2.0 | hs=48.28%
+  agents: Jett x1
+
+Nass9#4485 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1988.0 | K/D/A=8.0/14.0/5.0 | hs=7.14%
+  agents: Fade x1
+
+Nazhal#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4156.0 | K/D/A=13.0/17.0/11.0 | hs=3.45%
+  agents: Brimstone x1
+
+NeTlight#off | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3146.0 | K/D/A=10.0/8.0/6.0 | hs=10.00%
+  agents: Sage x1
+
+Nemooo#3001 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=346.0 | K/D/A=2.0/3.0/1.0 | hs=33.33%
+  agents: Sage x1
+
+Nil1001#8447 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2352.0 | K/D/A=7.0/7.0/5.0 | hs=7.14%
+  agents: Reyna x1
+
+Nkarabatson#5123 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2505.0 | K/D/A=10.0/14.0/2.0 | hs=14.71%
+  agents: Tejo x1
+
+No one noticed#0000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4011.0 | K/D/A=14.0/17.0/6.0 | hs=33.33%
+  agents: Omen x1
+
+NoS3xforIron#6969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=444.0 | K/D/A=0.0/9.0/1.0 | hs=8.33%
+  agents: Tejo x1
+
+Nokipallero#6969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1251.0 | K/D/A=4.0/18.0/1.0 | hs=15.79%
+  agents: Skye x1
+
+Nolèche NoKayn#5520 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4805.0 | K/D/A=16.0/14.0/1.0 | hs=16.33%
+  agents: Chamber x1
+
+Nom#2650 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5411.0 | K/D/A=18.0/18.0/4.0 | hs=13.33%
+  agents: Phoenix x1
+
+NortghSlyr#521 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=209.0 | K/D/A=0.0/7.0/3.0 | hs=33.33%
+  agents: Phoenix x1
+
+NotBadSlayerr#GOTA | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2493.0 | K/D/A=7.0/13.0/10.0 | hs=19.23%
+  agents: Miks x1
+
+Nurmagomedovツ#SMASH | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2714.0 | K/D/A=11.0/11.0/3.0 | hs=25.00%
+  agents: Fade x1
+
+OPnoSkill#facts | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7292.0 | K/D/A=29.0/14.0/4.0 | hs=12.04%
+  agents: Neon x1
+
+Okalage#123 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4242.0 | K/D/A=17.0/18.0/5.0 | hs=38.46%
+  agents: Omen x1
+
+Okami#667 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2272.0 | K/D/A=8.0/3.0/5.0 | hs=21.74%
+  agents: KAY/O x1
+
+OriGinS#Down | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1559.0 | K/D/A=4.0/8.0/5.0 | hs=17.24%
+  agents: Fade x1
+
+Overexcited#JINX | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3626.0 | K/D/A=11.0/16.0/3.0 | hs=15.38%
+  agents: Neon x1
+
+Oxygen#2262 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5547.0 | K/D/A=20.0/20.0/5.0 | hs=31.25%
+  agents: Fade x1
+
+P01Z0N#MMB | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2168.0 | K/D/A=8.0/13.0/1.0 | hs=15.62%
+  agents: Viper x1
+
+PEKAKA ZÖHRAB#0000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4437.0 | K/D/A=13.0/22.0/9.0 | hs=15.38%
+  agents: Phoenix x1
+
+POIL#1234 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3987.0 | K/D/A=16.0/10.0/3.0 | hs=6.25%
+  agents: Sova x1
+
+POPPINSWING#NnN | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1440.0 | K/D/A=4.0/13.0/4.0 | hs=13.64%
+  agents: Reyna x1
+
+PROXY95#PROXY | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2228.0 | K/D/A=6.0/16.0/3.0 | hs=31.58%
+  agents: Phoenix x1
+
+PUFFMANGO67#8782 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3483.0 | K/D/A=12.0/17.0/2.0 | hs=25.00%
+  agents: Iso x1
+
+PaCMaNx#420 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4290.0 | K/D/A=16.0/24.0/5.0 | hs=33.33%
+  agents: Clove x1
+
+PadaoneKenobi#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1109.0 | K/D/A=4.0/5.0/1.0 | hs=14.29%
+  agents: Yoru x1
+
+Pain#haaaa | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2009.0 | K/D/A=8.0/6.0/2.0 | hs=7.14%
+  agents: Yoru x1
+
+PalatroO#5217 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1400.0 | K/D/A=6.0/4.0/2.0 | hs=8.33%
+  agents: Reyna x1
+
+Pale Sute#7912 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7337.0 | K/D/A=26.0/13.0/5.0 | hs=25.68%
+  agents: Reyna x1
+
+Panda#Q450 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4130.0 | K/D/A=15.0/14.0/5.0 | hs=14.63%
+  agents: Omen x1
+
+Paprichaos#1234 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6538.0 | K/D/A=24.0/17.0/2.0 | hs=29.82%
+  agents: Tejo x1
+
+Paradox#BJK77 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=895.0 | K/D/A=1.0/8.0/5.0 | hs=29.41%
+  agents: Sage x1
+
+Paskuda#9999 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1753.0 | K/D/A=5.0/8.0/6.0 | hs=10.00%
+  agents: Skye x1
+
+PastequeEnBoite#1561 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3625.0 | K/D/A=14.0/15.0/4.0 | hs=17.02%
+  agents: Iso x1
+
+Pau239#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3090.0 | K/D/A=11.0/17.0/6.0 | hs=4.65%
+  agents: Phoenix x1
+
+Piliono#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1107.0 | K/D/A=4.0/3.0/3.0 | hs=18.18%
+  agents: Phoenix x1
+
+Pilpau#98098 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3598.0 | K/D/A=13.0/4.0/8.0 | hs=32.14%
+  agents: Omen x1
+
+Pluttos#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4665.0 | K/D/A=14.0/14.0/3.0 | hs=31.34%
+  agents: Waylay x1
+
+Portu#2965 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1119.0 | K/D/A=3.0/21.0/1.0 | hs=25.00%
+  agents: Miks x1
+
+PrinceBoatengツ#888 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2538.0 | K/D/A=9.0/7.0/3.0 | hs=11.63%
+  agents: Vyse x1
+
+Princess ツ#GAY | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2533.0 | K/D/A=8.0/14.0/2.0 | hs=28.00%
+  agents: Neon x1
+
+Project A#GOAT | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4569.0 | K/D/A=17.0/15.0/6.0 | hs=40.91%
+  agents: Miks x1
+
+Prometheus2745#GRC | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1916.0 | K/D/A=6.0/7.0/6.0 | hs=19.05%
+  agents: Omen x1
+
+PrudaDE#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=489.0 | K/D/A=1.0/2.0/2.0 | hs=0.00%
+  agents: Vyse x1
+
+Pvnda#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3390.0 | K/D/A=11.0/16.0/8.0 | hs=18.18%
+  agents: Sage x1
+
+QKie#luk1 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1822.0 | K/D/A=6.0/5.0/4.0 | hs=31.58%
+  agents: Veto x1
+
+QarinQutabi#8898 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2934.0 | K/D/A=10.0/17.0/10.0 | hs=3.39%
+  agents: Cypher x1
+
+R4tAtAk#30769 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1874.0 | K/D/A=7.0/6.0/0.0 | hs=16.00%
+  agents: Gekko x1
+
+RNX Yanis#RNX | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1632.0 | K/D/A=5.0/6.0/2.0 | hs=15.79%
+  agents: Yoru x1
+
+RaZack#1714 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4402.0 | K/D/A=14.0/19.0/7.0 | hs=14.71%
+  agents: Fade x1
+
+Rasloun#primo | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5204.0 | K/D/A=19.0/15.0/14.0 | hs=47.37%
+  agents: Miks x1
+
+Ravendt#chaos | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2914.0 | K/D/A=11.0/6.0/3.0 | hs=19.05%
+  agents: Vyse x1
+
+Rayman#7203 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6688.0 | K/D/A=26.0/10.0/3.0 | hs=42.86%
+  agents: Chamber x1
+
+Rayzen ツ#667 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4525.0 | K/D/A=13.0/20.0/11.0 | hs=13.55%
+  agents: Neon x1
+
+Razmo#3412 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5295.0 | K/D/A=19.0/14.0/5.0 | hs=28.85%
+  agents: Phoenix x1
+
+RealBackSheep#Ninj4 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2081.0 | K/D/A=7.0/8.0/3.0 | hs=14.71%
+  agents: Waylay x1
+
+RedPowerCraftV2#4002 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=8238.0 | K/D/A=26.0/20.0/10.0 | hs=17.39%
+  agents: Sage x1
+
+Regiez#9138 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=594.0 | K/D/A=1.0/4.0/2.0 | hs=33.33%
+  agents: Waylay x1
+
+Resko#23321 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2124.0 | K/D/A=9.0/7.0/1.0 | hs=23.81%
+  agents: Viper x1
+
+Restriction#Inf | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2371.0 | K/D/A=10.0/2.0/0.0 | hs=13.79%
+  agents: Gekko x1
+
+Ri1min#шнек | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1849.0 | K/D/A=7.0/6.0/2.0 | hs=38.89%
+  agents: Waylay x1
+
+Rockcube123#8363 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=865.0 | K/D/A=3.0/7.0/1.0 | hs=5.56%
+  agents: Phoenix x1
+
+Rolling Stoneぞ#abel | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5055.0 | K/D/A=17.0/19.0/6.0 | hs=28.21%
+  agents: Chamber x1
+
+Roronoa Zoro#SPY | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1404.0 | K/D/A=4.0/8.0/4.0 | hs=13.64%
+  agents: Harbor x1
+
+Roshimoto#6969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2829.0 | K/D/A=9.0/15.0/2.0 | hs=23.68%
+  agents: Raze x1
+
+Roule un harr#100g | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5896.0 | K/D/A=20.0/17.0/4.0 | hs=23.21%
+  agents: Chamber x1
+
+Ruff#xDD | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6794.0 | K/D/A=23.0/18.0/7.0 | hs=15.28%
+  agents: Jett x1
+
+S4ltie#ZOOM | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1714.0 | K/D/A=6.0/14.0/5.0 | hs=27.27%
+  agents: Sage x1
+
+SBRUCCHICCHIATO#013 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1286.0 | K/D/A=4.0/3.0/2.0 | hs=3.45%
+  agents: Viper x1
+
+SEN Ricrolik#3105 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7053.0 | K/D/A=25.0/13.0/5.0 | hs=26.56%
+  agents: Breach x1
+
+SHATAP#SHH | matchs=1 | cluster=None | win_rate=100.00% | avg_score=8103.0 | K/D/A=28.0/19.0/6.0 | hs=32.86%
+  agents: Jett x1
+
+SLM PIGNOUF#DFDP | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4213.0 | K/D/A=15.0/14.0/5.0 | hs=33.33%
+  agents: Cypher x1
+
+SPOWN#sexy | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4252.0 | K/D/A=15.0/4.0/2.0 | hs=26.32%
+  agents: Breach x1
+
+SaMo#1357 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1755.0 | K/D/A=7.0/4.0/0.0 | hs=46.67%
+  agents: Reyna x1
+
+Sad#V0ID | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1791.0 | K/D/A=6.0/5.0/3.0 | hs=26.32%
+  agents: Sova x1
+
+Sahar#4772 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5575.0 | K/D/A=20.0/16.0/4.0 | hs=28.30%
+  agents: Chamber x1
+
+Sakutarou98#EUNE | matchs=1 | cluster=None | win_rate=100.00% | avg_score=851.0 | K/D/A=3.0/2.0/2.0 | hs=0.00%
+  agents: Waylay x1
+
+Sarolf1#4862 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3943.0 | K/D/A=15.0/11.0/2.0 | hs=29.27%
+  agents: Waylay x1
+
+SaviorHawk#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4608.0 | K/D/A=15.0/16.0/6.0 | hs=20.00%
+  agents: Harbor x1
+
+Scalio#1tap | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2411.0 | K/D/A=6.0/23.0/13.0 | hs=10.53%
+  agents: Clove x1
+
+SeNeLe#8884 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7613.0 | K/D/A=29.0/16.0/6.0 | hs=30.16%
+  agents: Jett x1
+
+Sen SAM#3639 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2356.0 | K/D/A=8.0/5.0/1.0 | hs=22.58%
+  agents: Sova x1
+
+SeymurAySeyur#3169 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4878.0 | K/D/A=16.0/16.0/12.0 | hs=7.04%
+  agents: Miks x1
+
+ShadowWith#1234 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5237.0 | K/D/A=18.0/19.0/5.0 | hs=28.89%
+  agents: Chamber x1
+
+Shadowyyyy#35497 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=379.0 | K/D/A=1.0/7.0/0.0 | hs=10.00%
+  agents: Chamber x1
+
+Shifu#9135 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6277.0 | K/D/A=23.0/20.0/5.0 | hs=18.18%
+  agents: Breach x1
+
+Shinchan#Gojo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3850.0 | K/D/A=15.0/16.0/4.0 | hs=12.00%
+  agents: Jett x1
+
+Shqiptar#1806 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2639.0 | K/D/A=10.0/8.0/1.0 | hs=43.75%
+  agents: Vyse x1
+
+Sifolo#NZY | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4526.0 | K/D/A=18.0/9.0/7.0 | hs=26.00%
+  agents: Omen x1
+
+SigmaWolf#sosa | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2457.0 | K/D/A=9.0/7.0/4.0 | hs=13.95%
+  agents: Clove x1
+
+Simmy4k#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1588.0 | K/D/A=7.0/7.0/1.0 | hs=14.29%
+  agents: Yoru x1
+
+SiruX#2407 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4907.0 | K/D/A=16.0/17.0/5.0 | hs=20.75%
+  agents: Waylay x1
+
+Skai#doo | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1690.0 | K/D/A=7.0/6.0/1.0 | hs=30.77%
+  agents: Waylay x1
+
+SkiCado#bébou | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3627.0 | K/D/A=12.0/17.0/2.0 | hs=10.00%
+  agents: Chamber x1
+
+Sleaxy#ITA | matchs=1 | cluster=None | win_rate=100.00% | avg_score=8300.0 | K/D/A=31.0/17.0/5.0 | hs=20.69%
+  agents: Jett x1
+
+Snakefingers#6969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5855.0 | K/D/A=22.0/13.0/5.0 | hs=26.32%
+  agents: Viper x1
+
+Sogeking009#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2126.0 | K/D/A=9.0/6.0/1.0 | hs=12.50%
+  agents: Phoenix x1
+
+Soju#Beast | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2168.0 | K/D/A=7.0/21.0/4.0 | hs=7.50%
+  agents: Reyna x1
+
+SolosayX#18600 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=615.0 | K/D/A=1.0/7.0/1.0 | hs=16.67%
+  agents: Cypher x1
+
+SongOfTheFallen#MVG5 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2093.0 | K/D/A=8.0/10.0/4.0 | hs=17.24%
+  agents: Omen x1
+
+SorryAboutThat#5096 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1552.0 | K/D/A=6.0/10.0/5.0 | hs=5.26%
+  agents: Vyse x1
+
+SorryMaker1#911 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4221.0 | K/D/A=15.0/11.0/7.0 | hs=19.61%
+  agents: Brimstone x1
+
+South#1ST | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2314.0 | K/D/A=8.0/13.0/6.0 | hs=11.76%
+  agents: Sova x1
+
+Southwind#5081 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3409.0 | K/D/A=12.0/5.0/3.0 | hs=6.15%
+  agents: Harbor x1
+
+SpoNix#NZY | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5708.0 | K/D/A=20.0/8.0/6.0 | hs=35.09%
+  agents: Waylay x1
+
+Spuncle#6741 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1158.0 | K/D/A=4.0/5.0/2.0 | hs=16.67%
+  agents: Neon x1
+
+SpyD#1512 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4377.0 | K/D/A=14.0/13.0/4.0 | hs=19.44%
+  agents: Chamber x1
+
+Srbski33#3002 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2335.0 | K/D/A=9.0/14.0/1.0 | hs=11.54%
+  agents: Chamber x1
+
+Stevie Wonder#shake | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5123.0 | K/D/A=17.0/19.0/12.0 | hs=20.41%
+  agents: Miks x1
+
+SuboMoTO#Hoora | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4829.0 | K/D/A=17.0/18.0/5.0 | hs=24.07%
+  agents: Brimstone x1
+
+SuffeGoon#RAHHH | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1201.0 | K/D/A=4.0/5.0/1.0 | hs=28.57%
+  agents: Skye x1
+
+Sun#712 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4065.0 | K/D/A=15.0/11.0/6.0 | hs=26.83%
+  agents: Clove x1
+
+Sunbather#9806 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4589.0 | K/D/A=18.0/11.0/5.0 | hs=5.88%
+  agents: Sova x1
+
+Suncraft1010#12345 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4128.0 | K/D/A=15.0/10.0/6.0 | hs=25.64%
+  agents: Deadlock x1
+
+SurnameTAT#5966 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3120.0 | K/D/A=11.0/8.0/2.0 | hs=15.38%
+  agents: Gekko x1
+
+Swaguid#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3374.0 | K/D/A=11.0/9.0/7.0 | hs=14.89%
+  agents: Fade x1
+
+T R  I  M4zoz#agent | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5616.0 | K/D/A=20.0/17.0/6.0 | hs=24.56%
+  agents: Sage x1
+
+T1 Mistaker#GGWP | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5340.0 | K/D/A=20.0/13.0/2.0 | hs=19.70%
+  agents: Cypher x1
+
+T1tA#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2621.0 | K/D/A=10.0/14.0/1.0 | hs=16.67%
+  agents: Omen x1
+
+TANGGOL#TANGS | matchs=1 | cluster=None | win_rate=0.00% | avg_score=7158.0 | K/D/A=25.0/18.0/8.0 | hs=34.43%
+  agents: KAY/O x1
+
+TC マヌエル#187 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1735.0 | K/D/A=6.0/6.0/4.0 | hs=13.33%
+  agents: Raze x1
+
+TEXZT#555 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=318.0 | K/D/A=1.0/7.0/1.0 | hs=0.00%
+  agents: Clove x1
+
+TIKTOK KONIKKTV#FOLOW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=8147.0 | K/D/A=28.0/19.0/5.0 | hs=11.72%
+  agents: Raze x1
+
+TOFT#4000 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=713.0 | K/D/A=3.0/2.0/1.0 | hs=0.00%
+  agents: Cypher x1
+
+TR I L1IX  彡#1111 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6593.0 | K/D/A=24.0/15.0/3.0 | hs=34.92%
+  agents: Reyna x1
+
+TR I Ohad 彡#0909 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3786.0 | K/D/A=13.0/21.0/4.0 | hs=8.93%
+  agents: Clove x1
+
+TRAB#TUN | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6595.0 | K/D/A=23.0/16.0/5.0 | hs=49.06%
+  agents: Cypher x1
+
+TareQ#tired | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2302.0 | K/D/A=8.0/20.0/1.0 | hs=27.78%
+  agents: Chamber x1
+
+TastyCrouty92i#pain | matchs=1 | cluster=None | win_rate=100.00% | avg_score=9669.0 | K/D/A=31.0/18.0/5.0 | hs=30.93%
+  agents: Waylay x1
+
+Tea#SMG | matchs=1 | cluster=None | win_rate=100.00% | avg_score=573.0 | K/D/A=2.0/6.0/3.0 | hs=7.14%
+  agents: Raze x1
+
+TeemoDidNothingW#404 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=725.0 | K/D/A=2.0/6.0/3.0 | hs=11.11%
+  agents: Viper x1
+
+Teltta#KMKGG | matchs=1 | cluster=None | win_rate=0.00% | avg_score=10138.0 | K/D/A=33.0/17.0/9.0 | hs=23.58%
+  agents: Iso x1
+
+TeroHyung#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=371.0 | K/D/A=1.0/7.0/0.0 | hs=0.00%
+  agents: Gekko x1
+
+Thalia#1565 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3350.0 | K/D/A=12.0/14.0/1.0 | hs=14.06%
+  agents: Killjoy x1
+
+ThatsWatSheSaged#SB97 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=621.0 | K/D/A=1.0/7.0/3.0 | hs=0.00%
+  agents: Killjoy x1
+
+TheBINisCalling#12345 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1437.0 | K/D/A=3.0/9.0/8.0 | hs=10.00%
+  agents: Sage x1
+
+TheDavidsn#5337 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=945.0 | K/D/A=3.0/7.0/1.0 | hs=50.00%
+  agents: Iso x1
+
+TheDiamondSquidy#3006 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1531.0 | K/D/A=6.0/5.0/2.0 | hs=19.05%
+  agents: Omen x1
+
+TheGinger#2608 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6265.0 | K/D/A=23.0/17.0/3.0 | hs=32.20%
+  agents: Iso x1
+
+TheMuffinMan#2319 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1091.0 | K/D/A=5.0/3.0/0.0 | hs=15.38%
+  agents: Cypher x1
+
+Theus#4012 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4730.0 | K/D/A=16.0/15.0/1.0 | hs=13.89%
+  agents: Brimstone x1
+
+Thombas#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1194.0 | K/D/A=4.0/6.0/4.0 | hs=3.23%
+  agents: Viper x1
+
+Thorfinn#vldt | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3783.0 | K/D/A=13.0/9.0/4.0 | hs=12.68%
+  agents: Breach x1
+
+Thorge#321 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=8051.0 | K/D/A=28.0/15.0/2.0 | hs=24.10%
+  agents: Jett x1
+
+ThunderfART#fART | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2627.0 | K/D/A=8.0/9.0/1.0 | hs=37.50%
+  agents: KAY/O x1
+
+TiberSeptimMLG#3823 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3986.0 | K/D/A=14.0/23.0/5.0 | hs=28.21%
+  agents: Astra x1
+
+ToXicMess#Toxic | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3410.0 | K/D/A=13.0/6.0/2.0 | hs=19.35%
+  agents: KAY/O x1
+
+Tonka10#9793 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2705.0 | K/D/A=9.0/7.0/5.0 | hs=31.82%
+  agents: Omen x1
+
+Tonka5#9368 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=928.0 | K/D/A=3.0/9.0/1.0 | hs=0.00%
+  agents: Sova x1
+
+Tostão#toto | matchs=1 | cluster=None | win_rate=100.00% | avg_score=618.0 | K/D/A=1.0/4.0/6.0 | hs=22.22%
+  agents: Neon x1
+
+TotallyNotPizzy#Chill | matchs=1 | cluster=None | win_rate=0.00% | avg_score=103.0 | K/D/A=0.0/5.0/2.0 | hs=0.00%
+  agents: Raze x1
+
+TufTtuf#6969 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4718.0 | K/D/A=15.0/14.0/7.0 | hs=20.83%
+  agents: Viper x1
+
+Turtle#7934 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3327.0 | K/D/A=11.0/17.0/6.0 | hs=38.46%
+  agents: Skye x1
+
+Uebergewichtig#fett | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5249.0 | K/D/A=20.0/13.0/2.0 | hs=52.50%
+  agents: Waylay x1
+
+UnKebitaMalo#1556 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6750.0 | K/D/A=24.0/23.0/5.0 | hs=11.30%
+  agents: Neon x1
+
+Urmel#111 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2246.0 | K/D/A=8.0/3.0/4.0 | hs=25.00%
+  agents: Cypher x1
+
+UwU#rox | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2073.0 | K/D/A=7.0/4.0/3.0 | hs=14.81%
+  agents: Reyna x1
+
+UzuHunee77#3659 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4375.0 | K/D/A=16.0/7.0/1.0 | hs=29.73%
+  agents: Chamber x1
+
+V L R#00100 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=494.0 | K/D/A=1.0/7.0/5.0 | hs=20.00%
+  agents: Harbor x1
+
+V1TAL#eepy | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2352.0 | K/D/A=8.0/7.0/3.0 | hs=11.11%
+  agents: Reyna x1
+
+VALDEPORT#BOAT | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1731.0 | K/D/A=6.0/4.0/3.0 | hs=11.11%
+  agents: Reyna x1
+
+VVJ#WED | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4550.0 | K/D/A=15.0/14.0/7.0 | hs=18.97%
+  agents: Deadlock x1
+
+Valravn#vlr | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1638.0 | K/D/A=5.0/6.0/2.0 | hs=20.00%
+  agents: Iso x1
+
+Vamp#0708 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2961.0 | K/D/A=13.0/11.0/1.0 | hs=48.15%
+  agents: Sage x1
+
+Vence#Cappi | matchs=1 | cluster=None | win_rate=0.00% | avg_score=455.0 | K/D/A=1.0/6.0/2.0 | hs=14.29%
+  agents: Jett x1
+
+Vexyrt#0000 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1912.0 | K/D/A=8.0/2.0/3.0 | hs=21.43%
+  agents: Reyna x1
+
+Vexyツ#znzka | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3108.0 | K/D/A=10.0/6.0/5.0 | hs=10.26%
+  agents: Skye x1
+
+Vorvathdral#4229 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3930.0 | K/D/A=13.0/14.0/2.0 | hs=37.50%
+  agents: Jett x1
+
+VraiJamal#622 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6221.0 | K/D/A=24.0/15.0/8.0 | hs=12.99%
+  agents: Sage x1
+
+Vujke#5023 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1046.0 | K/D/A=3.0/6.0/6.0 | hs=9.52%
+  agents: Vyse x1
+
+WDHW#3906 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5267.0 | K/D/A=19.0/15.0/1.0 | hs=16.90%
+  agents: Reyna x1
+
+Wait4Reload#4444 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4904.0 | K/D/A=16.0/12.0/29.0 | hs=69.57%
+  agents: Miks x1
+
+Wayo#5921 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=906.0 | K/D/A=2.0/7.0/2.0 | hs=20.00%
+  agents: Fade x1
+
+Waypok#001 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3406.0 | K/D/A=11.0/17.0/7.0 | hs=15.91%
+  agents: Gekko x1
+
+WeakIAm#TANK | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2208.0 | K/D/A=9.0/3.0/0.0 | hs=40.00%
+  agents: Sage x1
+
+WeiZhenTian#666 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5948.0 | K/D/A=21.0/15.0/1.0 | hs=48.78%
+  agents: Reyna x1
+
+WerenoiSurValo#JAMAL | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4704.0 | K/D/A=16.0/15.0/2.0 | hs=34.21%
+  agents: Jett x1
+
+Wizy Arya#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1826.0 | K/D/A=6.0/15.0/2.0 | hs=9.80%
+  agents: Killjoy x1
+
+Wolfmaster556#2077 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=633.0 | K/D/A=2.0/3.0/1.0 | hs=7.14%
+  agents: Tejo x1
+
+Wrum Wrum Dragon#MOVE | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2245.0 | K/D/A=8.0/15.0/5.0 | hs=31.82%
+  agents: Sova x1
+
+Wylder#2601 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3632.0 | K/D/A=12.0/15.0/6.0 | hs=17.78%
+  agents: Deadlock x1
+
+Wyzia#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3577.0 | K/D/A=12.0/16.0/7.0 | hs=12.20%
+  agents: Sova x1
+
+Y QUE FUEE#LAMIN | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2871.0 | K/D/A=9.0/14.0/3.0 | hs=42.11%
+  agents: Miks x1
+
+YEKHJZ#1023嘟 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2078.0 | K/D/A=8.0/7.0/1.0 | hs=14.29%
+  agents: Chamber x1
+
+Yaarlo0#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3707.0 | K/D/A=13.0/15.0/1.0 | hs=26.19%
+  agents: Cypher x1
+
+Yamii#00006 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=938.0 | K/D/A=4.0/3.0/1.0 | hs=0.00%
+  agents: Waylay x1
+
+Youri46#Rat | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5361.0 | K/D/A=19.0/16.0/17.0 | hs=27.78%
+  agents: KAY/O x1
+
+Yume#Meow | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3236.0 | K/D/A=13.0/12.0/3.0 | hs=15.38%
+  agents: Breach x1
+
+Z9 thelios#667 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1503.0 | K/D/A=5.0/4.0/5.0 | hs=8.70%
+  agents: Viper x1
+
+Zakz2Jacob#38400 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2917.0 | K/D/A=10.0/17.0/8.0 | hs=11.43%
+  agents: Gekko x1
+
+ZeYrOx#8394 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3980.0 | K/D/A=12.0/15.0/5.0 | hs=16.67%
+  agents: Neon x1
+
+Zenith#TITAN | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5346.0 | K/D/A=17.0/18.0/7.0 | hs=30.00%
+  agents: Chamber x1
+
+Zephys#69696 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1907.0 | K/D/A=8.0/5.0/1.0 | hs=14.71%
+  agents: Tejo x1
+
+Zoge#Galyl | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2442.0 | K/D/A=8.0/22.0/2.0 | hs=14.63%
+  agents: Neon x1
+
+aIwaystired#Zzz | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6036.0 | K/D/A=22.0/17.0/11.0 | hs=35.85%
+  agents: Miks x1
+
+abdel92ez#7910 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6751.0 | K/D/A=23.0/19.0/3.0 | hs=21.37%
+  agents: Neon x1
+
+adamkosifeli#ad7ms | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1474.0 | K/D/A=6.0/6.0/2.0 | hs=10.53%
+  agents: Deadlock x1
+
+addiction#bixou | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6998.0 | K/D/A=24.0/18.0/2.0 | hs=19.67%
+  agents: Jett x1
+
+aeroporc#5140 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3273.0 | K/D/A=11.0/16.0/3.0 | hs=13.16%
+  agents: Vyse x1
+
+ahahablee#2283 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1683.0 | K/D/A=7.0/6.0/0.0 | hs=9.38%
+  agents: Yoru x1
+
+alanR#1337 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1062.0 | K/D/A=4.0/18.0/1.0 | hs=21.43%
+  agents: Phoenix x1
+
+altojuice#juice | matchs=1 | cluster=None | win_rate=0.00% | avg_score=598.0 | K/D/A=2.0/6.0/1.0 | hs=8.33%
+  agents: Killjoy x1
+
+alucard#Gidle | matchs=1 | cluster=None | win_rate=100.00% | avg_score=797.0 | K/D/A=3.0/8.0/2.0 | hs=0.00%
+  agents: Cypher x1
+
+alwaystired#Zzz | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5101.0 | K/D/A=17.0/17.0/2.0 | hs=22.41%
+  agents: Killjoy x1
+
+andrei#star | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6640.0 | K/D/A=24.0/13.0/1.0 | hs=38.89%
+  agents: Jett x1
+
+aok#100 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7623.0 | K/D/A=26.0/10.0/5.0 | hs=24.00%
+  agents: Brimstone x1
+
+armun#slam | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1065.0 | K/D/A=4.0/6.0/0.0 | hs=4.00%
+  agents: Neon x1
+
+bilal#6091 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5760.0 | K/D/A=21.0/13.0/4.0 | hs=17.44%
+  agents: Neon x1
+
+bingus#2202 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1979.0 | K/D/A=6.0/13.0/1.0 | hs=18.75%
+  agents: Gekko x1
+
+bluti#8106 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3609.0 | K/D/A=12.0/14.0/3.0 | hs=14.00%
+  agents: Viper x1
+
+bne#4024 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3795.0 | K/D/A=14.0/5.0/0.0 | hs=13.21%
+  agents: Breach x1
+
+bobbyshakespeare#0000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4343.0 | K/D/A=12.0/19.0/5.0 | hs=24.14%
+  agents: Raze x1
+
+brookemonk78#4789 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2324.0 | K/D/A=8.0/16.0/4.0 | hs=20.83%
+  agents: Breach x1
+
+brot#Fries | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3151.0 | K/D/A=11.0/11.0/6.0 | hs=15.09%
+  agents: Cypher x1
+
+bubu#bear1 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1471.0 | K/D/A=5.0/6.0/2.0 | hs=14.29%
+  agents: Phoenix x1
+
+bunipaws1#551 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1101.0 | K/D/A=4.0/9.0/5.0 | hs=16.67%
+  agents: Clove x1
+
+cayy#3006 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1201.0 | K/D/A=5.0/3.0/4.0 | hs=10.53%
+  agents: Viper x1
+
+chipzyy#TGS | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2411.0 | K/D/A=7.0/14.0/2.0 | hs=20.00%
+  agents: Cypher x1
+
+chuu#1800 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5405.0 | K/D/A=20.0/12.0/1.0 | hs=22.73%
+  agents: Neon x1
+
+cryblur#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2823.0 | K/D/A=9.0/19.0/4.0 | hs=14.29%
+  agents: Jett x1
+
+csgo immigrant#smo | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4178.0 | K/D/A=16.0/4.0/1.0 | hs=45.83%
+  agents: Neon x1
+
+cybercat#purr | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2611.0 | K/D/A=10.0/6.0/4.0 | hs=5.26%
+  agents: Clove x1
+
+d4c4n#1508 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3978.0 | K/D/A=15.0/12.0/6.0 | hs=25.53%
+  agents: Clove x1
+
+davidavich88#dhvej | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1401.0 | K/D/A=3.0/10.0/5.0 | hs=8.70%
+  agents: Cypher x1
+
+dienettelara#2009 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3341.0 | K/D/A=10.0/17.0/9.0 | hs=14.63%
+  agents: Miks x1
+
+doginhobebe#DOG14 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=673.0 | K/D/A=2.0/6.0/2.0 | hs=7.69%
+  agents: Cypher x1
+
+doof#2355 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3529.0 | K/D/A=11.0/10.0/6.0 | hs=21.95%
+  agents: Raze x1
+
+dradaray#3339 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4582.0 | K/D/A=16.0/10.0/4.0 | hs=24.14%
+  agents: Viper x1
+
+drittes Bein#groß | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3847.0 | K/D/A=12.0/15.0/5.0 | hs=15.22%
+  agents: Skye x1
+
+dumber#miu | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1253.0 | K/D/A=4.0/7.0/1.0 | hs=18.75%
+  agents: Killjoy x1
+
+edgjyet#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5266.0 | K/D/A=19.0/19.0/7.0 | hs=13.70%
+  agents: Sage x1
+
+elad671#7753 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=561.0 | K/D/A=2.0/6.0/0.0 | hs=22.22%
+  agents: Cypher x1
+
+elis good boy#eli | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3736.0 | K/D/A=13.0/19.0/14.0 | hs=23.40%
+  agents: Sage x1
+
+eror#0002 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=674.0 | K/D/A=2.0/3.0/1.0 | hs=18.18%
+  agents: Cypher x1
+
+esmurf#4891 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7341.0 | K/D/A=26.0/16.0/20.0 | hs=22.73%
+  agents: Miks x1
+
+ethvn267#2007 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6549.0 | K/D/A=25.0/16.0/1.0 | hs=35.42%
+  agents: Viper x1
+
+exinmo#meow | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2424.0 | K/D/A=9.0/5.0/3.0 | hs=2.86%
+  agents: Tejo x1
+
+f00l#0Zzz | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4044.0 | K/D/A=17.0/9.0/4.0 | hs=20.51%
+  agents: Reyna x1
+
+f1shy#0115 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1027.0 | K/D/A=3.0/5.0/1.0 | hs=20.00%
+  agents: Skye x1
+
+farm gass#2114 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1134.0 | K/D/A=3.0/4.0/3.0 | hs=27.27%
+  agents: Veto x1
+
+farm glizsdov#merge | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1416.0 | K/D/A=5.0/5.0/2.0 | hs=16.67%
+  agents: Deadlock x1
+
+farm lack#1942 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1897.0 | K/D/A=8.0/3.0/2.0 | hs=12.12%
+  agents: Chamber x1
+
+feeeet lover#prout | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2621.0 | K/D/A=10.0/11.0/5.0 | hs=26.92%
+  agents: Miks x1
+
+fieraWEGAS#6585 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3946.0 | K/D/A=14.0/16.0/2.0 | hs=20.69%
+  agents: Chamber x1
+
+fireded#1212 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4282.0 | K/D/A=15.0/18.0/5.0 | hs=21.43%
+  agents: Clove x1
+
+frangavedu#1997 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1695.0 | K/D/A=6.0/5.0/0.0 | hs=21.05%
+  agents: Phoenix x1
+
+freakBITYs#9111 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1393.0 | K/D/A=5.0/9.0/2.0 | hs=25.00%
+  agents: Sage x1
+
+freeppalestine#123 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2047.0 | K/D/A=7.0/5.0/2.0 | hs=6.45%
+  agents: Breach x1
+
+fresh#0009 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2216.0 | K/D/A=8.0/5.0/1.0 | hs=29.63%
+  agents: Breach x1
+
+fvs#6666 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3643.0 | K/D/A=14.0/19.0/3.0 | hs=19.15%
+  agents: Clove x1
+
+gabry123221122#104 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2694.0 | K/D/A=11.0/6.0/5.0 | hs=18.18%
+  agents: Raze x1
+
+galoco#bzga | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1014.0 | K/D/A=3.0/6.0/1.0 | hs=13.64%
+  agents: Jett x1
+
+glaxalker#203 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4946.0 | K/D/A=15.0/23.0/6.0 | hs=17.74%
+  agents: Clove x1
+
+godi#70422 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2160.0 | K/D/A=7.0/6.0/5.0 | hs=10.26%
+  agents: Sova x1
+
+grzywkaplrks#4243 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2838.0 | K/D/A=10.0/6.0/3.0 | hs=30.43%
+  agents: Chamber x1
+
+guduna#slay | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2612.0 | K/D/A=10.0/6.0/4.0 | hs=62.50%
+  agents: Clove x1
+
+guts#00099 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5454.0 | K/D/A=18.0/17.0/6.0 | hs=30.51%
+  agents: Waylay x1
+
+harald ingold#119 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5360.0 | K/D/A=18.0/19.0/10.0 | hs=18.03%
+  agents: Clove x1
+
+hardestweenie#2108 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1848.0 | K/D/A=6.0/14.0/8.0 | hs=11.43%
+  agents: Miks x1
+
+hauntr#inaj | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1472.0 | K/D/A=4.0/6.0/3.0 | hs=9.09%
+  agents: Iso x1
+
+hey hi hello#nico | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1670.0 | K/D/A=7.0/4.0/1.0 | hs=33.33%
+  agents: Clove x1
+
+his meow meow#1217 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6198.0 | K/D/A=23.0/6.0/3.0 | hs=26.47%
+  agents: Reyna x1
+
+hunor300fps#HUN1 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3851.0 | K/D/A=14.0/19.0/0.0 | hs=50.00%
+  agents: Yoru x1
+
+iAmTheDJD#MFDD | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2680.0 | K/D/A=8.0/17.0/6.0 | hs=5.45%
+  agents: Tejo x1
+
+iFxro#7269 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1992.0 | K/D/A=9.0/3.0/1.0 | hs=17.39%
+  agents: Reyna x1
+
+icecreamsmasher#8400 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1355.0 | K/D/A=5.0/5.0/3.0 | hs=13.33%
+  agents: Gekko x1
+
+ikakarot#EUNE | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2265.0 | K/D/A=9.0/4.0/0.0 | hs=19.23%
+  agents: Tejo x1
+
+iliya#1090 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=365.0 | K/D/A=1.0/5.0/1.0 | hs=25.00%
+  agents: Gekko x1
+
+ilovetroll#5900 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=793.0 | K/D/A=3.0/14.0/1.0 | hs=16.67%
+  agents: Miks x1
+
+impierce#2207 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1377.0 | K/D/A=3.0/5.0/4.0 | hs=15.38%
+  agents: Sage x1
+
+inha912#3169 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3099.0 | K/D/A=12.0/17.0/2.0 | hs=25.00%
+  agents: Chamber x1
+
+jade or la beat#344 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6393.0 | K/D/A=22.0/17.0/5.0 | hs=29.31%
+  agents: Chamber x1
+
+jan69#jan | matchs=1 | cluster=None | win_rate=0.00% | avg_score=118.0 | K/D/A=0.0/6.0/1.0 | hs=0.00%
+  agents: Breach x1
+
+jeinfan#8791 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4948.0 | K/D/A=18.0/17.0/4.0 | hs=22.45%
+  agents: Chamber x1
+
+juls#xddd | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4701.0 | K/D/A=19.0/8.0/3.0 | hs=16.00%
+  agents: Clove x1
+
+juneTT#moo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=533.0 | K/D/A=1.0/7.0/3.0 | hs=0.00%
+  agents: Sage x1
+
+junior2002#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3218.0 | K/D/A=10.0/16.0/3.0 | hs=3.92%
+  agents: Gekko x1
+
+just daniel#999 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2161.0 | K/D/A=8.0/6.0/4.0 | hs=14.29%
+  agents: Deadlock x1
+
+kac2#2222 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1237.0 | K/D/A=3.0/9.0/2.0 | hs=4.00%
+  agents: Deadlock x1
+
+kafka#eli | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1465.0 | K/D/A=5.0/5.0/3.0 | hs=26.67%
+  agents: Deadlock x1
+
+kazuha#7378 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1452.0 | K/D/A=4.0/7.0/4.0 | hs=30.00%
+  agents: Fade x1
+
+kebab#00988 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3037.0 | K/D/A=11.0/4.0/3.0 | hs=40.00%
+  agents: Fade x1
+
+kiwiヅ#Ezzz | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4977.0 | K/D/A=16.0/20.0/8.0 | hs=17.65%
+  agents: Reyna x1
+
+koanjinn#2311 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=774.0 | K/D/A=3.0/5.0/1.0 | hs=7.69%
+  agents: Veto x1
+
+kornelito39#7164 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1449.0 | K/D/A=5.0/6.0/2.0 | hs=31.58%
+  agents: Yoru x1
+
+kostadin#77777 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1638.0 | K/D/A=6.0/6.0/5.0 | hs=5.71%
+  agents: Deadlock x1
+
+lallogum#eeeee | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1373.0 | K/D/A=4.0/6.0/5.0 | hs=15.38%
+  agents: Reyna x1
+
+lika#3820 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4060.0 | K/D/A=14.0/16.0/10.0 | hs=11.67%
+  agents: Omen x1
+
+llcasca#casca | matchs=1 | cluster=None | win_rate=0.00% | avg_score=872.0 | K/D/A=3.0/7.0/4.0 | hs=15.38%
+  agents: Viper x1
+
+locobaby#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1670.0 | K/D/A=8.0/1.0/3.0 | hs=25.00%
+  agents: Phoenix x1
+
+lol#EX40 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2134.0 | K/D/A=7.0/18.0/3.0 | hs=3.03%
+  agents: Jett x1
+
+louis#XJP0 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1343.0 | K/D/A=4.0/7.0/2.0 | hs=20.00%
+  agents: Neon x1
+
+mamixe#M8WIN | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5169.0 | K/D/A=19.0/16.0/3.0 | hs=17.95%
+  agents: Yoru x1
+
+masonw#3234 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5173.0 | K/D/A=19.0/17.0/6.0 | hs=24.53%
+  agents: Sova x1
+
+matapayas123#99999 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=970.0 | K/D/A=4.0/6.0/1.0 | hs=20.00%
+  agents: Chamber x1
+
+maxVIbritannia#000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4878.0 | K/D/A=17.0/19.0/2.0 | hs=21.62%
+  agents: Jett x1
+
+mear666#666 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5712.0 | K/D/A=21.0/23.0/3.0 | hs=21.05%
+  agents: Neon x1
+
+mekcus#1818 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1322.0 | K/D/A=5.0/7.0/0.0 | hs=16.67%
+  agents: Sage x1
+
+mercedes lover#c63s | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1537.0 | K/D/A=6.0/2.0/1.0 | hs=20.00%
+  agents: Fade x1
+
+mess#999 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5478.0 | K/D/A=18.0/19.0/3.0 | hs=30.00%
+  agents: Deadlock x1
+
+mimie#lie | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4900.0 | K/D/A=17.0/14.0/2.0 | hs=21.43%
+  agents: Reyna x1
+
+mimikyu#3950 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=973.0 | K/D/A=4.0/5.0/0.0 | hs=18.18%
+  agents: Waylay x1
+
+miss her#3774 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6561.0 | K/D/A=23.0/12.0/4.0 | hs=8.22%
+  agents: Gekko x1
+
+missing limbs#vore | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4595.0 | K/D/A=17.0/14.0/3.0 | hs=29.79%
+  agents: Reyna x1
+
+mmadeintyo#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2077.0 | K/D/A=7.0/9.0/4.0 | hs=16.67%
+  agents: Tejo x1
+
+mommmyyy#8124 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3597.0 | K/D/A=13.0/13.0/6.0 | hs=21.43%
+  agents: Sova x1
+
+mommysleftthigh#5964 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=730.0 | K/D/A=2.0/7.0/1.0 | hs=15.38%
+  agents: Sage x1
+
+monfreak#BAWEL | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1182.0 | K/D/A=4.0/7.0/4.0 | hs=33.33%
+  agents: Gekko x1
+
+moon man#999 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2007.0 | K/D/A=7.0/23.0/6.0 | hs=23.81%
+  agents: Sage x1
+
+moonsuzii#1412 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=105.0 | K/D/A=0.0/4.0/1.0 | hs=33.33%
+  agents: Viper x1
+
+n0click#3169 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3117.0 | K/D/A=11.0/6.0/1.0 | hs=22.86%
+  agents: Killjoy x1
+
+nekoukej#1664 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1705.0 | K/D/A=7.0/7.0/3.0 | hs=11.76%
+  agents: Sage x1
+
+netkorr46#EUWWW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5168.0 | K/D/A=19.0/12.0/3.0 | hs=34.04%
+  agents: Waylay x1
+
+nissan7777#2152 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6370.0 | K/D/A=24.0/17.0/1.0 | hs=31.58%
+  agents: Reyna x1
+
+nomohigga#0000 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2000.0 | K/D/A=8.0/5.0/0.0 | hs=19.05%
+  agents: Veto x1
+
+one of wun#5050 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1915.0 | K/D/A=7.0/8.0/2.0 | hs=63.64%
+  agents: Reyna x1
+
+percaksonhalfgod#EUWAF | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3058.0 | K/D/A=11.0/14.0/5.0 | hs=22.58%
+  agents: Vyse x1
+
+pharmacyson#1234 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2602.0 | K/D/A=7.0/15.0/18.0 | hs=8.51%
+  agents: Skye x1
+
+pillager#hrrrr | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1701.0 | K/D/A=6.0/3.0/3.0 | hs=11.11%
+  agents: Brimstone x1
+
+pink#G59 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1623.0 | K/D/A=6.0/5.0/1.0 | hs=35.71%
+  agents: Harbor x1
+
+plink#knilp | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2087.0 | K/D/A=7.0/7.0/4.0 | hs=13.89%
+  agents: Chamber x1
+
+pompompurin#BLEP | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2061.0 | K/D/A=6.0/8.0/3.0 | hs=17.39%
+  agents: Reyna x1
+
+powerade111#3448 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3562.0 | K/D/A=12.0/16.0/7.0 | hs=15.69%
+  agents: Phoenix x1
+
+princess poppy#CZECH | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1397.0 | K/D/A=5.0/4.0/2.0 | hs=19.05%
+  agents: Chamber x1
+
+roronoa#666 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=7960.0 | K/D/A=32.0/17.0/3.0 | hs=44.44%
+  agents: Clove x1
+
+sadness#222 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=514.0 | K/D/A=1.0/5.0/1.0 | hs=0.00%
+  agents: Reyna x1
+
+saecate#315 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=281.0 | K/D/A=0.0/8.0/4.0 | hs=0.00%
+  agents: Fade x1
+
+sasha#prrrr | matchs=1 | cluster=None | win_rate=0.00% | avg_score=8061.0 | K/D/A=29.0/14.0/2.0 | hs=44.93%
+  agents: Jett x1
+
+scatterbrain#meow | matchs=1 | cluster=None | win_rate=0.00% | avg_score=788.0 | K/D/A=2.0/6.0/2.0 | hs=13.33%
+  agents: Clove x1
+
+scmu#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4610.0 | K/D/A=15.0/16.0/3.0 | hs=12.84%
+  agents: Raze x1
+
+seli#Noble | matchs=1 | cluster=None | win_rate=100.00% | avg_score=943.0 | K/D/A=3.0/5.0/3.0 | hs=10.53%
+  agents: Fade x1
+
+shaq ozow#0602 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3646.0 | K/D/A=13.0/17.0/13.0 | hs=36.36%
+  agents: Skye x1
+
+sheldon#2905 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3528.0 | K/D/A=14.0/6.0/4.0 | hs=23.26%
+  agents: Gekko x1
+
+shi0no#1421 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1493.0 | K/D/A=4.0/5.0/8.0 | hs=17.39%
+  agents: Harbor x1
+
+shisui#v0711 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5262.0 | K/D/A=20.0/12.0/2.0 | hs=57.58%
+  agents: Waylay x1
+
+sixxT12#nono | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3691.0 | K/D/A=11.0/22.0/6.0 | hs=28.26%
+  agents: Phoenix x1
+
+skibidi nga 21cm#hooba | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1656.0 | K/D/A=6.0/8.0/1.0 | hs=3.33%
+  agents: Omen x1
+
+skillkill4#0000 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=4088.0 | K/D/A=14.0/12.0/5.0 | hs=39.39%
+  agents: Yoru x1
+
+skn307#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1753.0 | K/D/A=5.0/13.0/4.0 | hs=6.25%
+  agents: Sage x1
+
+slaya#0001 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1910.0 | K/D/A=6.0/5.0/4.0 | hs=58.33%
+  agents: Yoru x1
+
+spRAYO#prayo | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2230.0 | K/D/A=7.0/6.0/3.0 | hs=31.58%
+  agents: Jett x1
+
+spacetyra#5988 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2155.0 | K/D/A=8.0/18.0/7.0 | hs=17.24%
+  agents: Skye x1
+
+squiffze#06969 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=975.0 | K/D/A=3.0/5.0/2.0 | hs=26.67%
+  agents: Killjoy x1
+
+stormbros#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1182.0 | K/D/A=3.0/7.0/5.0 | hs=18.18%
+  agents: Brimstone x1
+
+subzerofake#EUW | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3604.0 | K/D/A=12.0/7.0/4.0 | hs=25.64%
+  agents: Veto x1
+
+suggy#nathn | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1487.0 | K/D/A=5.0/5.0/0.0 | hs=26.67%
+  agents: Killjoy x1
+
+suicd#IRL | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1529.0 | K/D/A=6.0/9.0/1.0 | hs=0.00%
+  agents: Reyna x1
+
+szakira#127 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1229.0 | K/D/A=5.0/7.0/3.0 | hs=23.08%
+  agents: KAY/O x1
+
+t0ni#7600x | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6721.0 | K/D/A=23.0/16.0/2.0 | hs=45.95%
+  agents: Chamber x1
+
+teooooo170#1876 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3198.0 | K/D/A=10.0/20.0/4.0 | hs=27.03%
+  agents: Jett x1
+
+tls123#Grey | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3032.0 | K/D/A=11.0/3.0/4.0 | hs=7.32%
+  agents: Astra x1
+
+toothless#16810 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2515.0 | K/D/A=9.0/8.0/3.0 | hs=11.11%
+  agents: Astra x1
+
+toromi hearts#000 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1934.0 | K/D/A=5.0/6.0/6.0 | hs=20.00%
+  agents: Sage x1
+
+tromb65#4100 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1306.0 | K/D/A=4.0/7.0/2.0 | hs=18.75%
+  agents: Gekko x1
+
+tunk#6767 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3143.0 | K/D/A=13.0/5.0/0.0 | hs=70.59%
+  agents: Yoru x1
+
+turuturi13#8990 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1748.0 | K/D/A=6.0/10.0/1.0 | hs=15.38%
+  agents: Reyna x1
+
+uchihaa#1703 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6136.0 | K/D/A=21.0/19.0/4.0 | hs=10.99%
+  agents: Raze x1
+
+umbreon#mleh | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1556.0 | K/D/A=5.0/7.0/1.0 | hs=19.05%
+  agents: Neon x1
+
+urmum#12345 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5539.0 | K/D/A=18.0/16.0/8.0 | hs=38.64%
+  agents: Sage x1
+
+vasettodivetro#24081 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3333.0 | K/D/A=10.0/24.0/5.0 | hs=29.73%
+  agents: KAY/O x1
+
+vitej2#czsk | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3615.0 | K/D/A=12.0/19.0/4.0 | hs=19.61%
+  agents: Clove x1
+
+wing#dih | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1469.0 | K/D/A=4.0/4.0/2.0 | hs=9.09%
+  agents: Harbor x1
+
+wirxzジ#667 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5395.0 | K/D/A=18.0/17.0/3.0 | hs=34.09%
+  agents: Reyna x1
+
+wollip#0001 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=660.0 | K/D/A=2.0/7.0/2.0 | hs=22.22%
+  agents: Omen x1
+
+x42Zerox#420 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=746.0 | K/D/A=2.0/6.0/2.0 | hs=20.00%
+  agents: Viper x1
+
+xXSwagReaperXx#EUW | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6331.0 | K/D/A=23.0/14.0/3.0 | hs=27.42%
+  agents: Jett x1
+
+xXxBigSmokexXx#5658 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3891.0 | K/D/A=11.0/17.0/8.0 | hs=5.41%
+  agents: Raze x1
+
+xarvspizza#5199 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=364.0 | K/D/A=1.0/4.0/3.0 | hs=16.67%
+  agents: Tejo x1
+
+xelanix#tip | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1860.0 | K/D/A=6.0/16.0/4.0 | hs=0.00%
+  agents: Phoenix x1
+
+xphilip92x#EUNE | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1801.0 | K/D/A=7.0/4.0/3.0 | hs=12.50%
+  agents: Clove x1
+
+yachiyo IA#suki | matchs=1 | cluster=None | win_rate=100.00% | avg_score=6847.0 | K/D/A=24.0/15.0/2.0 | hs=29.79%
+  agents: Jett x1
+
+yakari#1205 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=394.0 | K/D/A=1.0/5.0/2.0 | hs=16.67%
+  agents: Waylay x1
+
+yasu#5546 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3078.0 | K/D/A=10.0/16.0/4.0 | hs=35.71%
+  agents: Miks x1
+
+ynssss#1234 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5342.0 | K/D/A=19.0/15.0/3.0 | hs=21.15%
+  agents: Jett x1
+
+zigamikla12#7677 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1512.0 | K/D/A=5.0/6.0/2.0 | hs=33.33%
+  agents: Fade x1
+
+zuaxi#4584 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=250.0 | K/D/A=1.0/5.0/0.0 | hs=50.00%
+  agents: Jett x1
+
+zynicss#4229 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1621.0 | K/D/A=4.0/10.0/9.0 | hs=19.35%
+  agents: Brimstone x1
+
+вайбмен#ksb | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2021.0 | K/D/A=5.0/18.0/20.0 | hs=11.11%
+  agents: Miks x1
+
+мяукни#mommy | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1932.0 | K/D/A=8.0/4.0/1.0 | hs=11.43%
+  agents: Fade x1
+
+я не предумал#7715 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5288.0 | K/D/A=20.0/10.0/2.0 | hs=35.71%
+  agents: Chamber x1
+
+الحمصاني#4855 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1402.0 | K/D/A=5.0/7.0/1.0 | hs=16.67%
+  agents: Phoenix x1
+
+حبيبي يا قلبي#6384 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=3481.0 | K/D/A=14.0/3.0/1.0 | hs=23.08%
+  agents: Reyna x1
+
+ぜつ Zetsu#N1n | matchs=1 | cluster=None | win_rate=0.00% | avg_score=1148.0 | K/D/A=3.0/8.0/4.0 | hs=5.56%
+  agents: Cypher x1
+
+ウマルcant aim#trash | matchs=1 | cluster=None | win_rate=0.00% | avg_score=4802.0 | K/D/A=17.0/18.0/4.0 | hs=4.11%
+  agents: Raze x1
+
+ツReynaツ#love | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5589.0 | K/D/A=17.0/20.0/3.0 | hs=30.19%
+  agents: Reyna x1
+
+レオン#2706 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=5340.0 | K/D/A=18.0/16.0/2.0 | hs=26.67%
+  agents: Chamber x1
+
+宝XD#4399 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6732.0 | K/D/A=24.0/20.0/5.0 | hs=17.17%
+  agents: Neon x1
+
+宫商角徵羽#13140 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1979.0 | K/D/A=7.0/4.0/4.0 | hs=15.15%
+  agents: Brimstone x1
+
+已婚勿靠近家妻打死你#6666 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=5979.0 | K/D/A=21.0/13.0/6.0 | hs=33.33%
+  agents: Phoenix x1
+
+死Scººby Dººジ#boo | matchs=1 | cluster=None | win_rate=0.00% | avg_score=3460.0 | K/D/A=14.0/16.0/1.0 | hs=31.03%
+  agents: Chamber x1
+
+無量空処#0606 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=2802.0 | K/D/A=8.0/21.0/4.0 | hs=8.11%
+  agents: Breach x1
+
+爱吃丁珍雪包#5200 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=2539.0 | K/D/A=9.0/10.0/5.0 | hs=11.76%
+  agents: Fade x1
+
+牢mo#5555 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=924.0 | K/D/A=3.0/6.0/0.0 | hs=20.00%
+  agents: Sage x1
+
+王 林#1207 | matchs=1 | cluster=None | win_rate=0.00% | avg_score=6534.0 | K/D/A=19.0/18.0/6.0 | hs=14.29%
+  agents: Raze x1
+
+竈門 禰豆子#アキラ | matchs=1 | cluster=None | win_rate=100.00% | avg_score=1980.0 | K/D/A=8.0/1.0/4.0 | hs=15.00%
+  agents: Jett x1
+
+고추장#볶음밥 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=539.0 | K/D/A=2.0/2.0/2.0 | hs=37.50%
+  agents: Sova x1
+
+빈센트 Ψ#2705 | matchs=1 | cluster=None | win_rate=100.00% | avg_score=975.0 | K/D/A=4.0/4.0/1.0 | hs=50.00%
+  agents: Clove x1

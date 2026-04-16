@@ -5,8 +5,11 @@ import json
 import re
 import time
 import tkinter as tk
+from collections import deque
 from datetime import date, datetime
 from pathlib import Path
+from queue import Empty, Queue
+from threading import Thread
 from tkinter import messagebox
 from tkinter.scrolledtext import ScrolledText
 from typing import Any
@@ -17,6 +20,8 @@ API_BASE_URL = "https://api.henrikdev.xyz"
 DEFAULT_REGION = "eu"
 DEFAULT_PLATFORM = "pc"
 PAGE_SIZE = 10
+MAX_REQUESTS_PER_MINUTE = 20
+DEFAULT_PUUID_FILE = Path("puuids.txt")
 
 
 def load_env(file_path: Path) -> dict[str, str]:
@@ -55,6 +60,12 @@ def parse_ids(multiline_text: str) -> list[str]:
     return ids
 
 
+def load_puuids_file(file_path: Path) -> list[str]:
+    if not file_path.is_file():
+        return []
+    return parse_ids(file_path.read_text(encoding="utf-8"))
+
+
 def extract_match_date(match: dict[str, Any]) -> date | None:
     metadata = match.get("metadata")
     if not isinstance(metadata, dict):
@@ -70,24 +81,98 @@ def extract_match_date(match: dict[str, Any]) -> date | None:
         return None
 
 
-def fetch_json(url: str, api_key: str | None) -> tuple[int, dict[str, str], Any]:
+class RateLimiter:
+    def __init__(self, max_requests: int, period_seconds: float) -> None:
+        self.max_requests = max_requests
+        self.period_seconds = period_seconds
+        self.request_times: deque[float] = deque()
+        self.remote_remaining: int | None = None
+        self.remote_reset_seconds: int | None = None
+
+    def wait_for_slot(self, log_callback) -> None:
+        if self.remote_remaining is not None and self.remote_reset_seconds is not None:
+            if self.remote_remaining <= 0:
+                wait_seconds = max(self.remote_reset_seconds, 1)
+                log_callback(
+                    f"Rate limit API: attente {wait_seconds}s avant la prochaine requete "
+                    f"(remaining={self.remote_remaining}, reset={self.remote_reset_seconds}s)."
+                )
+                time.sleep(wait_seconds)
+                self.remote_remaining = None
+                self.remote_reset_seconds = None
+
+        now = time.monotonic()
+        while self.request_times and now - self.request_times[0] >= self.period_seconds:
+            self.request_times.popleft()
+
+        if len(self.request_times) < self.max_requests:
+            return
+
+        wait_seconds = self.period_seconds - (now - self.request_times[0])
+        wait_seconds = max(wait_seconds, 0.0)
+        log_callback(
+            f"Limitation volontaire active: attente {wait_seconds:.1f}s pour rester sous {self.max_requests} requetes/min."
+        )
+        time.sleep(wait_seconds)
+
+        now = time.monotonic()
+        while self.request_times and now - self.request_times[0] >= self.period_seconds:
+            self.request_times.popleft()
+
+    def mark_request(self) -> None:
+        self.request_times.append(time.monotonic())
+
+    def update_from_headers(self, headers: dict[str, str], log_callback) -> None:
+        normalized = {key.lower(): value for key, value in headers.items()}
+
+        remaining_value = normalized.get("x-ratelimit-remaining")
+        reset_value = normalized.get("x-ratelimit-reset")
+
+        try:
+            self.remote_remaining = int(float(remaining_value)) if remaining_value is not None else None
+        except ValueError:
+            self.remote_remaining = None
+
+        try:
+            self.remote_reset_seconds = int(float(reset_value)) if reset_value is not None else None
+        except ValueError:
+            self.remote_reset_seconds = None
+
+        if self.remote_remaining is not None and self.remote_reset_seconds is not None:
+            log_callback(
+                f"Headers API: remaining={self.remote_remaining}, reset={self.remote_reset_seconds}s."
+            )
+
+
+def fetch_json(
+    url: str,
+    api_key: str | None,
+    rate_limiter: RateLimiter,
+    log_callback,
+) -> tuple[int, dict[str, str], Any]:
     headers = {"Accept": "application/json"}
     if api_key:
         headers["Authorization"] = api_key
 
+    rate_limiter.wait_for_slot(log_callback)
     req = request.Request(url, headers=headers, method="GET")
+    rate_limiter.mark_request()
     try:
         with request.urlopen(req, timeout=60) as response:
             body = response.read().decode("utf-8")
-            return response.status, dict(response.headers.items()), json.loads(body)
+            response_headers = dict(response.headers.items())
+            rate_limiter.update_from_headers(response_headers, log_callback)
+            return response.status, response_headers, json.loads(body)
     except error.HTTPError as exc:
         body = exc.read().decode("utf-8", errors="replace")
+        response_headers = dict(exc.headers.items())
+        rate_limiter.update_from_headers(response_headers, log_callback)
         payload: Any
         try:
             payload = json.loads(body)
         except json.JSONDecodeError:
             payload = {"error": body}
-        return exc.code, dict(exc.headers.items()), payload
+        return exc.code, response_headers, payload
 
 
 def fetch_matches_for_puuid(
@@ -96,6 +181,8 @@ def fetch_matches_for_puuid(
     region: str,
     platform: str,
     api_key: str | None,
+    rate_limiter: RateLimiter,
+    output_dir: Path,
     log_callback,
 ) -> dict[str, Any]:
     matches: list[dict[str, Any]] = []
@@ -109,7 +196,7 @@ def fetch_matches_for_puuid(
         url = f"{API_BASE_URL}/valorant/v4/by-puuid/matches/{region}/{platform}/{puuid}?{query}"
         log_callback(f"[{puuid}] Recuperation page start={start}...")
 
-        status, headers, payload = fetch_json(url, api_key)
+        status, headers, payload = fetch_json(url, api_key, rate_limiter, log_callback)
         pages += 1
 
         if status == 429:
@@ -148,6 +235,13 @@ def fetch_matches_for_puuid(
                 seen_match_ids.add(match_id)
             matches.append(match)
 
+        partial_payload = {
+            "status": 200,
+            "data": matches,
+        }
+        partial_file = write_output_file(output_dir, puuid, partial_payload)
+        log_callback(f"[{puuid}] Sauvegarde partielle: {len(matches)} match(s) -> {partial_file}")
+
         if reached_older_match:
             break
 
@@ -179,6 +273,8 @@ class FetchMatchesApp:
         self.root = root
         self.root.title("Valorant Match Fetcher")
         self.root.geometry("980x760")
+        self.log_queue: Queue[str] = Queue()
+        self.is_running = False
 
         env = load_env(Path(".env"))
 
@@ -187,6 +283,7 @@ class FetchMatchesApp:
         self.date_var = tk.StringVar(value="2026-03-01")
         self.output_dir_var = tk.StringVar(value=str(Path("json").resolve()))
         self.api_key_var = tk.StringVar(value=env.get("VALO_API_KEY", ""))
+        self.puuids_file = DEFAULT_PUUID_FILE
 
         self._build_ui()
 
@@ -211,9 +308,8 @@ class FetchMatchesApp:
             row=3, column=0, columnspan=2, sticky="ew", padx=(0, 8)
         )
 
-        tk.Button(container, text="Lancer la recuperation", command=self.run_fetch).grid(
-            row=3, column=3, sticky="ew", pady=(10, 0)
-        )
+        self.fetch_button = tk.Button(container, text="Lancer la recuperation", command=self.run_fetch)
+        self.fetch_button.grid(row=3, column=3, sticky="ew", pady=(10, 0))
 
         tk.Label(container, text="PUUIDs a recuperer (un par ligne)").grid(
             row=4, column=0, columnspan=4, sticky="w", pady=(12, 0)
@@ -233,20 +329,42 @@ class FetchMatchesApp:
         container.rowconfigure(5, weight=1)
         container.rowconfigure(7, weight=2)
 
-        self.ids_text.insert(
-            "1.0",
-            "c6057bc6-3cdb-5df5-81f5-6cc859ec670d",
-        )
-        self.log("Colle ici un ou plusieurs PUUIDs, un par ligne.")
+        loaded_ids = load_puuids_file(self.puuids_file)
+        if loaded_ids:
+            self.ids_text.insert("1.0", "\n".join(loaded_ids))
+            self.log(f"{len(loaded_ids)} PUUID(s) charges depuis {self.puuids_file.resolve()}.")
+        else:
+            self.ids_text.insert(
+                "1.0",
+                "c6057bc6-3cdb-5df5-81f5-6cc859ec670d",
+            )
+            self.log(
+                f"Aucun {self.puuids_file.name} trouve. Colle ici un ou plusieurs PUUIDs, un par ligne."
+            )
+        self.root.after(200, self.flush_log_queue)
 
     def log(self, message: str) -> None:
         timestamp = datetime.now().strftime("%H:%M:%S")
         self.log_text.insert(tk.END, f"[{timestamp}] {message}\n")
         self.log_text.see(tk.END)
-        self.root.update_idletasks()
+
+    def log_from_worker(self, message: str) -> None:
+        self.log_queue.put(message)
+
+    def flush_log_queue(self) -> None:
+        try:
+            while True:
+                self.log(self.log_queue.get_nowait())
+        except Empty:
+            pass
+        finally:
+            self.root.after(200, self.flush_log_queue)
 
     def run_fetch(self) -> None:
         try:
+            if self.is_running:
+                raise ValueError("Une recuperation est deja en cours.")
+
             since_date = parse_since_date(self.date_var.get())
             puuids = parse_ids(self.ids_text.get("1.0", tk.END))
             output_dir = Path(self.output_dir_var.get().strip())
@@ -257,10 +375,36 @@ class FetchMatchesApp:
             if not puuids:
                 raise ValueError("Ajoute au moins un PUUID.")
 
+            self.is_running = True
+            self.fetch_button.config(state="disabled")
             self.log(f"Demarrage de la recuperation pour {len(puuids)} compte(s) depuis {since_date.isoformat()}.")
+            self.log(f"Limite configuree: {MAX_REQUESTS_PER_MINUTE} requetes par minute maximum.")
+            self.log(f"Dossier de sortie: {output_dir.resolve()}")
+            self.log("L'interface reste active pendant les attentes de rate limit.")
 
+            worker = Thread(
+                target=self._run_fetch_worker,
+                args=(since_date, puuids, output_dir, region, platform, api_key),
+                daemon=True,
+            )
+            worker.start()
+        except Exception as exc:
+            self.log(f"Erreur: {exc}")
+            messagebox.showerror("Erreur", str(exc))
+
+    def _run_fetch_worker(
+        self,
+        since_date: date,
+        puuids: list[str],
+        output_dir: Path,
+        region: str,
+        platform: str,
+        api_key: str | None,
+    ) -> None:
+        try:
             saved_files: list[Path] = []
             total_matches = 0
+            rate_limiter = RateLimiter(MAX_REQUESTS_PER_MINUTE, 60.0)
 
             for puuid in puuids:
                 payload = fetch_matches_for_puuid(
@@ -269,21 +413,32 @@ class FetchMatchesApp:
                     region=region,
                     platform=platform,
                     api_key=api_key,
-                    log_callback=self.log,
+                    rate_limiter=rate_limiter,
+                    output_dir=output_dir,
+                    log_callback=self.log_from_worker,
                 )
                 output_file = write_output_file(output_dir, puuid, payload)
                 saved_files.append(output_file)
                 total_matches += len(payload.get("data", []))
-                self.log(f"[{puuid}] Ecriture terminee: {output_file}")
+                self.log_from_worker(f"[{puuid}] Ecriture terminee: {output_file}")
 
-            self.log(f"Termine. {total_matches} match(s) sauvegardes dans {output_dir.resolve()}.")
-            messagebox.showinfo(
-                "Recuperation terminee",
-                f"{len(saved_files)} fichier(s) JSON ecrit(s) dans:\n{output_dir.resolve()}",
+            self.log_from_worker(f"Termine. {total_matches} match(s) sauvegardes dans {output_dir.resolve()}.")
+            self.root.after(
+                0,
+                lambda: messagebox.showinfo(
+                    "Recuperation terminee",
+                    f"{len(saved_files)} fichier(s) JSON ecrit(s) dans:\n{output_dir.resolve()}",
+                ),
             )
         except Exception as exc:
-            self.log(f"Erreur: {exc}")
-            messagebox.showerror("Erreur", str(exc))
+            self.log_from_worker(f"Erreur: {exc}")
+            self.root.after(0, lambda: messagebox.showerror("Erreur", str(exc)))
+        finally:
+            self.root.after(0, self._finish_run)
+
+    def _finish_run(self) -> None:
+        self.is_running = False
+        self.fetch_button.config(state="normal")
 
 
 def main() -> None:

@@ -1,0 +1,44 @@
+Dons / receptions probables d'armes
+Seuil de confiance: 0.6
+Evenements probables: 6
+
+Joueurs
+
+Cosmaudd#1812 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Vandal x1
+
+Crac#teo | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=315.0 | kills_moyennes_quand_recoit=1.00
+  armes recues probables: Vandal x1
+
+Lagia#0102 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=39.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Phantom x1
+
+Lox#728 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Vandal x1
+
+Natew#EUW | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=77.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Vandal x1
+
+vitej2#czsk | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Phantom x1
+
+Ben1ØLaden#Pog | recoit_probable=0 | donne_probable=2 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes donnees probables: Vandal x2
+
+demooo#0000 | recoit_probable=0 | donne_probable=2 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes donnees probables: Vandal x1, Phantom x1
+
+YoLooo13400#play | recoit_probable=0 | donne_probable=1 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes donnees probables: Vandal x1
+
+teooooo170#1876 | recoit_probable=0 | donne_probable=1 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes donnees probables: Phantom x1
+
+Exemples d'evenements
+
+match=4d064e57-0e8e-48ec-ac3b-98be7682da44 round=3 team=Red | YoLooo13400#play -> Cosmaudd#1812 | arme=Vandal | confiance=0.75
+match=9d2d3746-55e1-49a8-96f4-73f20476ade7 round=23 team=Blue | demooo#0000 -> Lox#728 | arme=Vandal | confiance=0.95
+match=c83e690e-f3e3-42be-a693-c5437dc81504 round=10 team=Red | teooooo170#1876 -> vitej2#czsk | arme=Phantom | confiance=0.90
+match=cd053683-f0d5-4dc1-8fb0-85d38b67fd7d round=20 team=Red | demooo#0000 -> Lagia#0102 | arme=Phantom | confiance=0.85
+match=de2435a1-e636-4288-b48c-687e1b7e6da9 round=23 team=Red | Ben1ØLaden#Pog -> Natew#EUW | arme=Vandal | confiance=0.90
+match=de2435a1-e636-4288-b48c-687e1b7e6da9 round=23 team=Red | Ben1ØLaden#Pog -> Crac#teo | arme=Vandal | confiance=0.90

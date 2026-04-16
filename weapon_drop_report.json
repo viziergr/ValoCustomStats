@@ -1,0 +1,248 @@
+{
+  "min_confidence": 0.6,
+  "event_count": 6,
+  "events": [
+    {
+      "match_id": "4d064e57-0e8e-48ec-ac3b-98be7682da44",
+      "round_index": 3,
+      "team": "Red",
+      "giver": "YoLooo13400#play",
+      "receiver": "Cosmaudd#1812",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1400,
+      "giver_weapon": "Classic",
+      "giver_remaining": 400,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 500,
+      "giver_kills": 2,
+      "confidence": 0.7499999999999999
+    },
+    {
+      "match_id": "9d2d3746-55e1-49a8-96f4-73f20476ade7",
+      "round_index": 23,
+      "team": "Blue",
+      "giver": "demooo#0000",
+      "receiver": "Lox#728",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2000,
+      "giver_weapon": "Classic",
+      "giver_remaining": 250,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 400,
+      "giver_kills": 1,
+      "confidence": 0.95
+    },
+    {
+      "match_id": "c83e690e-f3e3-42be-a693-c5437dc81504",
+      "round_index": 10,
+      "team": "Red",
+      "giver": "teooooo170#1876",
+      "receiver": "vitej2#czsk",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 1400,
+      "giver_weapon": "Bandit",
+      "giver_remaining": 50,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "cd053683-f0d5-4dc1-8fb0-85d38b67fd7d",
+      "round_index": 20,
+      "team": "Red",
+      "giver": "demooo#0000",
+      "receiver": "Lagia#0102",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 1400,
+      "giver_weapon": "Classic",
+      "giver_remaining": 150,
+      "receiver_score": 39,
+      "receiver_kills": 0,
+      "giver_score": 50,
+      "giver_kills": 0,
+      "confidence": 0.8499999999999999
+    },
+    {
+      "match_id": "de2435a1-e636-4288-b48c-687e1b7e6da9",
+      "round_index": 23,
+      "team": "Red",
+      "giver": "Ben1ØLaden#Pog",
+      "receiver": "Natew#EUW",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1400,
+      "giver_weapon": "Classic",
+      "giver_remaining": 0,
+      "receiver_score": 77,
+      "receiver_kills": 0,
+      "giver_score": 280,
+      "giver_kills": 1,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "de2435a1-e636-4288-b48c-687e1b7e6da9",
+      "round_index": 23,
+      "team": "Red",
+      "giver": "Ben1ØLaden#Pog",
+      "receiver": "Crac#teo",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1900,
+      "giver_weapon": "Classic",
+      "giver_remaining": 0,
+      "receiver_score": 315,
+      "receiver_kills": 1,
+      "giver_score": 280,
+      "giver_kills": 1,
+      "confidence": 0.8999999999999999
+    }
+  ],
+  "players": [
+    {
+      "riot_id": "Cosmaudd#1812",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "Crac#teo",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 315.0,
+      "avg_kills_when_receiving": 1.0
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 39.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "Lox#728",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 77.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "vitej2#czsk",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "probable_received_count": 0,
+      "probable_given_count": 2,
+      "top_received_weapons": [],
+      "top_given_weapons": [
+        [
+          "Vandal",
+          2
+        ]
+      ],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "demooo#0000",
+      "probable_received_count": 0,
+      "probable_given_count": 2,
+      "top_received_weapons": [],
+      "top_given_weapons": [
+        [
+          "Vandal",
+          1
+        ],
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "YoLooo13400#play",
+      "probable_received_count": 0,
+      "probable_given_count": 1,
+      "top_received_weapons": [],
+      "top_given_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
+      "riot_id": "teooooo170#1876",
+      "probable_received_count": 0,
+      "probable_given_count": 1,
+      "top_received_weapons": [],
+      "top_given_weapons": [
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    }
+  ]
+}

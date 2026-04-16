@@ -1,0 +1,189 @@
+Kills par joueur et par agent
+
+Top joueurs -> agents les plus tues
+
+demooo#0000 | kills=6844 | agent le plus tue=Jett x703
+  meilleur ratio: Vyse | kills=137 | rounds=507 | kills/round=0.2702
+  top agents tues: Vyse x137 (0.270/round), Yoru x127 (0.267/round), Astra x55 (0.266/round), Harbor x132 (0.260/round), Raze x232 (0.252/round), Killjoy x162 (0.250/round), Tejo x134 (0.244/round), Sova x248 (0.242/round)
+
+Kaisen#9999 | kills=4217 | agent le plus tue=Jett x475
+  meilleur ratio: Clove | kills=244 | rounds=1233 | kills/round=0.1979
+  top agents tues: Clove x244 (0.198/round), Cypher x193 (0.197/round), Jett x475 (0.191/round), Gekko x163 (0.191/round), Neon x259 (0.190/round), Sage x265 (0.177/round), Miks x312 (0.173/round), Veto x48 (0.165/round)
+
+Lagia#0102 | kills=4141 | agent le plus tue=Chamber x323
+  meilleur ratio: Reyna | kills=314 | rounds=1590 | kills/round=0.1975
+  top agents tues: Reyna x314 (0.197/round), Tejo x171 (0.194/round), Veto x45 (0.192/round), Miks x319 (0.180/round), Iso x145 (0.177/round), Harbor x86 (0.172/round), Deadlock x153 (0.171/round), Vyse x64 (0.168/round)
+
+Lox#728 | kills=3984 | agent le plus tue=Jett x353
+  meilleur ratio: Clove | kills=238 | rounds=810 | kills/round=0.2938
+  top agents tues: Clove x238 (0.294/round), Raze x182 (0.243/round), Vyse x65 (0.241/round), Cypher x114 (0.232/round), Skye x274 (0.231/round), Deadlock x147 (0.227/round), KAY/O x198 (0.218/round), Omen x202 (0.214/round)
+
+Hallux goûtu#MIAM | kills=3491 | agent le plus tue=Jett x327
+  meilleur ratio: Astra | kills=32 | rounds=160 | kills/round=0.2000
+  top agents tues: Astra x32 (0.200/round), Brimstone x117 (0.194/round), Phoenix x200 (0.183/round), Yoru x24 (0.167/round), Skye x209 (0.164/round), Neon x307 (0.159/round), Killjoy x49 (0.139/round), Iso x60 (0.132/round)
+
+Natew#EUW | kills=2921 | agent le plus tue=Jett x308
+  meilleur ratio: Veto | kills=2 | rounds=7 | kills/round=0.2857
+  top agents tues: Veto x2 (0.286/round), Fade x101 (0.274/round), Harbor x94 (0.269/round), Yoru x94 (0.244/round), Tejo x95 (0.228/round), Waylay x91 (0.202/round), Omen x132 (0.194/round), Gekko x75 (0.189/round)
+
+3ceraptor#EUW | kills=1997 | agent le plus tue=Reyna x192
+  meilleur ratio: Fade | kills=65 | rounds=384 | kills/round=0.1693
+  top agents tues: Fade x65 (0.169/round), Tejo x73 (0.162/round), Cypher x102 (0.152/round), Phoenix x137 (0.151/round), Reyna x192 (0.150/round), Miks x68 (0.149/round), Killjoy x34 (0.145/round), Clove x183 (0.139/round)
+
+Ang3lFall#003 | kills=1962 | agent le plus tue=Jett x283
+  meilleur ratio: Raze | kills=97 | rounds=769 | kills/round=0.1261
+  top agents tues: Raze x97 (0.126/round), Jett x283 (0.124/round), Breach x79 (0.124/round), Viper x44 (0.115/round), Neon x147 (0.110/round), Deadlock x76 (0.110/round), Gekko x90 (0.102/round), Harbor x38 (0.092/round)
+
+Xern0#EUW | kills=1853 | agent le plus tue=Jett x307
+  meilleur ratio: Jett | kills=307 | rounds=1554 | kills/round=0.1976
+  top agents tues: Jett x307 (0.198/round), Iso x66 (0.181/round), KAY/O x46 (0.174/round), Skye x131 (0.155/round), Reyna x143 (0.139/round), Omen x129 (0.131/round), Breach x75 (0.131/round), Chamber x130 (0.128/round)
+
+autostopom#al7qp | kills=763 | agent le plus tue=Chamber x83
+  meilleur ratio: Fade | kills=6 | rounds=19 | kills/round=0.3158
+  top agents tues: Fade x6 (0.316/round), Tejo x20 (0.312/round), KAY/O x56 (0.304/round), Deadlock x15 (0.263/round), Veto x15 (0.263/round), Vyse x8 (0.222/round), Brimstone x40 (0.217/round), Jett x73 (0.210/round)
+
+Ben1ØLaden#Pog | kills=587 | agent le plus tue=Clove x101
+  meilleur ratio: Raze | kills=72 | rounds=204 | kills/round=0.3529
+  top agents tues: Raze x72 (0.353/round), Phoenix x48 (0.348/round), Clove x101 (0.330/round), Waylay x10 (0.278/round), Neon x50 (0.270/round), Sage x49 (0.265/round), Killjoy x18 (0.250/round), Chamber x30 (0.217/round)
+
+Gabriel#sau6 | kills=499 | agent le plus tue=Skye x82
+  meilleur ratio: Miks | kills=35 | rounds=49 | kills/round=0.7143
+  top agents tues: Miks x35 (0.714/round), KAY/O x56 (0.318/round), Skye x82 (0.313/round), Reyna x32 (0.264/round), Chamber x40 (0.250/round), Neon x40 (0.250/round), Clove x56 (0.201/round), Raze x32 (0.182/round)
+
+Hedarabe#GMK | kills=442 | agent le plus tue=Jett x77
+  meilleur ratio: KAY/O | kills=13 | rounds=61 | kills/round=0.2131
+  top agents tues: KAY/O x13 (0.213/round), Clove x36 (0.194/round), Phoenix x11 (0.183/round), Iso x11 (0.169/round), Neon x30 (0.167/round), Sage x13 (0.165/round), Waylay x17 (0.160/round), Jett x77 (0.156/round)
+
+myo#mezzo | kills=322 | agent le plus tue=Sage x25
+  meilleur ratio: Sage | kills=25 | rounds=72 | kills/round=0.3472
+  top agents tues: Sage x25 (0.347/round), KAY/O x18 (0.333/round), Omen x17 (0.298/round), Harbor x14 (0.286/round), Skye x12 (0.273/round), Gekko x13 (0.260/round), Reyna x24 (0.245/round), Veto x16 (0.242/round)
+
+BladeO#KCORP | kills=279 | agent le plus tue=Phoenix x45
+  meilleur ratio: Jett | kills=45 | rounds=234 | kills/round=0.1923
+  top agents tues: Jett x45 (0.192/round), Neon x45 (0.192/round), Phoenix x45 (0.192/round), Omen x27 (0.158/round), Sova x27 (0.158/round), Veto x36 (0.154/round), Vyse x27 (0.115/round), Deadlock x18 (0.105/round)
+
+SEIICHI#L0V3U | kills=231 | agent le plus tue=Jett x43
+  meilleur ratio: Chamber | kills=36 | rounds=148 | kills/round=0.2432
+  top agents tues: Chamber x36 (0.243/round), Iso x11 (0.239/round), Skye x29 (0.228/round), Jett x43 (0.226/round), Gekko x4 (0.211/round), Fade x9 (0.196/round), Deadlock x7 (0.167/round), Harbor x3 (0.167/round)
+
+Knut#crepe | kills=162 | agent le plus tue=Jett x23
+  meilleur ratio: Deadlock | kills=8 | rounds=24 | kills/round=0.3333
+  top agents tues: Deadlock x8 (0.333/round), Raze x7 (0.292/round), Reyna x9 (0.237/round), Miks x9 (0.214/round), Viper x4 (0.200/round), Brimstone x9 (0.191/round), Fade x4 (0.174/round), Killjoy x8 (0.170/round)
+
+Top agents -> joueurs qui les tuent le plus
+
+Jett | morts enregistrees=8257 | top killer=demooo#0000 x703
+  meilleur ratio: SEIICHI#L0V3U | kills=43 | rounds=190 | kills/round=0.2263
+  top killers: SEIICHI#L0V3U x43 (0.226/round), autostopom#al7qp x73 (0.210/round), demooo#0000 x703 (0.204/round), Xern0#EUW x307 (0.198/round), BladeO#KCORP x45 (0.192/round), Kaisen#9999 x475 (0.191/round), Gabriel#sau6 x18 (0.176/round), Lox#728 x353 (0.170/round)
+
+Omen | morts enregistrees=6082 | top killer=demooo#0000 x337
+  meilleur ratio: myo#mezzo | kills=17 | rounds=57 | kills/round=0.2982
+  top killers: myo#mezzo x17 (0.298/round), Lox#728 x202 (0.214/round), demooo#0000 x337 (0.201/round), Natew#EUW x132 (0.194/round), Ben1ØLaden#Pog x21 (0.188/round), BladeO#KCORP x27 (0.158/round), Hedarabe#GMK x8 (0.138/round), Kaisen#9999 x133 (0.136/round)
+
+Skye | morts enregistrees=5346 | top killer=Lox#728 x274
+  meilleur ratio: Gabriel#sau6 | kills=82 | rounds=262 | kills/round=0.3130
+  top killers: Gabriel#sau6 x82 (0.313/round), myo#mezzo x12 (0.273/round), Lox#728 x274 (0.231/round), SEIICHI#L0V3U x29 (0.228/round), demooo#0000 x223 (0.204/round), Natew#EUW x200 (0.189/round), Hallux goûtu#MIAM x209 (0.164/round), Knut#crepe x18 (0.162/round)
+
+Sage | morts enregistrees=4032 | top killer=demooo#0000 x405
+  meilleur ratio: myo#mezzo | kills=25 | rounds=72 | kills/round=0.3472
+  top killers: myo#mezzo x25 (0.347/round), Ben1ØLaden#Pog x49 (0.265/round), demooo#0000 x405 (0.226/round), Gabriel#sau6 x32 (0.182/round), Lox#728 x219 (0.180/round), Natew#EUW x192 (0.180/round), Kaisen#9999 x265 (0.177/round), Hedarabe#GMK x13 (0.165/round)
+
+Cypher | morts enregistrees=3770 | top killer=Kaisen#9999 x193
+  meilleur ratio: Lox#728 | kills=114 | rounds=491 | kills/round=0.2322
+  top killers: Lox#728 x114 (0.232/round), demooo#0000 x184 (0.221/round), Kaisen#9999 x193 (0.197/round), myo#mezzo x10 (0.196/round), 3ceraptor#EUW x102 (0.152/round), autostopom#al7qp x4 (0.111/round), Natew#EUW x65 (0.110/round), Hallux goûtu#MIAM x101 (0.101/round)
+
+Chamber | morts enregistrees=3703 | top killer=demooo#0000 x482
+  meilleur ratio: Gabriel#sau6 | kills=40 | rounds=160 | kills/round=0.2500
+  top killers: Gabriel#sau6 x40 (0.250/round), SEIICHI#L0V3U x36 (0.243/round), myo#mezzo x13 (0.228/round), Ben1ØLaden#Pog x30 (0.217/round), autostopom#al7qp x83 (0.200/round), demooo#0000 x482 (0.195/round), Lox#728 x251 (0.171/round), Natew#EUW x185 (0.171/round)
+
+Neon | morts enregistrees=3343 | top killer=demooo#0000 x433
+  meilleur ratio: Ben1ØLaden#Pog | kills=50 | rounds=185 | kills/round=0.2703
+  top killers: Ben1ØLaden#Pog x50 (0.270/round), Gabriel#sau6 x40 (0.250/round), demooo#0000 x433 (0.223/round), autostopom#al7qp x78 (0.204/round), BladeO#KCORP x45 (0.192/round), Kaisen#9999 x259 (0.190/round), Lox#728 x286 (0.184/round), myo#mezzo x11 (0.177/round)
+
+Reyna | morts enregistrees=3343 | top killer=demooo#0000 x362
+  meilleur ratio: Gabriel#sau6 | kills=32 | rounds=121 | kills/round=0.2645
+  top killers: Gabriel#sau6 x32 (0.264/round), myo#mezzo x24 (0.245/round), Knut#crepe x9 (0.237/round), demooo#0000 x362 (0.231/round), Lagia#0102 x314 (0.197/round), Lox#728 x196 (0.191/round), autostopom#al7qp x40 (0.175/round), Ben1ØLaden#Pog x48 (0.168/round)
+
+Miks | morts enregistrees=3230 | top killer=demooo#0000 x359
+  meilleur ratio: Gabriel#sau6 | kills=35 | rounds=49 | kills/round=0.7143
+  top killers: Gabriel#sau6 x35 (0.714/round), Knut#crepe x9 (0.214/round), demooo#0000 x359 (0.203/round), Lox#728 x205 (0.203/round), Natew#EUW x168 (0.184/round), Lagia#0102 x319 (0.180/round), Kaisen#9999 x312 (0.173/round), autostopom#al7qp x56 (0.170/round)
+
+Raze | morts enregistrees=3005 | top killer=demooo#0000 x232
+  meilleur ratio: Ben1ØLaden#Pog | kills=72 | rounds=204 | kills/round=0.3529
+  top killers: Ben1ØLaden#Pog x72 (0.353/round), Knut#crepe x7 (0.292/round), demooo#0000 x232 (0.252/round), Lox#728 x182 (0.243/round), Gabriel#sau6 x32 (0.182/round), myo#mezzo x5 (0.172/round), Natew#EUW x60 (0.170/round), autostopom#al7qp x14 (0.146/round)
+
+Clove | morts enregistrees=2989 | top killer=demooo#0000 x330
+  meilleur ratio: Ben1ØLaden#Pog | kills=101 | rounds=306 | kills/round=0.3301
+  top killers: Ben1ØLaden#Pog x101 (0.330/round), Lox#728 x238 (0.294/round), Gabriel#sau6 x56 (0.201/round), demooo#0000 x330 (0.200/round), Kaisen#9999 x244 (0.198/round), Hedarabe#GMK x36 (0.194/round), autostopom#al7qp x14 (0.184/round), Natew#EUW x93 (0.166/round)
+
+Phoenix | morts enregistrees=2564 | top killer=demooo#0000 x306
+  meilleur ratio: Ben1ØLaden#Pog | kills=48 | rounds=138 | kills/round=0.3478
+  top killers: Ben1ØLaden#Pog x48 (0.348/round), demooo#0000 x306 (0.226/round), BladeO#KCORP x45 (0.192/round), Hedarabe#GMK x11 (0.183/round), Hallux goûtu#MIAM x200 (0.183/round), Lox#728 x131 (0.182/round), Gabriel#sau6 x18 (0.176/round), autostopom#al7qp x48 (0.165/round)
+
+Deadlock | morts enregistrees=2152 | top killer=demooo#0000 x222
+  meilleur ratio: Knut#crepe | kills=8 | rounds=24 | kills/round=0.3333
+  top killers: Knut#crepe x8 (0.333/round), autostopom#al7qp x15 (0.263/round), Lox#728 x147 (0.227/round), myo#mezzo x12 (0.194/round), demooo#0000 x222 (0.185/round), Lagia#0102 x153 (0.171/round), SEIICHI#L0V3U x7 (0.167/round), Natew#EUW x73 (0.145/round)
+
+Tejo | morts enregistrees=2134 | top killer=Lagia#0102 x171
+  meilleur ratio: autostopom#al7qp | kills=20 | rounds=64 | kills/round=0.3125
+  top killers: autostopom#al7qp x20 (0.312/round), demooo#0000 x134 (0.244/round), Natew#EUW x95 (0.228/round), Lagia#0102 x171 (0.194/round), 3ceraptor#EUW x73 (0.162/round), Kaisen#9999 x83 (0.145/round), Lox#728 x22 (0.142/round), myo#mezzo x6 (0.133/round)
+
+Gekko | morts enregistrees=1906 | top killer=demooo#0000 x199
+  meilleur ratio: myo#mezzo | kills=13 | rounds=50 | kills/round=0.2600
+  top killers: myo#mezzo x13 (0.260/round), SEIICHI#L0V3U x4 (0.211/round), Kaisen#9999 x163 (0.191/round), Natew#EUW x75 (0.189/round), demooo#0000 x199 (0.177/round), Ben1ØLaden#Pog x42 (0.150/round), Lox#728 x64 (0.143/round), Lagia#0102 x76 (0.134/round)
+
+Breach | morts enregistrees=1882 | top killer=demooo#0000 x214
+  meilleur ratio: myo#mezzo | kills=2 | rounds=9 | kills/round=0.2222
+  top killers: myo#mezzo x2 (0.222/round), demooo#0000 x214 (0.198/round), Lagia#0102 x74 (0.160/round), Lox#728 x60 (0.148/round), Knut#crepe x6 (0.143/round), Kaisen#9999 x77 (0.138/round), Xern0#EUW x75 (0.131/round), SEIICHI#L0V3U x6 (0.130/round)
+
+KAY/O | morts enregistrees=1803 | top killer=Lox#728 x198
+  meilleur ratio: myo#mezzo | kills=18 | rounds=54 | kills/round=0.3333
+  top killers: myo#mezzo x18 (0.333/round), Gabriel#sau6 x56 (0.318/round), autostopom#al7qp x56 (0.304/round), demooo#0000 x139 (0.231/round), Lox#728 x198 (0.218/round), Hedarabe#GMK x13 (0.213/round), Xern0#EUW x46 (0.174/round), Natew#EUW x130 (0.170/round)
+
+Sova | morts enregistrees=1757 | top killer=demooo#0000 x248
+  meilleur ratio: demooo#0000 | kills=248 | rounds=1023 | kills/round=0.2424
+  top killers: demooo#0000 x248 (0.242/round), myo#mezzo x9 (0.231/round), Lox#728 x105 (0.176/round), autostopom#al7qp x50 (0.175/round), BladeO#KCORP x27 (0.158/round), Lagia#0102 x166 (0.136/round), Hallux goûtu#MIAM x100 (0.122/round), Gabriel#sau6 x8 (0.111/round)
+
+Fade | morts enregistrees=1751 | top killer=demooo#0000 x216
+  meilleur ratio: autostopom#al7qp | kills=6 | rounds=19 | kills/round=0.3158
+  top killers: autostopom#al7qp x6 (0.316/round), Natew#EUW x101 (0.274/round), myo#mezzo x9 (0.214/round), SEIICHI#L0V3U x9 (0.196/round), Lox#728 x144 (0.187/round), Knut#crepe x4 (0.174/round), 3ceraptor#EUW x65 (0.169/round), demooo#0000 x216 (0.169/round)
+
+Brimstone | morts enregistrees=1504 | top killer=Lox#728 x128
+  meilleur ratio: myo#mezzo | kills=10 | rounds=42 | kills/round=0.2381
+  top killers: myo#mezzo x10 (0.238/round), autostopom#al7qp x40 (0.217/round), Lox#728 x128 (0.209/round), Hallux goûtu#MIAM x117 (0.194/round), Knut#crepe x9 (0.191/round), Natew#EUW x123 (0.184/round), Ben1ØLaden#Pog x24 (0.174/round), Lagia#0102 x64 (0.138/round)
+
+Iso | morts enregistrees=1387 | top killer=demooo#0000 x173
+  meilleur ratio: SEIICHI#L0V3U | kills=11 | rounds=46 | kills/round=0.2391
+  top killers: SEIICHI#L0V3U x11 (0.239/round), demooo#0000 x173 (0.197/round), Lox#728 x67 (0.191/round), myo#mezzo x13 (0.183/round), Xern0#EUW x66 (0.181/round), Lagia#0102 x145 (0.177/round), Hedarabe#GMK x11 (0.169/round), Natew#EUW x52 (0.168/round)
+
+Killjoy | morts enregistrees=1293 | top killer=demooo#0000 x162
+  meilleur ratio: Ben1ØLaden#Pog | kills=18 | rounds=72 | kills/round=0.2500
+  top killers: Ben1ØLaden#Pog x18 (0.250/round), demooo#0000 x162 (0.250/round), autostopom#al7qp x26 (0.200/round), myo#mezzo x9 (0.200/round), Lox#728 x73 (0.186/round), Knut#crepe x8 (0.170/round), Kaisen#9999 x84 (0.153/round), 3ceraptor#EUW x34 (0.145/round)
+
+Waylay | morts enregistrees=1114 | top killer=demooo#0000 x145
+  meilleur ratio: Ben1ØLaden#Pog | kills=10 | rounds=36 | kills/round=0.2778
+  top killers: Ben1ØLaden#Pog x10 (0.278/round), myo#mezzo x11 (0.212/round), Natew#EUW x91 (0.202/round), Lox#728 x44 (0.175/round), demooo#0000 x145 (0.167/round), Knut#crepe x4 (0.167/round), Hedarabe#GMK x17 (0.160/round), Kaisen#9999 x131 (0.160/round)
+
+Viper | morts enregistrees=1070 | top killer=Lox#728 x147
+  meilleur ratio: myo#mezzo | kills=14 | rounds=61 | kills/round=0.2295
+  top killers: myo#mezzo x14 (0.230/round), Knut#crepe x4 (0.200/round), Lox#728 x147 (0.193/round), Natew#EUW x64 (0.178/round), demooo#0000 x85 (0.175/round), autostopom#al7qp x58 (0.153/round), Lagia#0102 x84 (0.129/round), Kaisen#9999 x65 (0.121/round)
+
+Yoru | morts enregistrees=864 | top killer=demooo#0000 x127
+  meilleur ratio: demooo#0000 | kills=127 | rounds=476 | kills/round=0.2668
+  top killers: demooo#0000 x127 (0.267/round), Natew#EUW x94 (0.244/round), myo#mezzo x14 (0.187/round), Hallux goûtu#MIAM x24 (0.167/round), Ben1ØLaden#Pog x9 (0.125/round), Lox#728 x16 (0.115/round), Kaisen#9999 x41 (0.106/round), 3ceraptor#EUW x24 (0.075/round)
+
+Vyse | morts enregistrees=731 | top killer=demooo#0000 x137
+  meilleur ratio: demooo#0000 | kills=137 | rounds=507 | kills/round=0.2702
+  top killers: demooo#0000 x137 (0.270/round), Lox#728 x65 (0.241/round), myo#mezzo x11 (0.239/round), autostopom#al7qp x8 (0.222/round), Lagia#0102 x64 (0.168/round), Natew#EUW x6 (0.167/round), SEIICHI#L0V3U x3 (0.158/round), BladeO#KCORP x27 (0.115/round)
+
+Harbor | morts enregistrees=633 | top killer=demooo#0000 x132
+  meilleur ratio: myo#mezzo | kills=14 | rounds=49 | kills/round=0.2857
+  top killers: myo#mezzo x14 (0.286/round), Natew#EUW x94 (0.269/round), demooo#0000 x132 (0.260/round), Lagia#0102 x86 (0.172/round), SEIICHI#L0V3U x3 (0.167/round), Lox#728 x6 (0.122/round), Hallux goûtu#MIAM x40 (0.110/round), Kaisen#9999 x54 (0.094/round)
+
+Astra | morts enregistrees=454 | top killer=demooo#0000 x55
+  meilleur ratio: demooo#0000 | kills=55 | rounds=207 | kills/round=0.2657
+  top killers: demooo#0000 x55 (0.266/round), Hallux goûtu#MIAM x32 (0.200/round), Lagia#0102 x48 (0.160/round), Gabriel#sau6 x24 (0.150/round), Knut#crepe x3 (0.143/round), myo#mezzo x6 (0.130/round), Lox#728 x38 (0.110/round), Natew#EUW x15 (0.107/round)
+
+Veto | morts enregistrees=405 | top killer=Kaisen#9999 x48
+  meilleur ratio: Natew#EUW | kills=2 | rounds=7 | kills/round=0.2857
+  top killers: Natew#EUW x2 (0.286/round), autostopom#al7qp x15 (0.263/round), myo#mezzo x16 (0.242/round), Lagia#0102 x45 (0.192/round), Kaisen#9999 x48 (0.165/round), BladeO#KCORP x36 (0.154/round), Lox#728 x9 (0.136/round), demooo#0000 x42 (0.135/round)

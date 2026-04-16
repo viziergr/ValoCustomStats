@@ -1,0 +1,3593 @@
+Kills par joueur et par agent
+
+Top joueurs -> agents les plus tues
+
+demooo#0000 | kills=6844 | agent le plus tue=Jett x703
+  top agents tues: Jett x703, Chamber x482, Neon x433, Sage x405, Reyna x362, Miks x359, Omen x337, Clove x330
+
+Kaisen#9999 | kills=4217 | agent le plus tue=Jett x475
+  top agents tues: Jett x475, Miks x312, Chamber x274, Sage x265, Phoenix x262, Neon x259, Clove x244, Cypher x193
+
+Lagia#0102 | kills=4141 | agent le plus tue=Chamber x323
+  top agents tues: Chamber x323, Miks x319, Reyna x314, Jett x286, Phoenix x219, Sage x211, Clove x205, Neon x204
+
+Lox#728 | kills=3984 | agent le plus tue=Jett x353
+  top agents tues: Jett x353, Neon x286, Skye x274, Chamber x251, Clove x238, Sage x219, Miks x205, Omen x202
+
+Hallux goûtu#MIAM | kills=3491 | agent le plus tue=Jett x327
+  top agents tues: Jett x327, Neon x307, Chamber x229, Reyna x216, Sage x210, Skye x209, Clove x206, Phoenix x200
+
+Natew#EUW | kills=2921 | agent le plus tue=Jett x308
+  top agents tues: Jett x308, Skye x200, Sage x192, Chamber x185, Miks x168, Neon x140, Omen x132, KAY/O x130
+
+3ceraptor#EUW | kills=1997 | agent le plus tue=Reyna x192
+  top agents tues: Reyna x192, Clove x183, Sage x176, Phoenix x137, Jett x136, Neon x116, Cypher x102, Chamber x90
+
+Ang3lFall#003 | kills=1962 | agent le plus tue=Jett x283
+  top agents tues: Jett x283, Chamber x149, Neon x147, Reyna x132, Clove x129, Miks x114, Raze x97, Sage x90
+
+Xern0#EUW | kills=1853 | agent le plus tue=Jett x307
+  top agents tues: Jett x307, Reyna x143, Neon x139, Skye x131, Chamber x130, Omen x129, Sage x106, Miks x91
+
+autostopom#al7qp | kills=763 | agent le plus tue=Chamber x83
+  top agents tues: Chamber x83, Neon x78, Jett x73, Viper x58, KAY/O x56, Miks x56, Sova x50, Phoenix x48
+
+Ben1ØLaden#Pog | kills=587 | agent le plus tue=Clove x101
+  top agents tues: Clove x101, Raze x72, Neon x50, Sage x49, Reyna x48, Phoenix x48, Gekko x42, Chamber x30
+
+Gabriel#sau6 | kills=499 | agent le plus tue=Skye x82
+  top agents tues: Skye x82, Clove x56, KAY/O x56, Neon x40, Chamber x40, Miks x35, Raze x32, Sage x32
+
+Hedarabe#GMK | kills=442 | agent le plus tue=Jett x77
+  top agents tues: Jett x77, Clove x36, Reyna x35, Skye x33, Miks x30, Neon x30, Chamber x24, Fade x21
+
+myo#mezzo | kills=322 | agent le plus tue=Sage x25
+  top agents tues: Sage x25, Reyna x24, KAY/O x18, Omen x17, Veto x16, Yoru x14, Viper x14, Harbor x14
+
+BladeO#KCORP | kills=279 | agent le plus tue=Phoenix x45
+  top agents tues: Phoenix x45, Jett x45, Neon x45, Veto x36, Vyse x27, Omen x27, Sova x27, Deadlock x18
+
+Gottlos#1111 | kills=261 | agent le plus tue=Skye x63
+  top agents tues: Skye x63, Omen x63, Tejo x63, Deadlock x45, Raze x27
+
+SEIICHI#L0V3U | kills=231 | agent le plus tue=Jett x43
+  top agents tues: Jett x43, Chamber x36, Skye x29, Neon x19, Reyna x15, Clove x11, Iso x11, Miks x10
+
+t0ni#7600x | kills=207 | agent le plus tue=Skye x63
+  top agents tues: Skye x63, Tejo x45, Omen x36, Raze x36, Killjoy x27
+
+TANGGOL#TANGS | kills=200 | agent le plus tue=Breach x64
+  top agents tues: Breach x64, Cypher x40, Clove x32, Omen x32, Jett x32
+
+his meow meow#1217 | kills=184 | agent le plus tue=Reyna x56
+  top agents tues: Reyna x56, Jett x40, Omen x40, Sage x24, KAY/O x24
+
+LasseMcFly#Döner | kills=176 | agent le plus tue=Jett x56
+  top agents tues: Jett x56, Skye x48, Killjoy x32, Omen x24, Fade x16
+
+Snakefingers#6969 | kills=176 | agent le plus tue=Cypher x48
+  top agents tues: Cypher x48, Raze x48, Omen x40, Skye x24, Jett x16
+
+Citte#HELL | kills=175 | agent le plus tue=Omen x50
+  top agents tues: Omen x50, Skye x40, Breach x35, Raze x35, Chamber x15
+
+Lux Exodus#balou | kills=175 | agent le plus tue=KAY/O x55
+  top agents tues: KAY/O x55, Raze x40, Chamber x35, Viper x30, Omen x15
+
+Marsolino#123 | kills=175 | agent le plus tue=Gekko x49
+  top agents tues: Gekko x49, Omen x42, Cypher x35, Tejo x28, Reyna x21
+
+HodeoFachkraft#8697 | kills=171 | agent le plus tue=Deadlock x45
+  top agents tues: Deadlock x45, Raze x45, Skye x36, Tejo x27, Omen x18
+
+宝XD#4399 | kills=168 | agent le plus tue=Neon x49
+  top agents tues: Neon x49, Deadlock x35, Brimstone x35, Tejo x28, Skye x21
+
+Teltta#KMKGG | kills=165 | agent le plus tue=Yoru x40
+  top agents tues: Yoru x40, Omen x35, Skye x30, Cypher x30, Raze x30
+
+Knut#crepe | kills=162 | agent le plus tue=Jett x23
+  top agents tues: Jett x23, Skye x18, Clove x13, KAY/O x10, Sage x9, Reyna x9, Miks x9, Brimstone x9
+
+miss her#3774 | kills=161 | agent le plus tue=Skye x56
+  top agents tues: Skye x56, Neon x42, Brimstone x28, Tejo x21, Deadlock x14
+
+BobTheBuilder#4467 | kills=160 | agent le plus tue=Cypher x48
+  top agents tues: Cypher x48, Skye x40, Raze x32, Jett x24, Omen x16
+
+shisui#v0711 | kills=160 | agent le plus tue=KAY/O x40
+  top agents tues: KAY/O x40, Reyna x32, Sage x32, Jett x32, Omen x24
+
+Sleaxy#ITA | kills=155 | agent le plus tue=Breach x40
+  top agents tues: Breach x40, Raze x40, Chamber x30, Omen x30, Skye x15
+
+TastyCrouty92i#pain | kills=155 | agent le plus tue=Deadlock x35
+  top agents tues: Deadlock x35, Omen x30, Raze x30, Skye x30, Jett x30
+
+Cid ツ#UWU | kills=152 | agent le plus tue=Jett x40
+  top agents tues: Jett x40, Omen x32, Fade x32, Killjoy x32, Skye x16
+
+OPnoSkill#facts | kills=145 | agent le plus tue=Clove x50
+  top agents tues: Clove x50, Deadlock x35, Brimstone x30, Neon x15, Breach x15
+
+Chino Moreno#Pony | kills=144 | agent le plus tue=Raze x36
+  top agents tues: Raze x36, Omen x36, Deadlock x27, Tejo x27, Skye x18
+
+MommyChill#Beast | kills=144 | agent le plus tue=Omen x40
+  top agents tues: Omen x40, Jett x32, Cypher x32, Breach x24, Clove x16
+
+Nom#2650 | kills=144 | agent le plus tue=Omen x32
+  top agents tues: Omen x32, Fade x32, Skye x32, Jett x24, Killjoy x24
+
+SiruX#2407 | kills=144 | agent le plus tue=Clove x63
+  top agents tues: Clove x63, Raze x36, Omen x27, Cypher x18
+
+Thorge#321 | kills=140 | agent le plus tue=Sage x30
+  top agents tues: Sage x30, Phoenix x30, Tejo x30, Omen x25, Raze x25
+
+SuboMoTO#Hoora | kills=136 | agent le plus tue=Clove x56
+  top agents tues: Clove x56, Omen x40, Cypher x16, Jett x16, Breach x8
+
+SaviorHawk#EUW | kills=135 | agent le plus tue=KAY/O x36
+  top agents tues: KAY/O x36, Omen x36, Raze x27, Clove x18, Cypher x18
+
+王 林#1207 | kills=133 | agent le plus tue=Tejo x42
+  top agents tues: Tejo x42, Skye x35, Brimstone x21, Deadlock x21, Neon x14
+
+Gureses#3475 | kills=132 | agent le plus tue=Omen x36
+  top agents tues: Omen x36, Iso x28, Tejo x24, Skye x24, Cypher x20
+
+0718#YVL | kills=130 | agent le plus tue=Breach x50
+  top agents tues: Breach x50, Clove x30, Neon x30, Deadlock x15, Brimstone x5
+
+aok#100 | kills=130 | agent le plus tue=Jett x35
+  top agents tues: Jett x35, Skye x30, Omen x25, Sage x20, Raze x20
+
+UzuHunee77#3659 | kills=128 | agent le plus tue=Sage x40
+  top agents tues: Sage x40, Jett x24, KAY/O x24, Omen x24, Reyna x16
+
+Gold Demon#7845 | kills=126 | agent le plus tue=Raze x36
+  top agents tues: Raze x36, Deadlock x36, Omen x27, Tejo x18, Skye x9
+
+Bananenbieger69#666 | kills=120 | agent le plus tue=Cypher x36
+  top agents tues: Cypher x36, Sage x36, Jett x28, Breach x12, Omen x8
+
+Ian20#IAN | kills=120 | agent le plus tue=Killjoy x28
+  top agents tues: Killjoy x28, Sage x28, Omen x24, Reyna x20, Gekko x20
+
+Shinchan#Gojo | kills=120 | agent le plus tue=Skye x40
+  top agents tues: Skye x40, Raze x24, Cypher x24, Omen x24, Jett x8
+
+BeMyDaddy#4297 | kills=117 | agent le plus tue=KAY/O x54
+  top agents tues: KAY/O x54, Omen x27, Cypher x18, Raze x9, Clove x9
+
+SeNeLe#8884 | kills=116 | agent le plus tue=Sage x28
+  top agents tues: Sage x28, Omen x28, Cypher x24, Jett x20, KAY/O x16
+
+Ayumii01#TI24 | kills=115 | agent le plus tue=Raze x30
+  top agents tues: Raze x30, Killjoy x30, Skye x25, Omen x15, Jett x15
+
+Ruff#xDD | kills=115 | agent le plus tue=Skye x30
+  top agents tues: Skye x30, Raze x30, Cypher x25, Omen x20, Yoru x10
+
+Detake#361 | kills=114 | agent le plus tue=Reyna x30
+  top agents tues: Reyna x30, Tejo x30, Gekko x30, Miks x24
+
+juls#xddd | kills=114 | agent le plus tue=Cypher x36
+  top agents tues: Cypher x36, Omen x24, Raze x18, Skye x18, Jett x18
+
+BeaZ#BeaZ | kills=112 | agent le plus tue=Cypher x28
+  top agents tues: Cypher x28, Omen x24, Jett x24, Breach x24, Sage x12
+
+Factboy921#2591 | kills=112 | agent le plus tue=Clove x32
+  top agents tues: Clove x32, Breach x24, Jett x24, Cypher x24, Omen x8
+
+LETMECOOK#jwgsb | kills=112 | agent le plus tue=Cypher x35
+  top agents tues: Cypher x35, Omen x28, Tejo x21, Reyna x21, Gekko x7
+
+LuurdClassic#5795 | kills=112 | agent le plus tue=Skye x28
+  top agents tues: Skye x28, Phoenix x24, Cypher x24, Omen x20, Iso x16
+
+SpyD#1512 | kills=112 | agent le plus tue=Jett x56
+  top agents tues: Jett x56, Cypher x16, Skye x16, Omen x16, Raze x8
+
+TIKTOK KONIKKTV#FOLOW | kills=112 | agent le plus tue=Omen x36
+  top agents tues: Omen x36, Cypher x28, Jett x20, Sage x16, Fade x12
+
+死Scººby Dººジ#boo | kills=112 | agent le plus tue=Skye x40
+  top agents tues: Skye x40, Killjoy x24, Omen x24, Fade x16, Jett x8
+
+JetiTV#jeti | kills=110 | agent le plus tue=Skye x35
+  top agents tues: Skye x35, Killjoy x25, Iso x20, Omen x15, Tejo x15
+
+Katotas#0216 | kills=110 | agent le plus tue=Jett x30
+  top agents tues: Jett x30, Omen x25, Killjoy x25, Raze x15, Skye x15
+
+Malboro Silver#2008 | kills=110 | agent le plus tue=Skye x35
+  top agents tues: Skye x35, Chamber x25, Raze x20, Omen x15, Yoru x15
+
+Beteu#Beteu | kills=108 | agent le plus tue=Miks x32
+  top agents tues: Miks x32, Jett x28, Cypher x28, Viper x12, KAY/O x8
+
+IGotNoBrain#5322 | kills=108 | agent le plus tue=Raze x30
+  top agents tues: Raze x30, Skye x24, Omen x18, Jett x18, Cypher x18
+
+LaBecane73i#6292 | kills=105 | agent le plus tue=Skye x25
+  top agents tues: Skye x25, Deadlock x25, Raze x20, Omen x20, Jett x15
+
+Mks#027 | kills=105 | agent le plus tue=Iso x30
+  top agents tues: Iso x30, Skye x25, Omen x20, Deadlock x20, Raze x10
+
+AdrianManea#1045 | kills=104 | agent le plus tue=Omen x28
+  top agents tues: Omen x28, Cypher x24, KAY/O x20, Sage x20, Jett x12
+
+Aegon#1683 | kills=104 | agent le plus tue=Chamber x34
+  top agents tues: Chamber x34, Miks x16, Skye x12, Reyna x12, Neon x9, Sage x8, Clove x4, Jett x3
+
+Klippom#2501 | kills=104 | agent le plus tue=Cypher x28
+  top agents tues: Cypher x28, Sova x24, Sage x24, Omen x16, Jett x12
+
+Pale Sute#7912 | kills=104 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Cypher x24, Omen x24, Sage x20, Gekko x12
+
+Rayman#7203 | kills=104 | agent le plus tue=Raze x28
+  top agents tues: Raze x28, Omen x28, Tejo x20, Cypher x16, Breach x12
+
+RedPowerCraftV2#4002 | kills=104 | agent le plus tue=Jett x32
+  top agents tues: Jett x32, Cypher x24, Sova x20, Omen x16, KAY/O x12
+
+esmurf#4891 | kills=104 | agent le plus tue=Cypher x24
+  top agents tues: Cypher x24, Yoru x20, Jett x20, Skye x20, Omen x20
+
+A Killjoy#2140 | kills=100 | agent le plus tue=Skye x28
+  top agents tues: Skye x28, Neon x28, Breach x16, Cypher x16, Omen x12
+
+COOLXTEHAMI#1837 | kills=100 | agent le plus tue=Jett x36
+  top agents tues: Jett x36, Tejo x28, Skye x16, Deadlock x12, Omen x8
+
+Die lit だ#yvl | kills=100 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Skye x24, Chamber x24, Reyna x16, Omen x12
+
+Freedom#6262 | kills=100 | agent le plus tue=Deadlock x28
+  top agents tues: Deadlock x28, Tejo x24, Omen x20, Jett x16, Skye x12
+
+Lauren2008#Twitc | kills=100 | agent le plus tue=Tejo x25
+  top agents tues: Tejo x25, Iso x25, Killjoy x20, Skye x15, Omen x15
+
+Oxygen#2262 | kills=100 | agent le plus tue=Raze x25
+  top agents tues: Raze x25, Skye x25, Breach x20, Chamber x15, Omen x15
+
+SEN Ricrolik#3105 | kills=100 | agent le plus tue=Iso x24
+  top agents tues: Iso x24, Tejo x20, Cypher x20, Omen x20, Skye x16
+
+LBC Icarus#Jura1 | kills=99 | agent le plus tue=Raze x36
+  top agents tues: Raze x36, Skye x27, Killjoy x18, Tejo x9, Omen x9
+
+Pvnda#EUW | kills=99 | agent le plus tue=Cypher x27
+  top agents tues: Cypher x27, Clove x27, KAY/O x18, Raze x18, Omen x9
+
+fvs#6666 | kills=98 | agent le plus tue=Neon x35
+  top agents tues: Neon x35, Deadlock x21, Skye x21, Brimstone x14, Tejo x7
+
+sheldon#2905 | kills=98 | agent le plus tue=Gekko x35
+  top agents tues: Gekko x35, Tejo x21, Omen x21, Cypher x14, Reyna x7
+
+ChaseKS#HRT | kills=96 | agent le plus tue=Jett x32
+  top agents tues: Jett x32, Viper x28, Cypher x20, Miks x8, KAY/O x8
+
+Iroha#suki | kills=96 | agent le plus tue=Omen x32
+  top agents tues: Omen x32, Jett x24, Skye x16, Cypher x16, Sage x8
+
+Jugo de Mipalo#3078 | kills=96 | agent le plus tue=Yoru x28
+  top agents tues: Yoru x28, Jett x24, Skye x20, Cypher x12, Omen x12
+
+MrSisterFister12#1112 | kills=96 | agent le plus tue=Sage x30
+  top agents tues: Sage x30, Tejo x24, Reyna x18, Miks x12, Gekko x12
+
+Paprichaos#1234 | kills=96 | agent le plus tue=Sage x24
+  top agents tues: Sage x24, Jett x20, Omen x20, Fade x20, Cypher x12
+
+TR I L1IX  彡#1111 | kills=96 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Skye x24, Killjoy x20, Brimstone x16, Omen x12
+
+UnKebitaMalo#1556 | kills=96 | agent le plus tue=Omen x28
+  top agents tues: Omen x28, Skye x24, Cypher x20, Yoru x20, Jett x4
+
+VraiJamal#622 | kills=96 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Cypher x20, Gekko x20, Tejo x16, Omen x16
+
+addiction#bixou | kills=96 | agent le plus tue=Tejo x28
+  top agents tues: Tejo x28, Skye x24, Cypher x20, Omen x16, Jett x8
+
+andrei#star | kills=96 | agent le plus tue=Jett x32
+  top agents tues: Jett x32, Cypher x20, Tejo x16, Miks x16, Skye x12
+
+kiwiヅ#Ezzz | kills=96 | agent le plus tue=Miks x36
+  top agents tues: Miks x36, Reyna x30, Gekko x18, Tejo x6, Sage x6
+
+yachiyo IA#suki | kills=96 | agent le plus tue=Sage x20
+  top agents tues: Sage x20, Omen x20, Skye x20, Cypher x20, Jett x16
+
+WDHW#3906 | kills=95 | agent le plus tue=Sage x35
+  top agents tues: Sage x35, Jett x20, Raze x15, Sova x15, Omen x10
+
+mamixe#M8WIN | kills=95 | agent le plus tue=Omen x25
+  top agents tues: Omen x25, Jett x20, Raze x20, Skye x15, Deadlock x15
+
+netkorr46#EUWWW | kills=95 | agent le plus tue=Sage x30
+  top agents tues: Sage x30, Skye x25, Omen x15, Jett x15, Raze x10
+
+AstlibraWhite#EUW | kills=92 | agent le plus tue=Brimstone x24
+  top agents tues: Brimstone x24, Skye x24, Cypher x24, Tejo x16, Jett x4
+
+Blacky#1954 | kills=92 | agent le plus tue=Skye x28
+  top agents tues: Skye x28, Omen x24, Jett x20, Cypher x16, Gekko x4
+
+CocretitaDeJamon#wadfo | kills=92 | agent le plus tue=Jett x32
+  top agents tues: Jett x32, Skye x20, Omen x16, Yoru x12, Cypher x12
+
+Don junior#Mafia | kills=92 | agent le plus tue=Deadlock x24
+  top agents tues: Deadlock x24, Omen x20, Jett x16, Cypher x16, Skye x16
+
+Shifu#9135 | kills=92 | agent le plus tue=Sova x32
+  top agents tues: Sova x32, KAY/O x24, Jett x20, Cypher x12, Omen x4
+
+abdel92ez#7910 | kills=92 | agent le plus tue=Fade x28
+  top agents tues: Fade x28, Sage x28, Cypher x16, Jett x12, Omen x8
+
+xXSwagReaperXx#EUW | kills=92 | agent le plus tue=Cypher x24
+  top agents tues: Cypher x24, Raze x24, Omen x20, Tejo x12, Breach x12
+
+Pilpau#98098 | kills=91 | agent le plus tue=Reyna x42
+  top agents tues: Reyna x42, Tejo x35, Gekko x14
+
+Haybabam#EUW | kills=90 | agent le plus tue=Raze x27
+  top agents tues: Raze x27, Omen x27, KAY/O x18, Cypher x9, Clove x9
+
+Suncraft1010#12345 | kills=90 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Omen x24, Skye x18, Raze x18, Cypher x6
+
+glaxalker#203 | kills=90 | agent le plus tue=Sage x36
+  top agents tues: Sage x36, Miks x18, Reyna x18, Tejo x12, Gekko x6
+
+harald ingold#119 | kills=90 | agent le plus tue=Deadlock x25
+  top agents tues: Deadlock x25, Clove x25, Neon x20, Breach x10, Brimstone x10
+
+レオン#2706 | kills=90 | agent le plus tue=Chamber x40
+  top agents tues: Chamber x40, Skye x20, Raze x15, Omen x10, Yoru x5
+
+GODGHOST#UWU | kills=88 | agent le plus tue=Deadlock x28
+  top agents tues: Deadlock x28, Iso x24, Omen x16, Skye x16, Cypher x4
+
+L9 SL4VERY#BOB | kills=88 | agent le plus tue=Omen x28
+  top agents tues: Omen x28, Sage x20, Jett x16, Skye x12, Cypher x12
+
+LaGyss#potat | kills=88 | agent le plus tue=Jett x28
+  top agents tues: Jett x28, Skye x20, Omen x16, Deadlock x12, Cypher x12
+
+jade or la beat#344 | kills=88 | agent le plus tue=Tejo x32
+  top agents tues: Tejo x32, Gekko x20, Omen x16, Cypher x12, Jett x8
+
+Minazuki#972 | kills=85 | agent le plus tue=Skye x25
+  top agents tues: Skye x25, Jett x20, Raze x20, Omen x15, Sage x5
+
+mimie#lie | kills=85 | agent le plus tue=Iso x35
+  top agents tues: Iso x35, Omen x15, Tejo x15, Killjoy x10, Skye x10
+
+ウマルcant aim#trash | kills=85 | agent le plus tue=Omen x25
+  top agents tues: Omen x25, Phoenix x20, Sage x20, Tejo x15, Raze x5
+
+AAA半甲战神petitlang#ARES | kills=84 | agent le plus tue=Cypher x20
+  top agents tues: Cypher x20, Skye x20, Brimstone x20, Jett x12, Tejo x12
+
+BloonsPro69#POP | kills=84 | agent le plus tue=Viper x30
+  top agents tues: Viper x30, Jett x15, Skye x15, Sova x12, Astra x12
+
+Chicago#C96 | kills=84 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Omen x24, Skye x16, Deadlock x12, Tejo x8
+
+Damjan549#5715 | kills=84 | agent le plus tue=Cypher x24
+  top agents tues: Cypher x24, Jett x24, Raze x18, Skye x12, Omen x6
+
+INoScopedWingman#Meow | kills=84 | agent le plus tue=Sage x20
+  top agents tues: Sage x20, Jett x20, Skye x20, Harbor x12, Reyna x12
+
+LuaTane#1273 | kills=84 | agent le plus tue=Sage x24
+  top agents tues: Sage x24, Jett x20, Skye x16, Miks x16, Cypher x8
+
+Midas#B3333 | kills=84 | agent le plus tue=Cypher x24
+  top agents tues: Cypher x24, Miks x24, Jett x16, Phoenix x16, Fade x4
+
+Nayrox#2616 | kills=84 | agent le plus tue=Sage x24
+  top agents tues: Sage x24, Gekko x20, Omen x16, Reyna x16, Killjoy x8
+
+WeiZhenTian#666 | kills=84 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Fade x20, Cypher x16, Phoenix x16, Jett x8
+
+mear666#666 | kills=84 | agent le plus tue=Omen x28
+  top agents tues: Omen x28, Jett x20, KAY/O x16, Cypher x12, Sova x8
+
+sIutIover#vip | kills=84 | agent le plus tue=Phoenix x20
+  top agents tues: Phoenix x20, Gekko x20, Brimstone x16, Skye x16, Sage x12
+
+已婚勿靠近家妻打死你#6666 | kills=84 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Fade x20, Omen x16, Cypher x16, Phoenix x12
+
+LBC Blue#LBC | kills=81 | agent le plus tue=Tejo x27
+  top agents tues: Tejo x27, Killjoy x18, Omen x18, Skye x9, Raze x9
+
+Aru#8675 | kills=80 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Gekko x16, Omen x16, Skye x16, Deadlock x8
+
+CaliKoï#chat | kills=80 | agent le plus tue=Miks x20
+  top agents tues: Miks x20, Breach x20, Phoenix x20, Deadlock x12, Fade x8
+
+Driozz#1602 | kills=80 | agent le plus tue=Omen x30
+  top agents tues: Omen x30, Deadlock x20, Iso x15, Skye x10, Raze x5
+
+FuusenGamu#cutie | kills=80 | agent le plus tue=Raze x25
+  top agents tues: Raze x25, Skye x20, Omen x20, Yoru x10, Cypher x5
+
+GoNext#bro | kills=80 | agent le plus tue=Miks x20
+  top agents tues: Miks x20, Skye x20, Sage x20, Jett x12, Cypher x8
+
+KöldökGod#LYUK | kills=80 | agent le plus tue=KAY/O x24
+  top agents tues: KAY/O x24, Jett x16, Reyna x16, Sage x16, Omen x8
+
+Roule un harr#100g | kills=80 | agent le plus tue=Skye x24
+  top agents tues: Skye x24, Jett x20, Cypher x16, Sage x12, Omen x8
+
+Sahar#4772 | kills=80 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Jett x20, Skye x12, Killjoy x12, Brimstone x12
+
+SpoNix#NZY | kills=80 | agent le plus tue=Cypher x20
+  top agents tues: Cypher x20, Sova x16, Omen x16, Jett x16, Sage x12
+
+T R  I  M4zoz#agent | kills=80 | agent le plus tue=Brimstone x20
+  top agents tues: Brimstone x20, Omen x20, Killjoy x16, Jett x12, Skye x12
+
+T1 Mistaker#GGWP | kills=80 | agent le plus tue=Miks x28
+  top agents tues: Miks x28, Cypher x16, Tejo x16, Jett x12, Skye x8
+
+Theus#4012 | kills=80 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Raze x20, Deadlock x15, Iso x15, Skye x10
+
+chuu#1800 | kills=80 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Phoenix x20, Miks x16, Fade x16, Cypher x4
+
+я не предумал#7715 | kills=80 | agent le plus tue=Iso x20
+  top agents tues: Iso x20, Cypher x20, Omen x16, Skye x12, Tejo x12
+
+The Apprentice#7575 | kills=78 | agent le plus tue=Killjoy x24
+  top agents tues: Killjoy x24, Phoenix x18, Tejo x15, Miks x12, Fade x9
+
+Carl Gallagher#6969 | kills=76 | agent le plus tue=Skye x24
+  top agents tues: Skye x24, Omen x16, Sage x16, Cypher x16, Jett x4
+
+FCS BabaYaga#8947 | kills=76 | agent le plus tue=Phoenix x20
+  top agents tues: Phoenix x20, Deadlock x20, Fade x16, Breach x12, Miks x8
+
+Mahes#69000 | kills=76 | agent le plus tue=Jett x28
+  top agents tues: Jett x28, Omen x24, Cypher x12, Tejo x8, Skye x4
+
+Rasloun#primo | kills=76 | agent le plus tue=Reyna x20
+  top agents tues: Reyna x20, Jett x20, Omen x20, Chamber x8, Skye x8
+
+Razmo#3412 | kills=76 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Breach x16, Deadlock x16, Omen x16, Reyna x12
+
+edgjyet#EUW | kills=76 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Skye x20, Cypher x12, Jett x12, Tejo x8
+
+ynssss#1234 | kills=76 | agent le plus tue=Jett x32
+  top agents tues: Jett x32, Cypher x12, Omen x12, Sage x12, Skye x8
+
+BassemGOAT#213 | kills=75 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Raze x20, Skye x15, Deadlock x10, Jett x10
+
+D1berius#TBEU0 | kills=75 | agent le plus tue=Omen x30
+  top agents tues: Omen x30, Jett x20, Sova x20, Sage x5
+
+FBI OPEN UP BOOM#EUW | kills=75 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Raze x20, Jett x15, Killjoy x15, Skye x5
+
+Panda#Q450 | kills=75 | agent le plus tue=Reyna x30
+  top agents tues: Reyna x30, Chamber x15, Brimstone x15, Skye x10, Omen x5
+
+d4c4n#1508 | kills=75 | agent le plus tue=Raze x25
+  top agents tues: Raze x25, Omen x15, KAY/O x15, Chamber x10, Viper x10
+
+Cymric#1234 | kills=72 | agent le plus tue=Gekko x32
+  top agents tues: Gekko x32, Cypher x16, Skye x8, Jett x8, Omen x8
+
+Evya#7419 | kills=72 | agent le plus tue=Chamber x20
+  top agents tues: Chamber x20, Skye x20, Jett x16, Reyna x12, Omen x4
+
+Helmerinoz#Rizz | kills=72 | agent le plus tue=Deadlock x28
+  top agents tues: Deadlock x28, Omen x20, Jett x8, Cypher x8, Skye x8
+
+Modded#9999 | kills=72 | agent le plus tue=Chamber x18
+  top agents tues: Chamber x18, Miks x16, Jett x14, Vyse x12, Reyna x12
+
+ShadowWith#1234 | kills=72 | agent le plus tue=Skye x24
+  top agents tues: Skye x24, Gekko x16, Cypher x16, Jett x8, Omen x8
+
+Sifolo#NZY | kills=72 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Jett x20, Sage x12, Sova x12, Cypher x8
+
+Sunbather#9806 | kills=72 | agent le plus tue=Breach x20
+  top agents tues: Breach x20, Tejo x20, Raze x12, Omen x12, Cypher x8
+
+mess#999 | kills=72 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Phoenix x20, Iso x12, Skye x12, Cypher x4
+
+wirxzジ#667 | kills=72 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Cypher x20, Jett x12, Skye x8, Sage x8
+
+Mrs Cherry#Cake | kills=70 | agent le plus tue=Brimstone x25
+  top agents tues: Brimstone x25, Skye x20, Omen x15, Reyna x5, Chamber x5
+
+TiberSeptimMLG#3823 | kills=70 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Omen x15, Breach x15, Raze x10, Chamber x10
+
+DarkTomyjems#ptdq | kills=69 | agent le plus tue=Cypher x18
+  top agents tues: Cypher x18, Skye x18, Waylay x15, Jett x9, Omen x9
+
+ChoquitoCósmico#3724 | kills=68 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Yoru x20, Omen x16, Skye x8, Cypher x4
+
+DrahteselDennis#6969 | kills=68 | agent le plus tue=Deadlock x24
+  top agents tues: Deadlock x24, Gekko x16, Jett x12, Skye x12, Omen x4
+
+FlexFexx#DVI | kills=68 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Sage x20, Skye x12, Miks x12
+
+KlemmbrettUschi#34774 | kills=68 | agent le plus tue=Omen x28
+  top agents tues: Omen x28, Skye x20, Deadlock x12, Jett x4, Gekko x4
+
+MommyEnjoyer#OPMBB | kills=68 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Skye x16, Chamber x12, Reyna x12, Jett x4
+
+Okalage#123 | kills=68 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Cypher x16, Omen x12, Tejo x12, Jett x8
+
+Rolling Stoneぞ#abel | kills=68 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Chamber x16, Reyna x12, Omen x12, Skye x4
+
+barns200#7462 | kills=68 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Miks x6, Chamber x6, Clove x6, KAY/O x5, Skye x5, Brimstone x5, Neon x4
+
+f00l#0Zzz | kills=68 | agent le plus tue=Tejo x16
+  top agents tues: Tejo x16, Deadlock x16, Omen x16, Neon x12, Breach x8
+
+missing limbs#vore | kills=68 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Tejo x16, Jett x12, Cypher x12, Miks x8
+
+ツReynaツ#love | kills=68 | agent le plus tue=Sage x36
+  top agents tues: Sage x36, Fade x16, Jett x8, Omen x4, Cypher x4
+
+Bombasticbanana#rat | kills=66 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Raze x15, Omen x12, Miks x9, Tejo x6
+
+Clutchnooob#noob | kills=66 | agent le plus tue=Sage x18
+  top agents tues: Sage x18, Tejo x18, Reyna x18, Gekko x6, Miks x6
+
+WildChiefJoe#420 | kills=66 | agent le plus tue=Sova x21
+  top agents tues: Sova x21, Astra x15, Skye x12, Viper x9, Jett x9
+
+aIwaystired#Zzz | kills=66 | agent le plus tue=Miks x18
+  top agents tues: Miks x18, Omen x15, Raze x12, Jett x12, Tejo x9
+
+CallmeDaddy#new | kills=65 | agent le plus tue=Omen x25
+  top agents tues: Omen x25, Phoenix x20, Tejo x10, Raze x5, Sage x5
+
+Hani#1101 | kills=65 | agent le plus tue=Yoru x25
+  top agents tues: Yoru x25, Cypher x15, Omen x10, Skye x10, Raze x5
+
+NagiSeishirôô#000 | kills=65 | agent le plus tue=Sova x20
+  top agents tues: Sova x20, Omen x15, Jett x15, Vyse x10, Skye x5
+
+mommmyyy#8124 | kills=65 | agent le plus tue=Tejo x25
+  top agents tues: Tejo x25, Skye x25, Omen x5, Iso x5, Killjoy x5
+
+Ash#OSG | kills=64 | agent le plus tue=Deadlock x20
+  top agents tues: Deadlock x20, Skye x16, Jett x12, Tejo x8, Omen x8
+
+Cinnamøroll#yin | kills=64 | agent le plus tue=Cypher x24
+  top agents tues: Cypher x24, Jett x24, Sage x12, Skye x4
+
+Crackkatze#EZWIN | kills=64 | agent le plus tue=Neon x16
+  top agents tues: Neon x16, Tejo x16, Omen x12, Breach x12, Deadlock x8
+
+Darnty#3337 | kills=64 | agent le plus tue=Cypher x20
+  top agents tues: Cypher x20, Jett x16, Omen x12, Fade x12, Sage x4
+
+Giany#6876 | kills=64 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Omen x12, KAY/O x12, Sage x12, Jett x12
+
+Hooty#8452 | kills=64 | agent le plus tue=Fade x16
+  top agents tues: Fade x16, Jett x12, Cypher x12, Miks x12, Phoenix x12
+
+Luro#5272 | kills=64 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Jett x16, Gekko x12, Omen x12, Sage x8
+
+MARGIELA#INRI | kills=64 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Sage x16, Breach x16, Cypher x8, Omen x4
+
+Nolèche NoKayn#5520 | kills=64 | agent le plus tue=Cypher x20
+  top agents tues: Cypher x20, Gekko x12, Iso x12, Omen x12, Skye x8
+
+POIL#1234 | kills=64 | agent le plus tue=Phoenix x16
+  top agents tues: Phoenix x16, Jett x16, Cypher x12, Fade x12, Omen x8
+
+PaCMaNx#420 | kills=64 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Sage x20, Jett x12, Breach x8
+
+SeymurAySeyur#3169 | kills=64 | agent le plus tue=Neon x28
+  top agents tues: Neon x28, Cypher x20, Skye x8, Breach x4, Omen x4
+
+Wait4Reload#4444 | kills=64 | agent le plus tue=Miks x20
+  top agents tues: Miks x20, Skye x16, Jett x12, Cypher x12, Sage x4
+
+WerenoiSurValo#JAMAL | kills=64 | agent le plus tue=Breach x20
+  top agents tues: Breach x20, Sage x16, Clove x16, Omen x8, Jett x4
+
+catgirluwu#3018 | kills=64 | agent le plus tue=Skye x24
+  top agents tues: Skye x24, Sage x12, Brimstone x12, Phoenix x12, Gekko x4
+
+dkdk69#EUW | kills=64 | agent le plus tue=Reyna x20
+  top agents tues: Reyna x20, Killjoy x16, Omen x16, Gekko x8, Sage x4
+
+dradaray#3339 | kills=64 | agent le plus tue=Gekko x20
+  top agents tues: Gekko x20, Sage x16, Omen x12, Cypher x8, Jett x8
+
+iAmTheDJD#MFDD | kills=64 | agent le plus tue=Fade x24
+  top agents tues: Fade x24, Omen x24, Killjoy x16
+
+rayan#104 | kills=64 | agent le plus tue=Phoenix x16
+  top agents tues: Phoenix x16, Sage x16, Brimstone x12, Skye x12, Gekko x8
+
+roronoa#666 | kills=64 | agent le plus tue=Clove x18
+  top agents tues: Clove x18, Phoenix x16, Tejo x12, Chamber x12, Jett x6
+
+BabyRelaxo#wurst | kills=63 | agent le plus tue=Skye x27
+  top agents tues: Skye x27, Tejo x18, Raze x18
+
+ANTON69#26041 | kills=60 | agent le plus tue=Yoru x25
+  top agents tues: Yoru x25, Omen x15, Raze x10, Chamber x5, Skye x5
+
+CmoiBechir#Flexx | kills=60 | agent le plus tue=Sage x16
+  top agents tues: Sage x16, Omen x16, Skye x16, Jett x8, Cypher x4
+
+IraPitzz#EUW | kills=60 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Harbor x16, Sage x12, Reyna x12
+
+Joklops#9247 | kills=60 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Deadlock x12, Tejo x12, Neon x12, Breach x8
+
+JonasMHW#12345 | kills=60 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Yoru x15, Raze x15, Skye x10
+
+Maitre RibZ#2201 | kills=60 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Skye x15, Vyse x10, Jett x10, Sova x5
+
+Mariaa#2222 | kills=60 | agent le plus tue=Miks x21
+  top agents tues: Miks x21, Yoru x15, KAY/O x15, Jett x6, Killjoy x3
+
+SLM PIGNOUF#DFDP | kills=60 | agent le plus tue=Breach x20
+  top agents tues: Breach x20, Omen x12, Jett x12, Reyna x12, Deadlock x4
+
+Sarolf1#4862 | kills=60 | agent le plus tue=Cypher x28
+  top agents tues: Cypher x28, Miks x16, Sage x8, Jett x4, Skye x4
+
+SorryMaker1#911 | kills=60 | agent le plus tue=Brimstone x16
+  top agents tues: Brimstone x16, Jett x16, Tejo x12, Skye x8, Cypher x8
+
+Sun#712 | kills=60 | agent le plus tue=Breach x24
+  top agents tues: Breach x24, Tejo x12, Deadlock x12, Neon x12
+
+TufTtuf#6969 | kills=60 | agent le plus tue=KAY/O x24
+  top agents tues: KAY/O x24, Miks x12, Cypher x12, Viper x8, Jett x4
+
+VVJ#WED | kills=60 | agent le plus tue=Jett x28
+  top agents tues: Jett x28, Omen x12, Gekko x8, Skye x8, Cypher x4
+
+fireded#1212 | kills=60 | agent le plus tue=Fade x16
+  top agents tues: Fade x16, Jett x16, Cypher x12, Sage x8, Omen x8
+
+passphax#EUW | kills=60 | agent le plus tue=Skye x15
+  top agents tues: Skye x15, Jett x15, Omen x12, Waylay x9, Cypher x9
+
+powerade111#3448 | kills=60 | agent le plus tue=Neon x35
+  top agents tues: Neon x35, Brimstone x15, Breach x10
+
+scmu#EUW | kills=60 | agent le plus tue=Fade x16
+  top agents tues: Fade x16, Deadlock x16, Miks x12, Phoenix x12, Breach x4
+
+vitej2#czsk | kills=60 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Sova x20, Raze x15, Jett x5
+
+ΔcΣr9zΣ#4538 | kills=60 | agent le plus tue=Cypher x15
+  top agents tues: Cypher x15, Jett x12, Skye x12, Omen x12, Waylay x9
+
+sasha#prrrr | kills=58 | agent le plus tue=Waylay x18
+  top agents tues: Waylay x18, Clove x14, Vyse x12, Skye x8, Jett x6
+
+AllezLeFoot#6532 | kills=57 | agent le plus tue=Jett x15
+  top agents tues: Jett x15, Skye x12, Waylay x12, Omen x9, Cypher x9
+
+Youri46#Rat | kills=57 | agent le plus tue=Tejo x18
+  top agents tues: Tejo x18, Miks x12, Raze x12, Omen x9, Jett x6
+
+3arbigrosac#REYNA | kills=56 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Omen x16, Skye x12, Sage x8, Jett x4
+
+ArracheurDeShnek#ACE | kills=56 | agent le plus tue=Jett x24
+  top agents tues: Jett x24, Killjoy x16, Clove x8, Skye x4, Waylay x4
+
+Kkbhai#22090 | kills=56 | agent le plus tue=Omen x24
+  top agents tues: Omen x24, Raze x16, Jett x8, Skye x8
+
+Mr Ace#Zenin | kills=56 | agent le plus tue=Tejo x16
+  top agents tues: Tejo x16, Omen x16, Gekko x12, Jett x8, Cypher x4
+
+No one noticed#0000 | kills=56 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Skye x16, Cypher x16, Sage x4, Omen x4
+
+PastequeEnBoite#1561 | kills=56 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Jett x16, Cypher x12, Gekko x4, Skye x4
+
+Pluttos#EUW | kills=56 | agent le plus tue=Sage x28
+  top agents tues: Sage x28, Cypher x12, Skye x8, Miks x4, Jett x4
+
+RaZack#1714 | kills=56 | agent le plus tue=Iso x20
+  top agents tues: Iso x20, Cypher x16, Phoenix x8, Omen x8, Skye x4
+
+SHATAP#SHH | kills=56 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Sage x14, Breach x12, Jett x8, Iso x6
+
+Soju#Beast | kills=56 | agent le plus tue=Clove x24
+  top agents tues: Clove x24, Omen x16, Breach x16
+
+lika#3820 | kills=56 | agent le plus tue=Cypher x20
+  top agents tues: Cypher x20, Sova x20, KAY/O x8, Jett x4, Omen x4
+
+skillkill4#0000 | kills=56 | agent le plus tue=Skye x16
+  top agents tues: Skye x16, Harbor x12, Reyna x12, Jett x8, Sage x8
+
+trobite#2626 | kills=56 | agent le plus tue=Sage x16
+  top agents tues: Sage x16, Omen x12, Gekko x12, Killjoy x8, Reyna x8
+
+1Tap2026#3332 | kills=55 | agent le plus tue=Killjoy x15
+  top agents tues: Killjoy x15, Jett x15, Raze x10, Skye x10, Omen x5
+
+HFL barto#JoJo | kills=55 | agent le plus tue=Raze x20
+  top agents tues: Raze x20, Jett x15, Omen x10, Sage x5, Sova x5
+
+Pau239#EUW | kills=55 | agent le plus tue=Viper x20
+  top agents tues: Viper x20, Chamber x10, Omen x10, Raze x10, KAY/O x5
+
+Turtle#7934 | kills=55 | agent le plus tue=Reyna x20
+  top agents tues: Reyna x20, Omen x20, Brimstone x10, Chamber x5
+
+brot#Fries | kills=55 | agent le plus tue=Viper x20
+  top agents tues: Viper x20, Chamber x15, Omen x10, Raze x5, KAY/O x5
+
+xXxBigSmokexXx#5658 | kills=55 | agent le plus tue=Killjoy x25
+  top agents tues: Killjoy x25, Omen x15, Iso x10, Skye x5
+
+I miss her#ULP | kills=54 | agent le plus tue=Raze x16
+  top agents tues: Raze x16, Jett x14, Sova x10, Miks x10, Chamber x4
+
+xelanix#tip | kills=54 | agent le plus tue=Omen x36
+  top agents tues: Omen x36, Raze x9, Tejo x9
+
+Ｇ Σ И Ｇ Å Я#Kurai | kills=54 | agent le plus tue=Miks x18
+  top agents tues: Miks x18, Skye x15, Jett x9, Cypher x6, Viper x6
+
+Artemiliia#EUW | kills=52 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Sova x12, Sage x8, Cypher x8, Jett x8
+
+Cyberninja#1104 | kills=52 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Omen x12, Fade x8, Cypher x8, Phoenix x8
+
+Dimaa7#EUW | kills=52 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Harbor x12, Reyna x8, Sage x8, Skye x4
+
+FNC M4tad0ra#AURA | kills=52 | agent le plus tue=Cypher x20
+  top agents tues: Cypher x20, Skye x12, Deadlock x8, Omen x8, Jett x4
+
+Ferb#vldt | kills=52 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Sage x12, Cypher x12, Jett x4, Miks x4
+
+John Doe#069 | kills=52 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Omen x12, Skye x8, Sage x8, Cypher x4
+
+Maxys#667 | kills=52 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Phoenix x12, Iso x8, Omen x8, Cypher x4
+
+Melly#Tx66 | kills=52 | agent le plus tue=Brimstone x16
+  top agents tues: Brimstone x16, Skye x12, Gekko x12, Sage x8, Phoenix x4
+
+PEKAKA ZÖHRAB#0000 | kills=52 | agent le plus tue=Skye x16
+  top agents tues: Skye x16, Neon x12, Breach x12, Cypher x8, Omen x4
+
+TR I Ohad 彡#0909 | kills=52 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Killjoy x12, Brimstone x8, Omen x8, Jett x4
+
+Thorfinn#vldt | kills=52 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Cypher x8, Sage x8, Skye x8, Miks x8
+
+Yaarlo0#EUW | kills=52 | agent le plus tue=Sage x16
+  top agents tues: Sage x16, Jett x16, Cypher x12, Sova x4, Omen x4
+
+Yume#Meow | kills=52 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Breach x12, Tejo x12, Omen x8, Raze x4
+
+shaq ozow#0602 | kills=52 | agent le plus tue=Sage x16
+  top agents tues: Sage x16, Skye x16, Jett x12, Omen x4, Cypher x4
+
+FaLcOnHeNrY#ja2 | kills=51 | agent le plus tue=Skye x21
+  top agents tues: Skye x21, Jett x12, Viper x9, Sova x6, Astra x3
+
+alwaystired#Zzz | kills=51 | agent le plus tue=Tejo x21
+  top agents tues: Tejo x21, Raze x12, Jett x12, Miks x3, Omen x3
+
+cartoon#1104 | kills=51 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Jett x12, Skye x12, Miks x9, Viper x6
+
+EKlBYO#EUW | kills=50 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, KAY/O x10, Chamber x10, Viper x10
+
+NeTlight#off | kills=50 | agent le plus tue=Raze x25
+  top agents tues: Raze x25, Jett x10, Omen x10, Sage x5
+
+Nkarabatson#5123 | kills=50 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Jett x10, Raze x10, Skye x5, Sage x5
+
+Zakz2Jacob#38400 | kills=50 | agent le plus tue=Jett x15
+  top agents tues: Jett x15, Raze x10, Deadlock x10, Skye x10, Omen x5
+
+dienettelara#2009 | kills=50 | agent le plus tue=Raze x20
+  top agents tues: Raze x20, Phoenix x10, Sage x10, Tejo x10
+
+ethvn267#2007 | kills=50 | agent le plus tue=Clove x16
+  top agents tues: Clove x16, Cypher x10, Neon x10, Phoenix x8, Sova x6
+
+teooooo170#1876 | kills=50 | agent le plus tue=Sova x15
+  top agents tues: Sova x15, Sage x15, Raze x10, Omen x5, Jett x5
+
+vasettodivetro#24081 | kills=50 | agent le plus tue=Chamber x25
+  top agents tues: Chamber x25, Omen x10, Raze x5, Breach x5, Skye x5
+
+yasu#5546 | kills=50 | agent le plus tue=Jett x15
+  top agents tues: Jett x15, Vyse x15, Sova x10, Omen x10
+
+Muruenen#7834 | kills=49 | agent le plus tue=Brimstone x14
+  top agents tues: Brimstone x14, Neon x14, Tejo x7, Deadlock x7, Skye x7
+
+BDBDBD#1079 | kills=48 | agent le plus tue=Sage x20
+  top agents tues: Sage x20, Fade x16, Jett x8, Omen x4
+
+BlinksLover#love | kills=48 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Cypher x16, Skye x8, Sage x4
+
+Deaconfrost#0709 | kills=48 | agent le plus tue=Miks x20
+  top agents tues: Miks x20, Skye x12, Sage x8, Jett x4, Cypher x4
+
+GareKsFR#63380 | kills=48 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Jett x12, Sova x8, KAY/O x4, Cypher x4
+
+H4T6thH#EUW | kills=48 | agent le plus tue=Reyna x12
+  top agents tues: Reyna x12, Harbor x12, Jett x12, Sage x8, Skye x4
+
+LLphEi#6660 | kills=48 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Phoenix x12, KAY/O x8, Omen x8, Jett x4
+
+Lastclutch#1501 | kills=48 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Reyna x12, Jett x8, Deadlock x8, Breach x4
+
+Mabli#555 | kills=48 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Jett x12, Gekko x8, Omen x8, Sage x8
+
+PUFFMANGO67#8782 | kills=48 | agent le plus tue=Gekko x16
+  top agents tues: Gekko x16, Cypher x16, Omen x8, Jett x8
+
+SkiCado#bébou | kills=48 | agent le plus tue=Breach x24
+  top agents tues: Breach x24, Miks x16, Phoenix x4, Deadlock x4
+
+Thalia#1565 | kills=48 | agent le plus tue=KAY/O x20
+  top agents tues: KAY/O x20, Phoenix x12, Cypher x8, Jett x4, Omen x4
+
+Wylder#2601 | kills=48 | agent le plus tue=KAY/O x20
+  top agents tues: KAY/O x20, Jett x16, Omen x8, Sage x4
+
+Wyzia#EUW | kills=48 | agent le plus tue=Viper x16
+  top agents tues: Viper x16, KAY/O x16, Jett x8, Miks x4, Cypher x4
+
+bluti#8106 | kills=48 | agent le plus tue=Skye x16
+  top agents tues: Skye x16, Cypher x12, Deadlock x12, Iso x8
+
+drittes Bein#groß | kills=48 | agent le plus tue=Breach x20
+  top agents tues: Breach x20, Omen x16, Sage x8, Cypher x4
+
+inha912#3169 | kills=48 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Breach x12, Skye x8, Cypher x8, Neon x4
+
+nissan7777#2152 | kills=48 | agent le plus tue=Chamber x16
+  top agents tues: Chamber x16, Iso x14, Jett x8, Brimstone x6, Breach x4
+
+JaggedGem#5944 | kills=46 | agent le plus tue=Vyse x12
+  top agents tues: Vyse x12, Skye x10, Jett x10, Astra x8, Chamber x6
+
+Orixar#1tap | kills=46 | agent le plus tue=Raze x12
+  top agents tues: Raze x12, Sage x9, Phoenix x7, Jett x7, Miks x6, Reyna x5
+
+TRAB#TUN | kills=46 | agent le plus tue=Sage x18
+  top agents tues: Sage x18, Viper x10, Miks x8, Neon x6, Chamber x4
+
+TheGinger#2608 | kills=46 | agent le plus tue=Raze x14
+  top agents tues: Raze x14, Jett x14, Miks x12, Chamber x4, Sova x2
+
+tiago97erti#2039 | kills=46 | agent le plus tue=Cypher x14
+  top agents tues: Cypher x14, Clove x12, Raze x10, Neon x8, Skye x2
+
+stuki#4866 | kills=45 | agent le plus tue=Sova x12
+  top agents tues: Sova x12, Jett x9, Astra x9, Skye x9, Viper x6
+
+Armihh#Annie | kills=44 | agent le plus tue=Jett x20
+  top agents tues: Jett x20, Reyna x16, Omen x4, Deadlock x4
+
+E1nfachVr0n1#Prof | kills=44 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Omen x8, Sage x8, Fade x8, Cypher x4
+
+ErdbeerstandEmil#EUW | kills=44 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Gekko x12, Skye x8, Deadlock x8, Omen x4
+
+IPiirox#420 | kills=44 | agent le plus tue=Sage x12
+  top agents tues: Sage x12, Omen x12, Breach x12, Jett x8
+
+Mugiwara#7Ryuu | kills=44 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Miks x8, Sage x8, Jett x8, Skye x8
+
+Nurmagomedovツ#SMASH | kills=44 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Tejo x12, Skye x8, Jett x8, Miks x4
+
+Overexcited#JINX | kills=44 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Omen x12, Iso x8, Deadlock x8, Skye x4
+
+SurnameTAT#5966 | kills=44 | agent le plus tue=Tejo x16
+  top agents tues: Tejo x16, Jett x16, Skye x8, Cypher x4
+
+Waypok#001 | kills=44 | agent le plus tue=Sage x16
+  top agents tues: Sage x16, Skye x12, Cypher x8, Omen x8
+
+aeroporc#5140 | kills=44 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Cypher x12, Gekko x8, Sage x4, Omen x4
+
+AceR6zE#Fab1 | kills=42 | agent le plus tue=Omen x12
+  top agents tues: Omen x12, Jett x12, Waylay x9, Cypher x6, Skye x3
+
+Beduu#Beduu | kills=42 | agent le plus tue=Jett x14
+  top agents tues: Jett x14, Brimstone x10, Iso x6, Breach x6, Chamber x6
+
+Blackluck#8924 | kills=42 | agent le plus tue=Reyna x12
+  top agents tues: Reyna x12, Jett x12, Miks x8, Chamber x6, Vyse x4
+
+DieHeart#123 | kills=42 | agent le plus tue=Neon x14
+  top agents tues: Neon x14, Viper x10, Miks x8, Chamber x6, Sage x4
+
+Shibaduma#7084 | kills=42 | agent le plus tue=Viper x15
+  top agents tues: Viper x15, Jett x12, Skye x9, Astra x3, Sova x3
+
+hunor300fps#HUN1 | kills=42 | agent le plus tue=Omen x12
+  top agents tues: Omen x12, Miks x12, Raze x9, Tejo x9
+
+uchihaa#1703 | kills=42 | agent le plus tue=Breach x18
+  top agents tues: Breach x18, Omen x10, Iso x6, Jett x4, Sage x4
+
+AirQ#KING | kills=40 | agent le plus tue=Gekko x7
+  top agents tues: Gekko x7, Brimstone x5, Deadlock x5, Sova x4, Astra x4, Omen x4, Viper x4, Sage x3
+
+Arracheuse2Tana#slp | kills=40 | agent le plus tue=Waylay x16
+  top agents tues: Waylay x16, Skye x12, Killjoy x8, Jett x4
+
+Astérix#Furax | kills=40 | agent le plus tue=Clove x20
+  top agents tues: Clove x20, Jett x12, Skye x8
+
+BOOSTER#TROLL | kills=40 | agent le plus tue=Breach x12
+  top agents tues: Breach x12, Sage x12, Clove x8, Omen x4, Jett x4
+
+Bitbcbh#2752 | kills=40 | agent le plus tue=Neon x10
+  top agents tues: Neon x10, Skye x10, Cypher x8, Clove x8, Raze x4
+
+Bylka#7271 | kills=40 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Tejo x8, Omen x8, Gekko x4, Cypher x4
+
+Hitman0fGods#EUW | kills=40 | agent le plus tue=Omen x8
+  top agents tues: Omen x8, Jett x8, KAY/O x8, Cypher x8, Phoenix x8
+
+JohnPork#92i | kills=40 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Iso x12, Skye x8
+
+Princess ツ#GAY | kills=40 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Brimstone x15, Skye x5
+
+QarinQutabi#8898 | kills=40 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Neon x12, Breach x8, Skye x4
+
+SmишX#6643 | kills=40 | agent le plus tue=KAY/O x7
+  top agents tues: KAY/O x7, Reyna x7, Sage x6, Jett x5, Clove x5, Gekko x4, Chamber x3, Phoenix x2
+
+South#1ST | kills=40 | agent le plus tue=Sova x15
+  top agents tues: Sova x15, Jett x10, Skye x5, Vyse x5, Omen x5
+
+T1tA#EUW | kills=40 | agent le plus tue=Sage x12
+  top agents tues: Sage x12, Jett x8, Omen x8, Cypher x8, Sova x4
+
+Uebergewichtig#fett | kills=40 | agent le plus tue=Chamber x14
+  top agents tues: Chamber x14, Jett x10, Gekko x10, Omen x6
+
+junior2002#EUW | kills=40 | agent le plus tue=Breach x12
+  top agents tues: Breach x12, Deadlock x8, Jett x8, Omen x8, Reyna x4
+
+サーシャ#HTN | kills=40 | agent le plus tue=Gekko x16
+  top agents tues: Gekko x16, Phoenix x12, Brimstone x4, Skye x4, Sage x4
+
+ツrEvEzツ#ツツツ | kills=40 | agent le plus tue=Sage x10
+  top agents tues: Sage x10, Skye x8, Jett x8, Clove x8, Cypher x6
+
+無量空処#0606 | kills=40 | agent le plus tue=Sage x15
+  top agents tues: Sage x15, Raze x10, Omen x5, Phoenix x5, Tejo x5
+
+Chiikawa#505 | kills=39 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, KAY/O x5, Clove x4, Gekko x4, Skye x4, Chamber x4, Omen x4, Sage x3
+
+Crac#teo | kills=39 | agent le plus tue=Yoru x12
+  top agents tues: Yoru x12, KAY/O x9, Jett x9, Miks x6, Killjoy x3
+
+DerAxt  神様#0187 | kills=39 | agent le plus tue=Veto x10
+  top agents tues: Veto x10, Sage x7, Clove x4, Omen x4, KAY/O x4, Skye x3, Chamber x2, Jett x2
+
+Ilulu#6969 | kills=38 | agent le plus tue=Jett x10
+  top agents tues: Jett x10, Astra x10, Vyse x8, Chamber x6, Skye x4
+
+N1TRO ツ#ESP | kills=38 | agent le plus tue=Omen x14
+  top agents tues: Omen x14, Chamber x8, Viper x8, Gekko x6, Jett x2
+
+Quatzyfy#1939 | kills=38 | agent le plus tue=Reyna x7
+  top agents tues: Reyna x7, Omen x5, Gekko x5, KAY/O x5, Chamber x4, Clove x4, Skye x3, Sage x2
+
+masonw#3234 | kills=38 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Breach x6, Sage x6, Iso x6, Omen x4
+
+vanilla213#213 | kills=38 | agent le plus tue=Iso x12
+  top agents tues: Iso x12, Chamber x8, Brimstone x6, Phoenix x6, Skye x6
+
+Freedom#12321 | kills=37 | agent le plus tue=Brimstone x7
+  top agents tues: Brimstone x7, Tejo x6, Gekko x5, Neon x4, Omen x3, Fade x3, Astra x3, Sage x2
+
+Aidxn#1738 | kills=36 | agent le plus tue=Reyna x12
+  top agents tues: Reyna x12, Sage x10, Jett x8, KAY/O x4, Miks x2
+
+BierigerBieber#Bier | kills=36 | agent le plus tue=Skye x12
+  top agents tues: Skye x12, Omen x12, Jett x6, Raze x6
+
+FFKS reapter#FFKS | kills=36 | agent le plus tue=Omen x12
+  top agents tues: Omen x12, Neon x12, Breach x4, Tejo x4, Deadlock x4
+
+Gotyyy999#999 | kills=36 | agent le plus tue=Viper x12
+  top agents tues: Viper x12, Gekko x12, Chamber x6, Omen x4, Jett x2
+
+IS1b3b45d074018e#EUW | kills=36 | agent le plus tue=Sova x16
+  top agents tues: Sova x16, Sage x8, Omen x8, Cypher x4
+
+Kctya#0000 | kills=36 | agent le plus tue=Skye x20
+  top agents tues: Skye x20, Tejo x4, Cypher x4, Jett x4, Miks x4
+
+Keksae#EUW | kills=36 | agent le plus tue=Omen x20
+  top agents tues: Omen x20, Fade x8, Sage x4, Jett x4
+
+Low perforMANce#999 | kills=36 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Omen x12, Phoenix x4, KAY/O x4, Cypher x4
+
+Lune#Ronin | kills=36 | agent le plus tue=Neon x14
+  top agents tues: Neon x14, Raze x8, Skye x6, Clove x6, Cypher x2
+
+Master Mu#010 | kills=36 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Gekko x12, Skye x4, Deadlock x4
+
+P1ckelRick#0420 | kills=36 | agent le plus tue=Miks x9
+  top agents tues: Miks x9, Viper x9, Cypher x9, Jett x6, Skye x3
+
+Roshimoto#6969 | kills=36 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Skye x12, Jett x8
+
+Srbski33#3002 | kills=36 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Breach x12, Omen x4, Jett x4
+
+Valkeram生#JME | kills=36 | agent le plus tue=Astra x8
+  top agents tues: Astra x8, Sova x8, Gekko x4, Miks x4, Phoenix x4, Deadlock x2, Jett x2, Neon x2
+
+Y QUE FUEE#LAMIN | kills=36 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Jett x8, Sage x8, Clove x4
+
+cryblur#EUW | kills=36 | agent le plus tue=Cypher x16
+  top agents tues: Cypher x16, Skye x8, Iso x4, Phoenix x4, Omen x4
+
+guts#00099 | kills=36 | agent le plus tue=Phoenix x12
+  top agents tues: Phoenix x12, Tejo x8, Chamber x6, Clove x6, Jett x4
+
+jeinfan#8791 | kills=36 | agent le plus tue=Clove x10
+  top agents tues: Clove x10, Neon x8, Sova x6, Cypher x6, Phoenix x6
+
+urmum#12345 | kills=36 | agent le plus tue=Phoenix x10
+  top agents tues: Phoenix x10, Sova x8, Neon x8, Cypher x6, Clove x4
+
+whyme06#whyme | kills=36 | agent le plus tue=Skye x10
+  top agents tues: Skye x10, Chamber x10, Astra x8, Vyse x4, Jett x4
+
+爱吃丁珍雪包#5200 | kills=36 | agent le plus tue=Jett x16
+  top agents tues: Jett x16, Skye x8, Brimstone x8, Cypher x4
+
+Souyan#LLG | kills=35 | agent le plus tue=Breach x8
+  top agents tues: Breach x8, Brimstone x5, Fade x4, Neon x4, Gekko x4, Deadlock x3, Sage x2, Tejo x2
+
+lol#EX40 | kills=35 | agent le plus tue=Deadlock x10
+  top agents tues: Deadlock x10, Iso x10, Skye x5, Raze x5, Omen x5
+
+pharmacyson#1234 | kills=35 | agent le plus tue=Brimstone x15
+  top agents tues: Brimstone x15, Breach x15, Clove x5
+
+I LIEK EGG#123 | kills=34 | agent le plus tue=Sage x14
+  top agents tues: Sage x14, Skye x6, Jett x6, Clove x4, Cypher x4
+
+Lord Arator#8091 | kills=34 | agent le plus tue=Clove x10
+  top agents tues: Clove x10, Cypher x8, Jett x8, Skye x6, Sage x2
+
+Project A#GOAT | kills=34 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Skye x8, Miks x6, Raze x6, Vyse x2
+
+Stevie Wonder#shake | kills=34 | agent le plus tue=Clove x10
+  top agents tues: Clove x10, Sova x6, Neon x6, Cypher x6, Phoenix x6
+
+Zenith#TITAN | kills=34 | agent le plus tue=Iso x10
+  top agents tues: Iso x10, Breach x6, Sage x6, Jett x6, Omen x6
+
+maxVIbritannia#000 | kills=34 | agent le plus tue=Breach x14
+  top agents tues: Breach x14, Chamber x8, Iso x6, Brimstone x4, Jett x2
+
+I love Violet#1804 | kills=33 | agent le plus tue=Tejo x6
+  top agents tues: Tejo x6, Astra x5, Brimstone x4, Deadlock x4, Gekko x4, Omen x3, Viper x2, Sage x2
+
+ArracheurDeCul#goo | kills=32 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Clove x8, Waylay x8, Skye x4
+
+ArracheurDeShlag#6153 | kills=32 | agent le plus tue=Clove x12
+  top agents tues: Clove x12, Waylay x8, Killjoy x8, Jett x4
+
+BLOOP#MNSTR | kills=32 | agent le plus tue=Sage x8
+  top agents tues: Sage x8, Omen x8, Jett x8, Sova x8
+
+Bleff7z#1323 | kills=32 | agent le plus tue=Clove x10
+  top agents tues: Clove x10, Raze x8, Skye x6, Neon x4, Cypher x4
+
+Drico#2xx | kills=32 | agent le plus tue=Brimstone x16
+  top agents tues: Brimstone x16, Tejo x8, Cypher x4, Skye x4
+
+Eph 2 89#777 | kills=32 | agent le plus tue=Brimstone x8
+  top agents tues: Brimstone x8, Skye x8, Tejo x8, Jett x8
+
+Fitz Chevalerie#Fan | kills=32 | agent le plus tue=Sova x12
+  top agents tues: Sova x12, Jett x8, Sage x8, Omen x4
+
+Kuromi ッ#KRM | kills=32 | agent le plus tue=Breach x8
+  top agents tues: Breach x8, Phoenix x8, Fade x8, Miks x4, Deadlock x4
+
+Moraen#0088 | kills=32 | agent le plus tue=KAY/O x6
+  top agents tues: KAY/O x6, Jett x5, Sage x4, Skye x4, Omen x3, Phoenix x2, Reyna x2, Veto x2
+
+Nass9#4485 | kills=32 | agent le plus tue=Omen x16
+  top agents tues: Omen x16, Skye x8, Tejo x4, Deadlock x4
+
+Roronoa Zoro#SPY | kills=32 | agent le plus tue=Omen x8
+  top agents tues: Omen x8, Jett x8, KAY/O x8, Sage x8
+
+SongOfTheFallen#MVG5 | kills=32 | agent le plus tue=Fade x12
+  top agents tues: Fade x12, Cypher x8, Miks x4, Jett x4, Phoenix x4
+
+Wrum Wrum Dragon#MOVE | kills=32 | agent le plus tue=Skye x12
+  top agents tues: Skye x12, Omen x8, Deadlock x4, Cypher x4, Iso x4
+
+Zoge#Galyl | kills=32 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Skye x8, Cypher x4, Omen x4, Tejo x4
+
+avatare93000#EUNE | kills=32 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Jett x6, Chamber x5, Reyna x4, Skye x4, Astra x4, Waylay x3
+
+brookemonk78#4789 | kills=32 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Cypher x8, Skye x8, Deadlock x4
+
+spacetyra#5988 | kills=32 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Fade x8, Cypher x8, Omen x4
+
+Kurumi クルミ#667 | kills=31 | agent le plus tue=Reyna x9
+  top agents tues: Reyna x9, Deadlock x8, Miks x5, Fade x5, Jett x4
+
+Mizumono#Hnnbl | kills=31 | agent le plus tue=Brimstone x8
+  top agents tues: Brimstone x8, Cypher x7, Skye x7, Sage x5, Tejo x4
+
+chosn#4464 | kills=31 | agent le plus tue=Jett x9
+  top agents tues: Jett x9, Neon x7, Chamber x6, Fade x5, Clove x4
+
+eanawey#tikto | kills=31 | agent le plus tue=Sage x10
+  top agents tues: Sage x10, Neon x7, Raze x7, Miks x4, Chamber x3
+
+Dragon#ReZR0 | kills=30 | agent le plus tue=Skye x12
+  top agents tues: Skye x12, Jett x8, Waylay x6, Vyse x2, Clove x2
+
+LXRDMXXD#DXXM | kills=30 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Skye x8, Clove x6, Cypher x4, Sage x4
+
+M0L#2121 | kills=30 | agent le plus tue=Astra x6
+  top agents tues: Astra x6, Gekko x6, Brimstone x3, Neon x3, Viper x3, Sova x2, Omen x2, Deadlock x2
+
+Misterbianco#5622 | kills=30 | agent le plus tue=Jett x12
+  top agents tues: Jett x12, Astra x8, Chamber x6, Vyse x2, Skye x2
+
+S4ltie#ZOOM | kills=30 | agent le plus tue=Reyna x10
+  top agents tues: Reyna x10, Chamber x10, Skye x5, Omen x5
+
+SmokeyMachine#4953 | kills=30 | agent le plus tue=Chamber x8
+  top agents tues: Chamber x8, Jett x6, Brimstone x6, Reyna x6, Sage x4
+
+bingus#2202 | kills=30 | agent le plus tue=Vyse x10
+  top agents tues: Vyse x10, Sova x5, Omen x5, Jett x5, Skye x5
+
+demoo#0000 | kills=30 | agent le plus tue=Iso x8
+  top agents tues: Iso x8, Skye x8, Brimstone x6, Phoenix x4, Chamber x4
+
+Honimír Hotový#COJE | kills=29 | agent le plus tue=Raze x11
+  top agents tues: Raze x11, Neon x6, Chamber x4, Brimstone x4, Skye x4
+
+NouveauCompte#6632 | kills=29 | agent le plus tue=Gekko x8
+  top agents tues: Gekko x8, Jett x6, Phoenix x6, Veto x5, Omen x4
+
+Ragnar Lothbrok#69360 | kills=29 | agent le plus tue=Chamber x9
+  top agents tues: Chamber x9, Miks x7, Neon x6, Raze x5, Sage x2
+
+ASchiito#EUW | kills=28 | agent le plus tue=Reyna x14
+  top agents tues: Reyna x14, Omen x7, Cypher x7
+
+Bandito594#9594 | kills=28 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Sage x8, Omen x4, Jett x4
+
+Bruce VVayne#001 | kills=28 | agent le plus tue=Reyna x10
+  top agents tues: Reyna x10, Raze x6, Chamber x6, Skye x4, Miks x2
+
+Chimpanzé#cona | kills=28 | agent le plus tue=Waylay x8
+  top agents tues: Waylay x8, Clove x8, Jett x8, Vyse x4
+
+El Matador#0309 | kills=28 | agent le plus tue=Fade x8
+  top agents tues: Fade x8, Chamber x7, Reyna x5, Jett x5, Miks x3
+
+FreeKopfschuss#PEW | kills=28 | agent le plus tue=Chamber x8
+  top agents tues: Chamber x8, Reyna x7, Miks x7, Jett x4, Gekko x2
+
+Ice Lucker#6345 | kills=28 | agent le plus tue=Omen x6
+  top agents tues: Omen x6, Skye x4, Clove x4, Reyna x3, Veto x3, Gekko x2, Jett x2, Chamber x2
+
+JustShadowToo#EUW | kills=28 | agent le plus tue=Clove x9
+  top agents tues: Clove x9, Jett x8, Yoru x5, Gekko x4, Chamber x2
+
+Lost from Light#180 | kills=28 | agent le plus tue=Phoenix x8
+  top agents tues: Phoenix x8, Fade x8, Cypher x8, Miks x4
+
+Melanie#kirk | kills=28 | agent le plus tue=Jett x10
+  top agents tues: Jett x10, Breach x8, Brimstone x6, Iso x2, Chamber x2
+
+PRX Kakami#RMA | kills=28 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Breach x4, Omen x3, Fade x3, Sova x3, Brimstone x2, Sage x2, Deadlock x2
+
+chipzyy#TGS | kills=28 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Sage x8, Miks x8, Skye x4
+
+fieraWEGAS#6585 | kills=28 | agent le plus tue=Jett x10
+  top agents tues: Jett x10, Raze x8, Iso x8, Reyna x2
+
+moon man#999 | kills=28 | agent le plus tue=Breach x16
+  top agents tues: Breach x16, Cypher x8, Jett x4
+
+Defrasore#pamal | kills=27 | agent le plus tue=Neon x9
+  top agents tues: Neon x9, Gekko x5, Chamber x5, Phoenix x4, Omen x4
+
+Markilu72#1896 | kills=27 | agent le plus tue=Chamber x6
+  top agents tues: Chamber x6, Jett x4, Gekko x3, Skye x3, Omen x3, Phoenix x2, Clove x2, Veto x2
+
+MisterMaksy#000 | kills=27 | agent le plus tue=Chamber x10
+  top agents tues: Chamber x10, Gekko x6, Miks x5, Jett x3, Viper x3
+
+PRODBY GRIZZLY#DOA | kills=27 | agent le plus tue=Breach x8
+  top agents tues: Breach x8, Jett x7, Gekko x5, Sage x4, Miks x3
+
+Strix#5882 | kills=27 | agent le plus tue=Omen x5
+  top agents tues: Omen x5, Fade x5, Brimstone x5, Astra x3, Viper x3, Sage x2, Sova x2, Breach x1
+
+Ayzi#0000 | kills=26 | agent le plus tue=Vyse x8
+  top agents tues: Vyse x8, Raze x6, Jett x6, Miks x4, Skye x2
+
+BestPlayer#3729 | kills=26 | agent le plus tue=Miks x7
+  top agents tues: Miks x7, Raze x7, Killjoy x5, Gekko x4, Jett x3
+
+GvbryPhvntOm#A1B2C | kills=26 | agent le plus tue=Skye x10
+  top agents tues: Skye x10, Vyse x8, Jett x4, Chamber x4
+
+Nazhal#EUW | kills=26 | agent le plus tue=Miks x6
+  top agents tues: Miks x6, Vyse x6, Jett x6, Chamber x6, Reyna x2
+
+Rayzen ツ#667 | kills=26 | agent le plus tue=Sova x8
+  top agents tues: Sova x8, Neon x6, Clove x6, Cypher x4, Phoenix x2
+
+Vorvathdral#4229 | kills=26 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Skye x8, Reyna x6, Clove x4
+
+arc#OAO | kills=26 | agent le plus tue=Omen x8
+  top agents tues: Omen x8, Waylay x6, Breach x4, Jett x4, Chamber x4
+
+dedebulan31#ismai | kills=26 | agent le plus tue=Vyse x8
+  top agents tues: Vyse x8, Omen x6, Neon x6, Jett x4, Cypher x2
+
+elis good boy#eli | kills=26 | agent le plus tue=Sova x10
+  top agents tues: Sova x10, Chamber x10, Miks x4, Jett x2
+
+healmejett#1001 | kills=26 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Chamber x6, Gekko x6, Miks x4, Reyna x4
+
+グリフィス#141 | kills=26 | agent le plus tue=KAY/O x7
+  top agents tues: KAY/O x7, Miks x5, Chamber x5, Neon x5, Jett x4
+
+Honey#Benny | kills=25 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Sage x5, Jett x5, Raze x5, Skye x4
+
+MOB#GER | kills=25 | agent le plus tue=Gekko x6
+  top agents tues: Gekko x6, Chamber x6, Viper x5, Jett x5, Clove x3
+
+MayRoZz#4584 | kills=25 | agent le plus tue=Chamber x6
+  top agents tues: Chamber x6, Raze x5, Jett x5, Skye x5, Astra x4
+
+207xc#1234 | kills=24 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Vyse x6, Skye x6, Clove x4
+
+Deadorc#3904 | kills=24 | agent le plus tue=Fade x10
+  top agents tues: Fade x10, Neon x4, Chamber x4, Clove x4, Jett x2
+
+Deli#555 | kills=24 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Skye x8, Sage x4, Miks x4
+
+Ichi#5205 | kills=24 | agent le plus tue=Skye x10
+  top agents tues: Skye x10, Miks x6, Jett x4, Vyse x4
+
+KaiizoU UwU#4771 | kills=24 | agent le plus tue=Chamber x10
+  top agents tues: Chamber x10, Phoenix x6, Jett x4, Tejo x4
+
+LazeN#roti | kills=24 | agent le plus tue=Omen x12
+  top agents tues: Omen x12, Skye x8, Killjoy x4
+
+Mako#TAX0 | kills=24 | agent le plus tue=Reyna x7
+  top agents tues: Reyna x7, Jett x6, Sage x5, Skye x4, Clove x2
+
+NaGool#lolo | kills=24 | agent le plus tue=KAY/O x6
+  top agents tues: KAY/O x6, Jett x6, Fade x4, Miks x4, Iso x4
+
+Noobody#kaka | kills=24 | agent le plus tue=Jett x9
+  top agents tues: Jett x9, Chamber x5, Omen x4, Sage x3, Sova x3
+
+PROXY95#PROXY | kills=24 | agent le plus tue=Clove x8
+  top agents tues: Clove x8, Breach x8, Jett x8
+
+PrinceBoatengツ#888 | kills=24 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Gekko x4, Chamber x4, Jett x3, Sova x3, Neon x2, Raze x2, Reyna x1
+
+RAiiNN EU#EUW | kills=24 | agent le plus tue=Jett x7
+  top agents tues: Jett x7, Omen x6, Breach x4, Chamber x4, Waylay x3
+
+Randolf#8750 | kills=24 | agent le plus tue=Chamber x6
+  top agents tues: Chamber x6, KAY/O x6, Neon x4, Jett x4, Miks x4
+
+SKONEx030#6969 | kills=24 | agent le plus tue=Jett x9
+  top agents tues: Jett x9, Reyna x6, Miks x3, Vyse x3, Sova x3
+
+SorryAboutThat#5096 | kills=24 | agent le plus tue=Sova x8
+  top agents tues: Sova x8, Cypher x8, Jett x4, Omen x4
+
+SunXiang#GLORY | kills=24 | agent le plus tue=Killjoy x7
+  top agents tues: Killjoy x7, Omen x6, Jett x5, Waylay x3, KAY/O x3
+
+TurkHunter69#1312 | kills=24 | agent le plus tue=Skye x7
+  top agents tues: Skye x7, Reyna x6, Chamber x5, Jett x3, Miks x3
+
+Wizy Arya#EUW | kills=24 | agent le plus tue=Miks x8
+  top agents tues: Miks x8, Cypher x4, KAY/O x4, Jett x4, Viper x4
+
+bobbyshakespeare#0000 | kills=24 | agent le plus tue=Vyse x8
+  top agents tues: Vyse x8, Miks x6, Raze x4, Skye x4, Jett x2
+
+caca prime#prout | kills=24 | agent le plus tue=Phoenix x6
+  top agents tues: Phoenix x6, Miks x4, Neon x3, Jett x3, Sage x2, Fade x1, Reyna x1, Raze x1
+
+hardestweenie#2108 | kills=24 | agent le plus tue=Cypher x8
+  top agents tues: Cypher x8, Phoenix x8, Jett x4, KAY/O x4
+
+nicidicki#1908 | kills=24 | agent le plus tue=Viper x12
+  top agents tues: Viper x12, Jett x9, Skye x3
+
+skrapz123#bewbz | kills=24 | agent le plus tue=Fade x6
+  top agents tues: Fade x6, Breach x6, Miks x5, Chamber x4, Yoru x3
+
+sr37#sr37 | kills=24 | agent le plus tue=Sova x7
+  top agents tues: Sova x7, Raze x5, Brimstone x5, Neon x5, Chamber x2
+
+turuturi13#8990 | kills=24 | agent le plus tue=Cypher x8
+  top agents tues: Cypher x8, Jett x8, Tejo x4, Skye x4
+
+23xedro#6969 | kills=23 | agent le plus tue=Neon x7
+  top agents tues: Neon x7, Clove x7, Breach x5, Jett x2, Chamber x2
+
+AimanMh#0000 | kills=23 | agent le plus tue=Miks x7
+  top agents tues: Miks x7, Jett x6, Gekko x5, Chamber x3, Reyna x2
+
+CharlieNeckHurts#ouch | kills=23 | agent le plus tue=Sage x6
+  top agents tues: Sage x6, Skye x6, Chamber x5, Jett x3, Miks x3
+
+ExLess#oooo | kills=23 | agent le plus tue=Jett x7
+  top agents tues: Jett x7, Clove x6, Phoenix x5, Fade x3, Vyse x2
+
+Near#larp | kills=23 | agent le plus tue=Miks x7
+  top agents tues: Miks x7, Phoenix x6, Chamber x5, Sova x3, Neon x2
+
+RDX  toastik#JQ60 | kills=23 | agent le plus tue=Skye x6
+  top agents tues: Skye x6, Chamber x5, Brimstone x5, Neon x4, Raze x3
+
+SEIICHI2#scnd | kills=23 | agent le plus tue=Miks x7
+  top agents tues: Miks x7, Jett x6, Neon x5, KAY/O x3, Sage x2
+
+Sansdisk#512 | kills=23 | agent le plus tue=Skye x6
+  top agents tues: Skye x6, Waylay x5, Jett x5, Clove x5, Killjoy x2
+
+Thorfinn#Ezez | kills=23 | agent le plus tue=Fade x8
+  top agents tues: Fade x8, Reyna x5, Miks x4, Jett x4, Deadlock x2
+
+ben#TRTR1 | kills=23 | agent le plus tue=Jett x7
+  top agents tues: Jett x7, Sova x5, Miks x5, Waylay x4, Chamber x2
+
+dan#8029 | kills=23 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Waylay x5, Miks x5, Sova x4, Breach x3
+
+Angelisch#KING | kills=22 | agent le plus tue=Omen x4
+  top agents tues: Omen x4, Neon x4, Breach x3, Gekko x2, Viper x2, Astra x2, Sage x1, Sova x1
+
+Biji ROJAZA#GORAN | kills=22 | agent le plus tue=Veto x5
+  top agents tues: Veto x5, Clove x4, Sage x3, KAY/O x3, Jett x3, Chamber x3, Omen x1
+
+CristianoRonaldo#2017 | kills=22 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Vyse x4, Breach x4, Clove x2, Chamber x2, Deadlock x2, KAY/O x1, Miks x1
+
+EXORCISTE#YANG | kills=22 | agent le plus tue=Gekko x7
+  top agents tues: Gekko x7, Miks x5, Jett x4, Reyna x4, Chamber x2
+
+FestiveGod#2207 | kills=22 | agent le plus tue=Chamber x7
+  top agents tues: Chamber x7, Jett x6, Gekko x5, Viper x4
+
+FightIIFreedomII#EUW | kills=22 | agent le plus tue=Neon x6
+  top agents tues: Neon x6, Raze x5, Brimstone x4, Sova x4, Chamber x3
+
+GOTCHU#USA | kills=22 | agent le plus tue=Phoenix x6
+  top agents tues: Phoenix x6, Neon x5, Breach x4, Brimstone x4, Iso x3
+
+MyAimSuck#heh | kills=22 | agent le plus tue=Skye x6
+  top agents tues: Skye x6, Vyse x6, Raze x6, Miks x2, Jett x2
+
+PSYKOKWAK#troll | kills=22 | agent le plus tue=Cypher x6
+  top agents tues: Cypher x6, Gekko x6, Reyna x5, Waylay x3, Miks x2
+
+Simple J4cK#1234 | kills=22 | agent le plus tue=Reyna x6
+  top agents tues: Reyna x6, Miks x5, Jett x4, Skye x4, Cypher x3
+
+Sloath#Papa | kills=22 | agent le plus tue=Sova x7
+  top agents tues: Sova x7, Jett x6, Miks x3, Vyse x3, Reyna x3
+
+YassForeal#7777 | kills=22 | agent le plus tue=Viper x5
+  top agents tues: Viper x5, Tejo x4, Neon x3, Brimstone x2, Breach x2, Astra x2, Gekko x1, Omen x1
+
+dollmaker#study | kills=22 | agent le plus tue=Raze x6
+  top agents tues: Raze x6, Fade x5, Skye x4, Waylay x4, Miks x3
+
+doof#2355 | kills=22 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Viper x6, Omen x4, Gekko x2, Chamber x2
+
+grazy99#EUW | kills=22 | agent le plus tue=Tejo x6
+  top agents tues: Tejo x6, Sage x5, Brimstone x5, Cypher x5, Skye x1
+
+n0click#3169 | kills=22 | agent le plus tue=Reyna x6
+  top agents tues: Reyna x6, Miks x6, Jett x4, KAY/O x4, Sage x2
+
+percaksonhalfgod#EUWAF | kills=22 | agent le plus tue=Raze x8
+  top agents tues: Raze x8, Skye x6, Reyna x4, Chamber x2, Miks x2
+
+sixxT12#nono | kills=22 | agent le plus tue=Skye x8
+  top agents tues: Skye x8, Vyse x6, Clove x4, Jett x2, Waylay x2
+
+snowy lullaby#888 | kills=22 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Iso x5, Fade x4, Miks x4, KAY/O x3
+
+Abdullah1703#3990 | kills=21 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Reyna x5, Chamber x5, Gekko x4, Miks x1
+
+BlueNightmare#10000 | kills=21 | agent le plus tue=Reyna x6
+  top agents tues: Reyna x6, Breach x5, Miks x4, Chamber x3, Raze x3
+
+Bread#0095 | kills=21 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Reyna x5, Jett x5, Fade x3, Vyse x3
+
+CouscousRusher#UwU | kills=21 | agent le plus tue=Chamber x7
+  top agents tues: Chamber x7, Neon x5, Jett x4, Omen x3, Fade x2
+
+Dexter Morgan#KCORP | kills=21 | agent le plus tue=Neon x9
+  top agents tues: Neon x9, Miks x5, Sova x3, Phoenix x3, Chamber x1
+
+Enxy#6840 | kills=21 | agent le plus tue=Fade x7
+  top agents tues: Fade x7, Miks x6, Reyna x3, Chamber x3, Astra x2
+
+Gemüseeintopf#1212 | kills=21 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Neon x5, Chamber x5, KAY/O x3, Miks x3
+
+Harv#0117 | kills=21 | agent le plus tue=Deadlock x6
+  top agents tues: Deadlock x6, Jett x4, Omen x4, Sova x4, Waylay x3
+
+Kuckie#6969 | kills=21 | agent le plus tue=Breach x6
+  top agents tues: Breach x6, Neon x5, Astra x5, Cypher x4, Jett x1
+
+RDX Mrkev#1219 | kills=21 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Chamber x5, Brimstone x5, Skye x3, Raze x3
+
+Shishi#8280 | kills=21 | agent le plus tue=Cypher x6
+  top agents tues: Cypher x6, Miks x5, Reyna x5, Sova x4, Jett x1
+
+Steve Jobless#PAPA | kills=21 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Jett x5, Chamber x4, Sage x4, Skye x3
+
+Stillweet#555 | kills=21 | agent le plus tue=Skye x7
+  top agents tues: Skye x7, Tejo x5, Sage x4, Brimstone x3, Cypher x2
+
+bilal#6091 | kills=21 | agent le plus tue=Cypher x6
+  top agents tues: Cypher x6, Astra x4, Breach x4, Neon x4, Jett x3
+
+loafibloss#neko | kills=21 | agent le plus tue=Sova x7
+  top agents tues: Sova x7, Reyna x5, Miks x4, Jett x3, Cypher x2
+
+will#AZ40 | kills=21 | agent le plus tue=Reyna x6
+  top agents tues: Reyna x6, Chamber x5, KAY/O x4, Neon x3, Miks x3
+
+winnie#gloo | kills=21 | agent le plus tue=Vyse x6
+  top agents tues: Vyse x6, Miks x6, Reyna x5, Jett x3, Sova x1
+
+AfricainDesMers#Mafé | kills=20 | agent le plus tue=Skye x7
+  top agents tues: Skye x7, Jett x5, Phoenix x4, Veto x3, Clove x1
+
+BC SPN#00000 | kills=20 | agent le plus tue=Gekko x5
+  top agents tues: Gekko x5, Iso x5, Viper x4, Jett x4, Miks x2
+
+BigManShaqger#6969 | kills=20 | agent le plus tue=Sage x8
+  top agents tues: Sage x8, Iso x6, Jett x4, Breach x2
+
+Crisek#lisek | kills=20 | agent le plus tue=KAY/O x6
+  top agents tues: KAY/O x6, Neon x4, Reyna x4, Miks x3, Chamber x3
+
+DJ愛#777 | kills=20 | agent le plus tue=Chamber x6
+  top agents tues: Chamber x6, Phoenix x6, Iso x4, Skye x4
+
+DanrayRG#EUW | kills=20 | agent le plus tue=Cypher x6
+  top agents tues: Cypher x6, Skye x6, Neon x4, Clove x2, Raze x2
+
+HäuslicheGewalt#2002 | kills=20 | agent le plus tue=Phoenix x5
+  top agents tues: Phoenix x5, Waylay x5, Viper x4, Chamber x3, Sova x3
+
+Itsuun#EUW | kills=20 | agent le plus tue=Skye x10
+  top agents tues: Skye x10, Raze x10
+
+Jouda#6969 | kills=20 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Viper x4, Gekko x4, Fade x3, Brimstone x2, Tejo x1, Neon x1
+
+Legitness#Deeb | kills=20 | agent le plus tue=Gekko x7
+  top agents tues: Gekko x7, Clove x6, Jett x4, Yoru x2, Chamber x1
+
+Malenia#CM50 | kills=20 | agent le plus tue=Viper x4
+  top agents tues: Viper x4, Cypher x3, Astra x3, Clove x3, Deadlock x2, Yoru x2, Killjoy x1, Waylay x1
+
+Nokipallero#6969 | kills=20 | agent le plus tue=Yoru x10
+  top agents tues: Yoru x10, Cypher x5, Skye x5
+
+Race#Loaf | kills=20 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Gekko x5, Miks x4, Breach x4, Jett x2
+
+Rohrich 20cm#00000 | kills=20 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Chamber x5, Breach x5, Clove x2, Neon x2
+
+SEN TenZ bis#PRO | kills=20 | agent le plus tue=Cypher x8
+  top agents tues: Cypher x8, Clove x6, Sage x4, Skye x2
+
+SOME1N#3633 | kills=20 | agent le plus tue=Chamber x6
+  top agents tues: Chamber x6, Gekko x5, Reyna x4, Jett x3, Miks x2
+
+Sara Tancredi#0000 | kills=20 | agent le plus tue=Skye x6
+  top agents tues: Skye x6, Yoru x5, Jett x4, Sage x3, Omen x2
+
+SnoXeR#2424 | kills=20 | agent le plus tue=Jett x7
+  top agents tues: Jett x7, Deadlock x4, Fade x3, Miks x3, Reyna x3
+
+TheLastAirbender#1992 | kills=20 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Neon x6, Clove x6, Fade x2
+
+alanR#1337 | kills=20 | agent le plus tue=Skye x5
+  top agents tues: Skye x5, Omen x5, Yoru x5, Raze x5
+
+beetlejuice#amigo | kills=20 | agent le plus tue=Neon x7
+  top agents tues: Neon x7, Omen x5, Jett x4, Skye x2, Chamber x2
+
+emiau#1337 | kills=20 | agent le plus tue=Waylay x6
+  top agents tues: Waylay x6, Jett x5, Omen x4, KAY/O x3, Killjoy x2
+
+freakBITYs#9111 | kills=20 | agent le plus tue=Cypher x12
+  top agents tues: Cypher x12, Brimstone x8
+
+person#moti | kills=20 | agent le plus tue=Omen x8
+  top agents tues: Omen x8, Neon x4, Jett x4, Cypher x4
+
+skip7m#3169 | kills=20 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Chamber x5, Skye x4, Jett x3, Omen x3
+
+skn307#EUW | kills=20 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Miks x4, Sage x4, Cypher x4
+
+zigamikla12#7677 | kills=20 | agent le plus tue=Breach x8
+  top agents tues: Breach x8, Sage x8, Jett x4
+
+вайбмен#ksb | kills=20 | agent le plus tue=Skye x8
+  top agents tues: Skye x8, Cypher x8, Omen x4
+
+Apple#Bethy | kills=19 | agent le plus tue=Clove x5
+  top agents tues: Clove x5, Raze x4, Sage x4, Jett x3, Skye x3
+
+BOBOBOBOBOBO#BOBO | kills=19 | agent le plus tue=Fade x6
+  top agents tues: Fade x6, Phoenix x4, Vyse x4, Clove x3, Jett x2
+
+CheekyLa#RTBG | kills=19 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Vyse x5, Fade x4, Reyna x3, Miks x2
+
+Doenerbuden Ali#Love | kills=19 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Chamber x3, Omen x3, Reyna x3, Veto x2, Clove x2, Sage x1, KAY/O x1
+
+Eljify#hcl | kills=19 | agent le plus tue=Clove x7
+  top agents tues: Clove x7, Jett x5, Sage x3, KAY/O x3, Skye x1
+
+Feitan 幻#404 | kills=19 | agent le plus tue=Miks x7
+  top agents tues: Miks x7, Jett x4, Sova x3, Killjoy x3, Neon x2
+
+IILoveGapeHorn69#8855 | kills=19 | agent le plus tue=Fade x6
+  top agents tues: Fade x6, Brimstone x4, Breach x4, Phoenix x3, Deadlock x2
+
+IWantARank#55555 | kills=19 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Skye x5, Miks x4, Raze x4, Chamber x1
+
+J J#Jason | kills=19 | agent le plus tue=Harbor x5
+  top agents tues: Harbor x5, KAY/O x5, Breach x4, Fade x2, Veto x2, Waylay x1
+
+Jozn#1019 | kills=19 | agent le plus tue=Yoru x6
+  top agents tues: Yoru x6, Jett x5, Skye x3, Sage x3, Omen x2
+
+Jxlius#187 | kills=19 | agent le plus tue=Raze x6
+  top agents tues: Raze x6, Skye x5, Sage x4, Clove x2, Jett x2
+
+Plongéeツ#K C | kills=19 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Skye x5, Cypher x3, Waylay x3, Astra x2
+
+Protein#1979 | kills=19 | agent le plus tue=Omen x7
+  top agents tues: Omen x7, Skye x4, Yoru x3, Sage x3, Jett x2
+
+SYOma#PEWGF | kills=19 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Killjoy x5, Gekko x4, Jett x3, Raze x2
+
+SamiR#1996 | kills=19 | agent le plus tue=Miks x6
+  top agents tues: Miks x6, Chamber x5, Reyna x4, KAY/O x3, Neon x1
+
+SousPespiMax#6767 | kills=19 | agent le plus tue=Sova x6
+  top agents tues: Sova x6, Neon x6, Omen x4, Iso x2, Vyse x1
+
+Stayliee#6950 | kills=19 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Sova x4, Neon x3, Killjoy x3, Miks x3
+
+Wuby#wuby | kills=19 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Fade x5, Phoenix x4, Jett x3, Killjoy x1
+
+cervino89#IDK | kills=19 | agent le plus tue=Gekko x5
+  top agents tues: Gekko x5, Jett x5, Chamber x4, Viper x3, Omen x2
+
+eroixxx#6984 | kills=19 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Chamber x4, Raze x4, Miks x4, Neon x3
+
+famclankstar#7227 | kills=19 | agent le plus tue=Neon x6
+  top agents tues: Neon x6, Miks x4, Sova x4, Reyna x3, Cypher x2
+
+iLuvEcstxsy#LuvuL | kills=19 | agent le plus tue=Sage x6
+  top agents tues: Sage x6, Jett x5, Reyna x4, Brimstone x3, Chamber x1
+
+oDric#SKxIQ | kills=19 | agent le plus tue=Chamber x8
+  top agents tues: Chamber x8, Gekko x4, Yoru x4, Clove x2, Jett x1
+
+중LRT拉#0809 | kills=19 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Brimstone x5, Reyna x5, Sage x2, Jett x1
+
+Abu Ambitioniert#3695 | kills=18 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Chamber x4, Astra x4, Skye x3, Raze x2
+
+Alanos#EUW | kills=18 | agent le plus tue=Brimstone x5
+  top agents tues: Brimstone x5, Reyna x4, Sage x4, Jett x3, Chamber x2
+
+Alkio#9999 | kills=18 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Skye x5, Cypher x3, Reyna x3, Miks x1
+
+BeHappyシ#Meow | kills=18 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Viper x5, Sova x4, Phoenix x3, Waylay x1
+
+Cord#787 | kills=18 | agent le plus tue=Clove x5
+  top agents tues: Clove x5, Skye x5, Chamber x4, Neon x2, Reyna x2
+
+DaZee#444 | kills=18 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Breach x5, Fade x5, Miks x2, Yoru x1
+
+Dontcrybaby#Sleep | kills=18 | agent le plus tue=Jett x7
+  top agents tues: Jett x7, Breach x4, Brimstone x3, Reyna x3, Sage x1
+
+Flamara#eevee | kills=18 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Jett x4, Vyse x4, Reyna x4, Miks x2
+
+LBC Shadow#0606 | kills=18 | agent le plus tue=Raze x9
+  top agents tues: Raze x9, Tejo x9
+
+Lee Chaolan#Great | kills=18 | agent le plus tue=Iso x6
+  top agents tues: Iso x6, Fade x5, KAY/O x4, Jett x2, Miks x1
+
+Loser#efn | kills=18 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Jett x5, Skye x3, Yoru x3, Sage x2
+
+M8 Wick3nd#M8WIN | kills=18 | agent le plus tue=Skye x6
+  top agents tues: Skye x6, Killjoy x4, Clove x4, Jett x2, Reyna x2
+
+Mayn#onipk | kills=18 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Phoenix x4, Chamber x4, Sova x4, Miks x1
+
+MsZinKs#EUW | kills=18 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Miks x5, Jett x4, Skye x2, Cypher x2
+
+SigmaWolf#sosa | kills=18 | agent le plus tue=Miks x6
+  top agents tues: Miks x6, KAY/O x4, Jett x4, Reyna x2, Sage x2
+
+SousManazelle#8358 | kills=18 | agent le plus tue=Omen x5
+  top agents tues: Omen x5, Sova x5, Neon x4, Vyse x3, Iso x1
+
+Verw1rrter#420 | kills=18 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Jett x4, Skye x4, Raze x3, Sage x1
+
+eDenGvby#2322 | kills=18 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Chamber x4, Jett x4, Brimstone x3, Reyna x3
+
+el rey herdi#213 | kills=18 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Sova x4, Raze x4, Neon x3, Brimstone x3
+
+flowey225#S1mpl | kills=18 | agent le plus tue=Waylay x6
+  top agents tues: Waylay x6, Clove x5, Gekko x3, Veto x2, Yoru x2
+
+i miss her#mita | kills=18 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Sage x4, Neon x4, Skye x3, Astra x2
+
+i need her#bakaa | kills=18 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Miks x4, Phoenix x4, Sova x3, Neon x2
+
+isshu#2003 | kills=18 | agent le plus tue=Phoenix x6
+  top agents tues: Phoenix x6, Omen x6, Veto x4, Gekko x2
+
+luliau#8731 | kills=18 | agent le plus tue=Breach x5
+  top agents tues: Breach x5, Clove x4, Sage x3, Chamber x3, Reyna x3
+
+r1eLics#relic | kills=18 | agent le plus tue=Viper x6
+  top agents tues: Viper x6, Miks x4, Gekko x3, Jett x3, Chamber x2
+
+thorfinn#1904 | kills=18 | agent le plus tue=Tejo x6
+  top agents tues: Tejo x6, Chamber x4, Omen x3, Jett x3, Reyna x2
+
+ARS#HZ40 | kills=17 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Fade x4, Miks x3, Sage x3, Deadlock x2
+
+Albert Geilstein#Geilo | kills=17 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Jett x3, Skye x3, Chamber x3, Miks x3
+
+Aspekt#6777 | kills=17 | agent le plus tue=Clove x5
+  top agents tues: Clove x5, Veto x4, Skye x3, Phoenix x3, Jett x2
+
+Ayskoo120#9166 | kills=17 | agent le plus tue=Gekko x4
+  top agents tues: Gekko x4, Jett x4, Veto x3, Omen x3, Phoenix x3
+
+Beertje#2708 | kills=17 | agent le plus tue=Chamber x7
+  top agents tues: Chamber x7, Astra x6, Reyna x2, Fade x1, Miks x1
+
+Darki#2438 | kills=17 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Jett x4, Reyna x4, Skye x3
+
+Deathstreaks#9111 | kills=17 | agent le plus tue=Reyna x6
+  top agents tues: Reyna x6, Breach x4, Jett x3, Brimstone x2, Sage x2
+
+FreezingBoar123#1512 | kills=17 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Reyna x5, Sage x3, Skye x2, Clove x2
+
+Hisachibulidana#MUGI | kills=17 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Omen x4, Neon x4, Skye x2, Chamber x1
+
+IFoxcon#TR1 | kills=17 | agent le plus tue=Chamber x8
+  top agents tues: Chamber x8, Miks x3, Sova x3, Jett x2, Waylay x1
+
+ItzMakii#Makii | kills=17 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Neon x5, Jett x3, Fade x3, Omen x1
+
+LeeeKrist#3061 | kills=17 | agent le plus tue=Raze x8
+  top agents tues: Raze x8, Phoenix x5, Sage x2, Miks x1, Jett x1
+
+MeMo#GOAT | kills=17 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Raze x4, Jett x4, Astra x3, Skye x2
+
+Pomegranate#0101 | kills=17 | agent le plus tue=Yoru x7
+  top agents tues: Yoru x7, Veto x4, Clove x3, Waylay x2, Gekko x1
+
+ROYAL#GKE0 | kills=17 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Skye x4, Omen x4, Chamber x2, Jett x2
+
+SBOUBIBIKElpbdlf#4350 | kills=17 | agent le plus tue=Sova x6
+  top agents tues: Sova x6, Neon x4, Killjoy x3, Jett x2, Miks x2
+
+Sarı avcısı#1453 | kills=17 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Omen x4, Yoru x4, Jett x3, Skye x2
+
+Senaru#sen | kills=17 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Viper x4, Iso x3, Miks x2, Gekko x2
+
+Tatoonet#ez6 | kills=17 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Omen x4, Sova x3, Jett x3, Chamber x2
+
+ZoXy#7733 | kills=17 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Clove x5, Fade x3, Neon x2, Jett x2
+
+eyNEdigga#kr511 | kills=17 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Sage x5, Jett x3, Reyna x2, Skye x1
+
+jam2#666 | kills=17 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Reyna x4, Miks x4, Chamber x2, Sova x1
+
+naik#15701 | kills=17 | agent le plus tue=Sova x5
+  top agents tues: Sova x5, Viper x4, Phoenix x4, Waylay x3, Chamber x1
+
+rentoka2#rento | kills=17 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Killjoy x4, Miks x3, Gekko x3, Raze x2
+
+xCrazyShotz#7419 | kills=17 | agent le plus tue=Deadlock x4
+  top agents tues: Deadlock x4, Chamber x4, Harbor x4, Neon x3, Jett x2
+
+yeye#baw | kills=17 | agent le plus tue=Clove x4
+  top agents tues: Clove x4, Killjoy x4, Jett x3, Neon x3, Sage x3
+
+AAA洛宁顾府馍馍特供#2635 | kills=16 | agent le plus tue=Phoenix x8
+  top agents tues: Phoenix x8, Omen x4, Cypher x4
+
+AZ Zoo#6063 | kills=16 | agent le plus tue=Veto x3
+  top agents tues: Veto x3, Killjoy x3, Waylay x3, Skye x2, Viper x2, Astra x1, Cypher x1, Raze x1
+
+AgentMamaie#EUNE | kills=16 | agent le plus tue=Sage x8
+  top agents tues: Sage x8, Cypher x4, Jett x4
+
+Ahmad#3525 | kills=16 | agent le plus tue=Chamber x6
+  top agents tues: Chamber x6, Omen x4, Neon x3, Phoenix x2, Gekko x1
+
+Baumiig#8924 | kills=16 | agent le plus tue=Fade x6
+  top agents tues: Fade x6, Clove x4, Chamber x3, Jett x2, Neon x1
+
+Dank#haha | kills=16 | agent le plus tue=Neon x6
+  top agents tues: Neon x6, Chamber x5, Brimstone x3, Skye x1, Raze x1
+
+Dača Srbin#CK5 | kills=16 | agent le plus tue=Vyse x4
+  top agents tues: Vyse x4, Iso x4, Neon x3, Omen x3, Sova x2
+
+DrPaper#4471 | kills=16 | agent le plus tue=Killjoy x6
+  top agents tues: Killjoy x6, Reyna x4, Clove x4, Skye x2
+
+FindingChem0#help | kills=16 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Neon x4, Miks x3, Chamber x2, KAY/O x2
+
+Gamertia#1904 | kills=16 | agent le plus tue=Iso x8
+  top agents tues: Iso x8, Omen x4, Skye x4
+
+Hush#SYBAU | kills=16 | agent le plus tue=Veto x4
+  top agents tues: Veto x4, Waylay x3, Fade x2, Cypher x2, Harbor x2, KAY/O x2, Iso x1
+
+IHateCypher#2452 | kills=16 | agent le plus tue=Waylay x5
+  top agents tues: Waylay x5, Astra x4, Skye x3, Jett x3, Cypher x1
+
+Ilhanax#5577 | kills=16 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Deadlock x4, Jett x4, Reyna x2, Fade x1
+
+Irisk#2505 | kills=16 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Clove x4, Chamber x4, Skye x3, Reyna x1
+
+Massi#1601 | kills=16 | agent le plus tue=Omen x6
+  top agents tues: Omen x6, Reyna x5, Chamber x4, Jett x1
+
+MatthewX46#4527 | kills=16 | agent le plus tue=Skye x8
+  top agents tues: Skye x8, Brimstone x4, Tejo x4
+
+Mαrlon#xxx | kills=16 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Omen x6, Gekko x2, Chamber x2
+
+Obitooo#3620 | kills=16 | agent le plus tue=Omen x5
+  top agents tues: Omen x5, Reyna x4, Tejo x3, Cypher x3, Waylay x1
+
+P01Z0N#MMB | kills=16 | agent le plus tue=Waylay x6
+  top agents tues: Waylay x6, Jett x4, Reyna x4, Raze x2
+
+POPPINSWING#NnN | kills=16 | agent le plus tue=Skye x8
+  top agents tues: Skye x8, Gekko x4, Omen x4
+
+PaxRata#1337 | kills=16 | agent le plus tue=Neon x6
+  top agents tues: Neon x6, Jett x6, Reyna x3, Miks x1
+
+PeterPedadler#777 | kills=16 | agent le plus tue=Fade x4
+  top agents tues: Fade x4, Phoenix x4, Deadlock x4, Breach x2, Brimstone x2
+
+TareQ#tired | kills=16 | agent le plus tue=Vyse x8
+  top agents tues: Vyse x8, Reyna x4, Chamber x2, Jett x2
+
+TheChuperman#XDDD | kills=16 | agent le plus tue=Sage x6
+  top agents tues: Sage x6, Yoru x4, Chamber x3, Skye x2, Jett x1
+
+Vinscat#6696 | kills=16 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Skye x4, Raze x3, Reyna x3, Miks x2
+
+YellowBobby#6385 | kills=16 | agent le plus tue=Clove x5
+  top agents tues: Clove x5, Jett x3, Fade x3, Killjoy x3, Phoenix x2
+
+Zenitsiuuuu#65466 | kills=16 | agent le plus tue=Tejo x3
+  top agents tues: Tejo x3, Astra x3, Brimstone x2, Sage x2, Breach x2, Sova x1, Neon x1, Fade x1
+
+alluka#915 | kills=16 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Cypher x4, Miks x4, Reyna x2, Sova x1
+
+armun#slam | kills=16 | agent le plus tue=Sage x8
+  top agents tues: Sage x8, Omen x8
+
+bismillah#OXO | kills=16 | agent le plus tue=Breach x5
+  top agents tues: Breach x5, Waylay x5, Chamber x4, Jett x1, Omen x1
+
+childslayer0#8626 | kills=16 | agent le plus tue=Breach x4
+  top agents tues: Breach x4, Sova x4, Waylay x3, Clove x3, Miks x2
+
+csgo immigrant#smo | kills=16 | agent le plus tue=Phoenix x6
+  top agents tues: Phoenix x6, Tejo x5, Killjoy x2, Cypher x2, Breach x1
+
+lACHINE802600#2441 | kills=16 | agent le plus tue=Gekko x5
+  top agents tues: Gekko x5, Raze x3, Miks x3, Jett x3, Killjoy x2
+
+ownmurdererma1na#1453 | kills=16 | agent le plus tue=Fade x7
+  top agents tues: Fade x7, Neon x3, Chamber x3, Omen x2, Jett x1
+
+pinqs e girl#kock | kills=16 | agent le plus tue=Clove x6
+  top agents tues: Clove x6, Phoenix x5, Jett x3, KAY/O x1, Vyse x1
+
+rafcev thx sajyy#AQUA0 | kills=16 | agent le plus tue=Harbor x4
+  top agents tues: Harbor x4, Fade x4, Killjoy x3, Jett x3, Reyna x2
+
+wiwii#6969 | kills=16 | agent le plus tue=Clove x5
+  top agents tues: Clove x5, Jett x4, Skye x3, Phoenix x3, Veto x1
+
+zynicss#4229 | kills=16 | agent le plus tue=Omen x8
+  top agents tues: Omen x8, Tejo x4, Breach x4
+
+Akharn#4219 | kills=15 | agent le plus tue=Phoenix x5
+  top agents tues: Phoenix x5, Veto x5, Clove x3, Jett x2
+
+BackSheep#SHEEP | kills=15 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Cypher x3, Sova x3, Yoru x3, Clove x2
+
+BayHaborGooner#moser | kills=15 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Skye x3, Chamber x3, Sage x3, Miks x1
+
+Clou#Ozz | kills=15 | agent le plus tue=Iso x5
+  top agents tues: Iso x5, Brimstone x5, Neon x2, Breach x2, Phoenix x1
+
+ElCame#9546 | kills=15 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Neon x5, Killjoy x3, Jett x1, Sova x1
+
+FR0ST#212 | kills=15 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Jett x3, Deadlock x3, Harbor x2, Chamber x2
+
+Garmadon#7294 | kills=15 | agent le plus tue=Clove x5
+  top agents tues: Clove x5, Chamber x4, Viper x3, Gekko x2, Jett x1
+
+John Weak#1635 | kills=15 | agent le plus tue=KAY/O x6
+  top agents tues: KAY/O x6, Jett x4, Phoenix x2, Vyse x2, Clove x1
+
+Jules#26790 | kills=15 | agent le plus tue=Killjoy x6
+  top agents tues: Killjoy x6, Jett x3, Reyna x3, Harbor x2, Fade x1
+
+KnolPower Pluk#707 | kills=15 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, Chamber x3, Raze x3, Sage x3, Miks x2
+
+Lukaa#6671 | kills=15 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Jett x4, Chamber x3, Gekko x2, Miks x1
+
+LΞNIX#xLx | kills=15 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Chamber x3, Miks x3, Gekko x3, Viper x1
+
+Mangosteen#0101 | kills=15 | agent le plus tue=Yoru x5
+  top agents tues: Yoru x5, Veto x4, Waylay x3, Clove x2, Gekko x1
+
+Miley Cyrus#KCWIN | kills=15 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Chamber x4, Sova x3, Breach x2, Brimstone x2
+
+NoLifer69#9563 | kills=15 | agent le plus tue=Phoenix x5
+  top agents tues: Phoenix x5, Omen x5, Chamber x2, Gekko x2, Neon x1
+
+On1y2G3nders#ONLY2 | kills=15 | agent le plus tue=Fade x6
+  top agents tues: Fade x6, Vyse x3, Phoenix x3, Clove x2, Jett x1
+
+PALKAv#1105 | kills=15 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Cypher x4, Miks x3, Neon x2, Sova x1
+
+Portu#2965 | kills=15 | agent le plus tue=Omen x5
+  top agents tues: Omen x5, Skye x5, Raze x5
+
+ReaperX#1482 | kills=15 | agent le plus tue=Gekko x5
+  top agents tues: Gekko x5, Jett x4, Reyna x3, Miks x2, Chamber x1
+
+SPOWN#sexy | kills=15 | agent le plus tue=Brimstone x5
+  top agents tues: Brimstone x5, Sage x4, Clove x4, Reyna x1, KAY/O x1
+
+SaintWilson67#6767 | kills=15 | agent le plus tue=Cypher x9
+  top agents tues: Cypher x9, Viper x3, Skye x3
+
+Saturn#kcwin | kills=15 | agent le plus tue=Waylay x4
+  top agents tues: Waylay x4, Sova x4, Omen x3, Jett x3, Deadlock x1
+
+Shadow Master#0014 | kills=15 | agent le plus tue=Waylay x4
+  top agents tues: Waylay x4, Veto x4, Clove x3, Gekko x3, Yoru x1
+
+Stahliboi#3512 | kills=15 | agent le plus tue=Skye x4
+  top agents tues: Skye x4, Sage x3, Clove x3, Jett x3, Reyna x2
+
+TYK Garato300#TYK | kills=15 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Veto x3, Phoenix x3, Skye x2, Clove x2
+
+Teko#5989 | kills=15 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Sova x4, Sage x3, Omen x3, Chamber x1
+
+Véluvia#9891 | kills=15 | agent le plus tue=Cypher x6
+  top agents tues: Cypher x6, Astra x4, Waylay x2, Jett x2, Skye x1
+
+YoLooo13400#play | kills=15 | agent le plus tue=Cypher x4
+  top agents tues: Cypher x4, Deadlock x3, Phoenix x3, Jett x2, Gekko x1, Neon x1, Sova x1
+
+atcadd#9241 | kills=15 | agent le plus tue=Reyna x6
+  top agents tues: Reyna x6, Viper x4, Clove x1, KAY/O x1, Gekko x1, Veto x1, Iso x1
+
+cougar prey#MEEEE | kills=15 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Cypher x4, Miks x3, Reyna x2, Sova x1
+
+cowpoke#1877 | kills=15 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Waylay x4, Deadlock x3, Fade x2, Omen x2
+
+eNzo#3509 | kills=15 | agent le plus tue=Sova x5
+  top agents tues: Sova x5, Miks x4, Chamber x3, Neon x2, Phoenix x1
+
+j658vo#Oger | kills=15 | agent le plus tue=Vyse x6
+  top agents tues: Vyse x6, Clove x3, Jett x3, Phoenix x2, Fade x1
+
+koschi#069 | kills=15 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Veto x3, Sova x3, Phoenix x3, Miks x2
+
+phl#0001 | kills=15 | agent le plus tue=Sova x7
+  top agents tues: Sova x7, Vyse x4, Miks x3, Reyna x1
+
+rxz#6634 | kills=15 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Reyna x4, Brimstone x3, Clove x2, Sage x1
+
+traxx#274 | kills=15 | agent le plus tue=Skye x4
+  top agents tues: Skye x4, Clove x4, Jett x3, Reyna x3, Sage x1
+
+westrr#335d | kills=15 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, Sage x4, Breach x3, Miks x2, Jett x2
+
+xoN#Nox | kills=15 | agent le plus tue=Omen x6
+  top agents tues: Omen x6, Jett x3, Neon x3, Chamber x2, Fade x1
+
+453128#7085 | kills=14 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Skye x3, Chamber x3, Reyna x3, Miks x2
+
+65647384765XXXXX#GOAT | kills=14 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, Killjoy x3, Harbor x3, Fade x3, Jett x1
+
+Alessio#CRLN | kills=14 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Waylay x5, Jett x3, Chamber x1
+
+Ba1zerCG#Ronin | kills=14 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Fade x4, Iso x3, Clove x2, Waylay x1
+
+COCO#1406 | kills=14 | agent le plus tue=Neon x6
+  top agents tues: Neon x6, Miks x4, KAY/O x2, Reyna x2
+
+Crisss#DAMNN | kills=14 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Yoru x3, Jett x3, Skye x2, Chamber x1
+
+Dixis#8731 | kills=14 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, Iso x4, Omen x3, Vyse x2, Sova x1
+
+Gabriel#777 | kills=14 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Brimstone x3, Chamber x3, Reyna x3
+
+I cry after ｓｅｘ#iFrDo | kills=14 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Miks x4, Gekko x3, Viper x2, Iso x1
+
+Just So Raaciist#EEUUW | kills=14 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Chamber x3, Gekko x2, Sage x2, Yoru x2
+
+K E S H Oツ#NvM | kills=14 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Killjoy x4, Sova x3, Jett x2
+
+L parmijano#2016 | kills=14 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Chamber x4, Phoenix x3, Miks x2, Gekko x1
+
+Luunnii#son | kills=14 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, Astra x4, Jett x2, Skye x2, Sage x2
+
+NotBadSlayerr#GOTA | kills=14 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Skye x2, Killjoy x2, Reyna x2, Clove x2
+
+Scoubydoo#Cmoi | kills=14 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Reyna x3, Jett x3, Skye x2, Chamber x2
+
+Sir WolfKord#EGE | kills=14 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Chamber x4, Waylay x3, Breach x2, Omen x1
+
+TSK LeSchwonz#110 | kills=14 | agent le plus tue=Tejo x4
+  top agents tues: Tejo x4, Omen x3, Chamber x3, Jett x2, Reyna x2
+
+Thijnxd#Gym | kills=14 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Neon x3, Fade x3, Clove x2
+
+VenetianPeek#777 | kills=14 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, KAY/O x3, Jett x3, Chamber x3, Viper x1
+
+Visio#1584 | kills=14 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Reyna x4, Vyse x3, Jett x2, Sova x1
+
+WAMOX2#95871 | kills=14 | agent le plus tue=Raze x5
+  top agents tues: Raze x5, Breach x3, Miks x3, Chamber x2, Reyna x1
+
+baptistou#2006 | kills=14 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, Omen x3, Cypher x3, Waylay x2, Tejo x2
+
+bne#4024 | kills=14 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Veto x3, Chamber x3, Clove x3, Deadlock x2
+
+enriquejm#EUW | kills=14 | agent le plus tue=Waylay x6
+  top agents tues: Waylay x6, Clove x3, Jett x3, Killjoy x2
+
+idktobehonest#9757 | kills=14 | agent le plus tue=Iso x4
+  top agents tues: Iso x4, Viper x4, Gekko x3, Miks x2, Jett x1
+
+passion#fru1t | kills=14 | agent le plus tue=Sage x3
+  top agents tues: Sage x3, Fade x3, Reyna x3, Jett x3, Miks x2
+
+raul 4#6767 | kills=14 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Omen x3, Tejo x2, Chamber x2, Jett x2
+
+timgioh#trupe | kills=14 | agent le plus tue=Clove x3
+  top agents tues: Clove x3, Skye x3, KAY/O x2, Gekko x2, Phoenix x1, Sage x1, Reyna x1, Jett x1
+
+حبيبي يا قلبي#6384 | kills=14 | agent le plus tue=Astra x4
+  top agents tues: Astra x4, Brimstone x3, Yoru x3, Vyse x3, Raze x1
+
+Asta#9335 | kills=13 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Yoru x3, Gekko x2, Miks x2, Sage x2
+
+Diluc#0812 | kills=13 | agent le plus tue=Yoru x5
+  top agents tues: Yoru x5, Phoenix x3, Raze x2, Waylay x2, Harbor x1
+
+FufiVole#EUNE | kills=13 | agent le plus tue=Deadlock x4
+  top agents tues: Deadlock x4, Breach x3, Brimstone x3, Phoenix x2, Fade x1
+
+GROS BDG#N 1 | kills=13 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Gekko x3, Neon x3, Clove x2, Chamber x1
+
+GewriaEnjoyer#6969 | kills=13 | agent le plus tue=Vyse x5
+  top agents tues: Vyse x5, Reyna x4, Jett x2, Breach x1, Miks x1
+
+HUMAN WEAKNESS#TPD | kills=13 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Neon x3, Reyna x3, Sova x2, Cypher x1
+
+Him#cgdes | kills=13 | agent le plus tue=Waylay x5
+  top agents tues: Waylay x5, Iso x3, Chamber x3, Clove x2
+
+I Raise You#EUW | kills=13 | agent le plus tue=Deadlock x4
+  top agents tues: Deadlock x4, Gekko x3, Fade x3, Chamber x2, Neon x1
+
+Jerry#tmbte | kills=13 | agent le plus tue=Iso x4
+  top agents tues: Iso x4, Vyse x3, Yoru x3, Chamber x2, Gekko x1
+
+KzaJ#5553 | kills=13 | agent le plus tue=Cypher x4
+  top agents tues: Cypher x4, Omen x3, Waylay x3, Tejo x3
+
+Lululove#prout | kills=13 | agent le plus tue=Sage x7
+  top agents tues: Sage x7, Astra x6
+
+Miles#CR777 | kills=13 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, Yoru x3, Veto x2, Chamber x2, Sage x2
+
+SAIITEX#5899 | kills=13 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Brimstone x4, Raze x2, Neon x2, Sova x1
+
+Sakusa#MFC0 | kills=13 | agent le plus tue=Raze x4
+  top agents tues: Raze x4, Reyna x3, Chamber x3, Miks x2, Breach x1
+
+Slime Belief#4KT | kills=13 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Phoenix x4, Vyse x3, Fade x1
+
+Smushy#EUNE | kills=13 | agent le plus tue=Miks x3
+  top agents tues: Miks x3, Jett x3, Sova x3, Reyna x2, Cypher x2
+
+Syfe#EUWES | kills=13 | agent le plus tue=Phoenix x5
+  top agents tues: Phoenix x5, Vyse x3, Jett x3, Clove x2
+
+TINDER GOLD#sghvc | kills=13 | agent le plus tue=Raze x4
+  top agents tues: Raze x4, Jett x3, Killjoy x3, Gekko x2, Miks x1
+
+Tirha#800K | kills=13 | agent le plus tue=Skye x5
+  top agents tues: Skye x5, Reyna x3, Neon x3, Chamber x1, Clove x1
+
+ToXicMess#Toxic | kills=13 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Harbor x3, Iso x2, Raze x2, Chamber x1
+
+Vamp#0708 | kills=13 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Neon x3, Cypher x3, Astra x2, Jett x2
+
+bread#09030 | kills=13 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Reyna x3, Chamber x2, Gekko x2, Miks x1
+
+dan hatih meod#4444 | kills=13 | agent le plus tue=Tejo x5
+  top agents tues: Tejo x5, Jett x4, Reyna x2, Chamber x2
+
+neosamaa#EUW | kills=13 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Phoenix x3, Gekko x3, Miks x2, Sage x1
+
+paffman#6900 | kills=13 | agent le plus tue=Breach x5
+  top agents tues: Breach x5, Neon x4, Jett x3, Clove x1
+
+renzary#0001 | kills=13 | agent le plus tue=Yoru x6
+  top agents tues: Yoru x6, Fade x3, Miks x2, Chamber x1, Breach x1
+
+shamhaare#0000 | kills=13 | agent le plus tue=Reyna x5
+  top agents tues: Reyna x5, Clove x3, Jett x2, Skye x2, Chamber x1
+
+spardau galvas#s1mp | kills=13 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Viper x3, Jett x3, Chamber x2, Gekko x1
+
+tunk#6767 | kills=13 | agent le plus tue=Iso x6
+  top agents tues: Iso x6, Yoru x4, Reyna x1, Clove x1, Killjoy x1
+
+4leex#777 | kills=12 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Chamber x3, Miks x2, Fade x2, Breach x2
+
+Arigua Domm シ#bassa | kills=12 | agent le plus tue=Iso x9
+  top agents tues: Iso x9, Vyse x3
+
+Birkean#0607 | kills=12 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Chamber x3, Waylay x2, Sova x2, Miks x2
+
+CETNIK1389#BBRS | kills=12 | agent le plus tue=Breach x4
+  top agents tues: Breach x4, Cypher x4, Sage x4
+
+Cyssus#TTV | kills=12 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Chamber x3, Miks x3, Breach x2, Fade x1
+
+Dariusnit#EUNE | kills=12 | agent le plus tue=Phoenix x3
+  top agents tues: Phoenix x3, Clove x3, Jett x3, Vyse x2, Fade x1
+
+FrankTheFrog#2739 | kills=12 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Sage x2, Yoru x2, Reyna x2, Veto x2
+
+Izumi Miyamura#BIG | kills=12 | agent le plus tue=Omen x4
+  top agents tues: Omen x4, Fade x4, Waylay x2, Deadlock x1, Jett x1
+
+JL EnhiSs#JL4W | kills=12 | agent le plus tue=Yoru x4
+  top agents tues: Yoru x4, Chamber x3, Jett x3, Clove x1, Gekko x1
+
+Jeremylin2002#1061 | kills=12 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Jett x2, Gekko x2, Breach x2, Sage x1
+
+Koskogo#IDK | kills=12 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Skye x3, Yoru x3, Jett x2
+
+MS24#2002 | kills=12 | agent le plus tue=Waylay x4
+  top agents tues: Waylay x4, Gekko x3, Raze x3, Yoru x2
+
+Maeliszzz#5189 | kills=12 | agent le plus tue=Jett x8
+  top agents tues: Jett x8, Omen x4
+
+Mr123Level#8676 | kills=12 | agent le plus tue=Gekko x3
+  top agents tues: Gekko x3, Phoenix x3, Sage x3, Miks x2, Chamber x1
+
+PICOPIC#76230 | kills=12 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, KAY/O x3, Miks x3, Iso x2, Fade x1
+
+PerhapsABird#aaaaa | kills=12 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Sova x4, Chamber x2, Omen x1, Jett x1
+
+Roxrite#971 | kills=12 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Phoenix x3, Gekko x2, Sage x1, Chamber x1
+
+Scalio#1tap | kills=12 | agent le plus tue=Miks x6
+  top agents tues: Miks x6, Neon x2, Chamber x2, Sage x2
+
+Skex#1097 | kills=12 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Cypher x3, Skye x3, Tejo x2
+
+Skina#6969 | kills=12 | agent le plus tue=Fade x4
+  top agents tues: Fade x4, Jett x3, Clove x2, Deadlock x2, Neon x1
+
+Southwind#5081 | kills=12 | agent le plus tue=Brimstone x3
+  top agents tues: Brimstone x3, KAY/O x3, Sage x3, Reyna x2, Clove x1
+
+Xuoon#EUW | kills=12 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Reyna x3, Cypher x3, Miks x2, Iso x1
+
+ZeYrOx#8394 | kills=12 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Deadlock x3, Sage x3, Fade x1, Neon x1
+
+Zer00000#5846 | kills=12 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Gekko x3, Miks x3, Chamber x2, Jett x1
+
+aRiley#EUW | kills=12 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Miks x4, Sova x2, Reyna x1, Jett x1
+
+binos#OHOH | kills=12 | agent le plus tue=Gekko x4
+  top agents tues: Gekko x4, Reyna x4, Killjoy x4
+
+davidavich88#dhvej | kills=12 | agent le plus tue=Iso x8
+  top agents tues: Iso x8, Skye x4
+
+dumbn4m3#1316 | kills=12 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Vyse x2, Yoru x2, Chamber x1, Harbor x1, Waylay x1, Sage x1, Viper x1
+
+galoco#bzga | kills=12 | agent le plus tue=Breach x8
+  top agents tues: Breach x8, Cypher x4
+
+homlessboy10#suii | kills=12 | agent le plus tue=Omen x6
+  top agents tues: Omen x6, Gekko x2, Jett x2, Chamber x1, Viper x1
+
+ilovetroll#5900 | kills=12 | agent le plus tue=Gekko x8
+  top agents tues: Gekko x8, Skye x4
+
+inflas#3005 | kills=12 | agent le plus tue=Jett x5
+  top agents tues: Jett x5, Deadlock x2, Gekko x2, Miks x1, Sova x1, Cypher x1
+
+nmap sistaa#666 | kills=12 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Neon x3, KAY/O x2, Miks x2, Jett x1
+
+pabloelmamba#PAU | kills=12 | agent le plus tue=Sova x5
+  top agents tues: Sova x5, Waylay x4, Chamber x2, Miks x1
+
+shanksito#159 | kills=12 | agent le plus tue=Killjoy x4
+  top agents tues: Killjoy x4, Jett x4, Phoenix x2, Fade x1, Clove x1
+
+subzerofake#EUW | kills=12 | agent le plus tue=Raze x4
+  top agents tues: Raze x4, Yoru x3, Skye x2, Viper x2, Fade x1
+
+yeus not real#emi | kills=12 | agent le plus tue=Deadlock x3
+  top agents tues: Deadlock x3, Chamber x3, Miks x2, Jett x2, Breach x2
+
+ロリス    七#ezzz | kills=12 | agent le plus tue=Miks x3
+  top agents tues: Miks x3, Reyna x3, Chamber x3, Jett x2, Fade x1
+
+0LuT#III | kills=11 | agent le plus tue=Astra x4
+  top agents tues: Astra x4, Chamber x3, Jett x2, Raze x1, Skye x1
+
+Aki#29yo | kills=11 | agent le plus tue=Raze x3
+  top agents tues: Raze x3, Chamber x3, Skye x2, Jett x2, Astra x1
+
+Arth#2026 | kills=11 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Chamber x3, Omen x2, Sage x2, Sova x1
+
+Bezyque#sypač | kills=11 | agent le plus tue=Skye x4
+  top agents tues: Skye x4, Brimstone x3, Sage x2, Deadlock x2
+
+Cosmaudd#1812 | kills=11 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, Gekko x3, Cypher x2, Jett x1, Astra x1
+
+D0X#2001 | kills=11 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Raze x3, Gekko x3, Breach x1, Waylay x1
+
+E60#hollw | kills=11 | agent le plus tue=Neon x5
+  top agents tues: Neon x5, Reyna x2, Waylay x2, Jett x2
+
+Eu sunt Bob#77777 | kills=11 | agent le plus tue=Gekko x5
+  top agents tues: Gekko x5, Viper x4, Jett x2
+
+Gh0sT#3108 | kills=11 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Brimstone x3, Jett x1, Breach x1, Reyna x1
+
+HarpooN#1903 | kills=11 | agent le plus tue=Astra x3
+  top agents tues: Astra x3, Omen x3, Skye x2, Yoru x2, KAY/O x1
+
+I miss Her#BBD | kills=11 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Breach x3, Jett x2, Vyse x2, Miks x1
+
+Kohaku Ichimura#Moon | kills=11 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Neon x3, Deadlock x1, Miks x1, Fade x1
+
+LDuc#1010 | kills=11 | agent le plus tue=Omen x4
+  top agents tues: Omen x4, Chamber x2, Jett x2, Neon x2, Skye x1
+
+Lucqs#bebe | kills=11 | agent le plus tue=Chamber x5
+  top agents tues: Chamber x5, Raze x3, Neon x2, Miks x1
+
+MONKE908#9148 | kills=11 | agent le plus tue=Gekko x5
+  top agents tues: Gekko x5, Jett x3, Sage x2, Breach x1
+
+MikezeR#0710 | kills=11 | agent le plus tue=Sage x3
+  top agents tues: Sage x3, Chamber x3, Breach x2, Reyna x2, Clove x1
+
+MsYFurliing#78580 | kills=11 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Gekko x2, Miks x2, Chamber x2, Yoru x1
+
+Muggy#rawr | kills=11 | agent le plus tue=Skye x3
+  top agents tues: Skye x3, Jett x3, Sage x2, Clove x2, Raze x1
+
+NC々REHH4Z#Tojii | kills=11 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Jett x3, Neon x2, Sage x2, Reyna x1
+
+NEsTHoR#1798 | kills=11 | agent le plus tue=Omen x3
+  top agents tues: Omen x3, KAY/O x3, Raze x2, Deadlock x2, Reyna x1
+
+Nezix#7179 | kills=11 | agent le plus tue=Omen x3
+  top agents tues: Omen x3, Veto x3, Gekko x2, Jett x2, Phoenix x1
+
+Pemenor#KSV | kills=11 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Jett x3, KAY/O x2, Fade x2
+
+Ravendt#chaos | kills=11 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Veto x3, Neon x2, Iso x1, Waylay x1
+
+Riskaaa91#910 | kills=11 | agent le plus tue=Raze x4
+  top agents tues: Raze x4, Reyna x2, Iso x2, Neon x2, Jett x1
+
+SCROPION#8972 | kills=11 | agent le plus tue=Clove x4
+  top agents tues: Clove x4, Chamber x2, Reyna x2, Sage x2, Breach x1
+
+Sabbathic#001 | kills=11 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Jett x3, Reyna x3, Miks x1, Gekko x1
+
+Swaguid#EUW | kills=11 | agent le plus tue=Astra x3
+  top agents tues: Astra x3, Jett x3, Breach x2, Neon x2, Cypher x1
+
+TessTicKles187#2902 | kills=11 | agent le plus tue=Phoenix x4
+  top agents tues: Phoenix x4, Breach x3, Fade x2, Deadlock x1, Brimstone x1
+
+TopFrog#MVP | kills=11 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Phoenix x3, Clove x3, Fade x2
+
+abdu73#4929 | kills=11 | agent le plus tue=Skye x5
+  top agents tues: Skye x5, Chamber x2, Jett x2, Clove x1, Reyna x1
+
+bluun#067 | kills=11 | agent le plus tue=Fade x4
+  top agents tues: Fade x4, Waylay x3, Miks x2, Skye x1, Raze x1
+
+erenliet#messi | kills=11 | agent le plus tue=Skye x5
+  top agents tues: Skye x5, Omen x3, Jett x2, Chamber x1
+
+fanololo#6319 | kills=11 | agent le plus tue=Omen x3
+  top agents tues: Omen x3, Jett x3, Deadlock x2, Waylay x2, Sova x1
+
+gabry123221122#104 | kills=11 | agent le plus tue=Deadlock x4
+  top agents tues: Deadlock x4, Killjoy x2, Sage x2, Brimstone x2, Skye x1
+
+imboosted#4981 | kills=11 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Chamber x3, Jett x3, Reyna x1
+
+kebab#00988 | kills=11 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Veto x3, Neon x2, Deadlock x2, Cypher x1
+
+ousen#244 | kills=11 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Killjoy x3, KAY/O x2, Omen x2, Waylay x1
+
+the chosen one#Denji | kills=11 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Reyna x3, Cypher x2, Iso x1, Jett x1
+
+tls123#Grey | kills=11 | agent le plus tue=Sova x4
+  top agents tues: Sova x4, Reyna x2, KAY/O x2, Cypher x2, Fade x1
+
+university#381 | kills=11 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, Omen x2, Chamber x2, Tejo x2, Jett x1
+
+レオアルト   八#CU84 | kills=11 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Miks x4, Chamber x2, Fade x1
+
+小胡桃好可爱#UwU爱你 | kills=11 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Sage x3, Brimstone x3, Reyna x2
+
+AimAuroïde#1674 | kills=10 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Jett x2, Chamber x2, Sage x2, Brimstone x1
+
+Azimoon#0001 | kills=10 | agent le plus tue=Waylay x3
+  top agents tues: Waylay x3, Deadlock x3, Omen x2, Jett x1, Sova x1
+
+BigBallCamper#Yeet | kills=10 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Jett x3, Chamber x2, KAY/O x1, Miks x1
+
+Broken Rain#Heavy | kills=10 | agent le plus tue=Omen x3
+  top agents tues: Omen x3, Waylay x3, Jett x2, Deadlock x1, Fade x1
+
+D4vd#Fives | kills=10 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Clove x3, Fade x2, Vyse x1
+
+Diessipatore#013 | kills=10 | agent le plus tue=Fade x3
+  top agents tues: Fade x3, Gekko x3, Sova x2, Breach x1, Cypher x1
+
+Dnice#9758 | kills=10 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, Miks x3, Breach x2, Jett x1
+
+EHEHEHHEHEHEHEHE#AHAHA | kills=10 | agent le plus tue=Sova x3
+  top agents tues: Sova x3, Chamber x3, Breach x2, Jett x1, Brimstone x1
+
+EchoOnTop#0000 | kills=10 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Jett x2, Cypher x2, Miks x2, Sova x1
+
+GDS#Dash1 | kills=10 | agent le plus tue=Gekko x3
+  top agents tues: Gekko x3, Clove x3, Waylay x2, Yoru x1, Veto x1
+
+GhostofDrip#5398 | kills=10 | agent le plus tue=Waylay x3
+  top agents tues: Waylay x3, Harbor x2, Breach x2, Neon x2, Sova x1
+
+Gouru#2934 | kills=10 | agent le plus tue=Gekko x4
+  top agents tues: Gekko x4, Waylay x3, Veto x2, Omen x1
+
+Gulious#JSCL | kills=10 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Clove x2, Neon x2, Killjoy x2, Skye x1
+
+I Love Herr#LoveL | kills=10 | agent le plus tue=Sage x4
+  top agents tues: Sage x4, Jett x3, Chamber x1, Neon x1, Brimstone x1
+
+ImaginePlayinLoL#EUW | kills=10 | agent le plus tue=Waylay x4
+  top agents tues: Waylay x4, KAY/O x3, Killjoy x1, Omen x1, Jett x1
+
+KEEFKeta#999 | kills=10 | agent le plus tue=Breach x4
+  top agents tues: Breach x4, Harbor x2, Sova x2, Neon x1, Waylay x1
+
+KUCHIKING#3334 | kills=10 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Miks x2, Reyna x2, Gekko x2, Jett x1
+
+Kataaa#EUWW | kills=10 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Raze x3, Neon x1, Brimstone x1, Sova x1
+
+Lexdysic#BEAN | kills=10 | agent le plus tue=Sova x3
+  top agents tues: Sova x3, Reyna x3, Veto x3, Viper x1
+
+M8cm#001 | kills=10 | agent le plus tue=Iso x4
+  top agents tues: Iso x4, Jett x3, Reyna x2, Neon x1
+
+Maigret#1931 | kills=10 | agent le plus tue=Veto x4
+  top agents tues: Veto x4, Gekko x3, Harbor x2, Fade x1
+
+Mochi#Hswif | kills=10 | agent le plus tue=Yoru x5
+  top agents tues: Yoru x5, Sage x2, Gekko x1, Chamber x1, Miks x1
+
+Monicα#BING | kills=10 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Phoenix x3, Jett x2, Chamber x2
+
+MrChypeur#6565 | kills=10 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Waylay x3, Cypher x2, Tejo x1, Omen x1
+
+PRofu#1988 | kills=10 | agent le plus tue=Clove x3
+  top agents tues: Clove x3, Waylay x3, Chamber x2, Fade x1, Iso x1
+
+Restriction#Inf | kills=10 | agent le plus tue=Astra x3
+  top agents tues: Astra x3, Skye x2, Killjoy x2, Cypher x2, Veto x1
+
+Ruhestörung#bike | kills=10 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Viper x2, Phoenix x2, Sova x1, Waylay x1
+
+Shqiptar#1806 | kills=10 | agent le plus tue=Fade x4
+  top agents tues: Fade x4, Iso x3, Killjoy x3
+
+Spunky#4133 | kills=10 | agent le plus tue=Miks x5
+  top agents tues: Miks x5, Breach x2, Jett x2, Reyna x1
+
+Summerz#1337 | kills=10 | agent le plus tue=Cypher x5
+  top agents tues: Cypher x5, Miks x3, Gekko x1, Waylay x1
+
+Tw8Ks#M8WIN | kills=10 | agent le plus tue=Waylay x3
+  top agents tues: Waylay x3, Gekko x3, Miks x2, Reyna x1, Cypher x1
+
+Vexyツ#znzka | kills=10 | agent le plus tue=Phoenix x3
+  top agents tues: Phoenix x3, Harbor x2, Breach x2, Waylay x2, Chamber x1
+
+cybercat#purr | kills=10 | agent le plus tue=Yoru x5
+  top agents tues: Yoru x5, Omen x2, Gekko x2, Astra x1
+
+feeeet lover#prout | kills=10 | agent le plus tue=Jett x6
+  top agents tues: Jett x6, Breach x2, Neon x1, Astra x1
+
+grzywkaplrks#4243 | kills=10 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Raze x2, Yoru x2, Vyse x2, Iso x1
+
+guduna#slay | kills=10 | agent le plus tue=Clove x4
+  top agents tues: Clove x4, Yoru x2, Phoenix x2, Jett x1, Neon x1
+
+kSAySOMEONEs#06420 | kills=10 | agent le plus tue=Tejo x4
+  top agents tues: Tejo x4, Reyna x2, Omen x2, Chamber x1, Jett x1
+
+sl0qz#EGIRL | kills=10 | agent le plus tue=Brimstone x4
+  top agents tues: Brimstone x4, Chamber x2, Neon x2, Jett x2
+
+undaniele#3007 | kills=10 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Jett x2, Neon x2, KAY/O x1, Viper x1
+
+voidstuckediron#3301 | kills=10 | agent le plus tue=Tejo x4
+  top agents tues: Tejo x4, Cypher x3, Reyna x1, Omen x1, Waylay x1
+
+yls#999 | kills=10 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Jett x2, Omen x2, Chamber x2, Tejo x1
+
+ARROXXΨ#MST | kills=9 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Clove x3, Breach x1, Jett x1
+
+AlwaysWatching#2000 | kills=9 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, KAY/O x2, Skye x2, Chamber x2, Omen x1
+
+Anxiety#Bean | kills=9 | agent le plus tue=Iso x5
+  top agents tues: Iso x5, Veto x2, Viper x1, Sova x1
+
+BLADE2k#1111 | kills=9 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Sage x2, Reyna x2, Brimstone x1, Breach x1
+
+Berry#HAPPI | kills=9 | agent le plus tue=Fade x4
+  top agents tues: Fade x4, Miks x2, Jett x1, Reyna x1, Vyse x1
+
+BlemumX53#9972 | kills=9 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Neon x2, Jett x2, Chamber x1
+
+DACHANGCISHEN#7930 | kills=9 | agent le plus tue=Omen x4
+  top agents tues: Omen x4, Gekko x3, Neon x1, Skye x1
+
+Desert Rose 64#8745 | kills=9 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Waylay x2, Breach x2, Jett x1, Omen x1
+
+E1KZ#15423 | kills=9 | agent le plus tue=Omen x3
+  top agents tues: Omen x3, Sage x3, Jett x2, Yoru x1
+
+Happy#BERRI | kills=9 | agent le plus tue=Vyse x3
+  top agents tues: Vyse x3, Miks x3, Reyna x2, Fade x1
+
+J I M#HEHE | kills=9 | agent le plus tue=Vyse x4
+  top agents tues: Vyse x4, Reyna x3, Jett x1, Astra x1
+
+JLTheo#ultra | kills=9 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Gekko x2, Skye x2, Neon x1, Omen x1
+
+Joepie73#EUW | kills=9 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Gekko x2, Neon x2, Chamber x2, Omen x1
+
+Keksi#007 | kills=9 | agent le plus tue=Skye x3
+  top agents tues: Skye x3, Sage x3, Jett x1, KAY/O x1, Clove x1
+
+Muhi#1337 | kills=9 | agent le plus tue=Waylay x4
+  top agents tues: Waylay x4, Phoenix x3, Sova x1, Chamber x1
+
+Resko#23321 | kills=9 | agent le plus tue=Phoenix x4
+  top agents tues: Phoenix x4, Fade x3, Skye x2
+
+Sogeking009#EUW | kills=9 | agent le plus tue=Raze x3
+  top agents tues: Raze x3, Breach x3, Chamber x3
+
+Tonka10#9793 | kills=9 | agent le plus tue=Veto x3
+  top agents tues: Veto x3, Waylay x3, Iso x2, Sage x1
+
+Uzui Tengen#59700 | kills=9 | agent le plus tue=Miks x3
+  top agents tues: Miks x3, Chamber x2, Yoru x2, Gekko x2
+
+WeakIAm#TANK | kills=9 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Jett x2, Phoenix x2, Waylay x1, Chamber x1
+
+YoungMelios#EUW | kills=9 | agent le plus tue=Iso x3
+  top agents tues: Iso x3, Neon x3, Raze x2, Jett x1
+
+evilfishlord#evilf | kills=9 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Deadlock x2, Fade x2, Jett x1, Clove x1
+
+exinmo#meow | kills=9 | agent le plus tue=Gekko x4
+  top agents tues: Gekko x4, Chamber x4, Iso x1
+
+g1za#1212 | kills=9 | agent le plus tue=Killjoy x3
+  top agents tues: Killjoy x3, Omen x2, KAY/O x2, Jett x1, Waylay x1
+
+iFxro#7269 | kills=9 | agent le plus tue=Killjoy x3
+  top agents tues: Killjoy x3, Skye x3, Omen x1, Chamber x1, Harbor x1
+
+ikakarot#EUNE | kills=9 | agent le plus tue=Gekko x3
+  top agents tues: Gekko x3, Breach x2, Cypher x2, Fade x1, Sova x1
+
+keyzix#UFC | kills=9 | agent le plus tue=Skye x3
+  top agents tues: Skye x3, Jett x2, Omen x2, Deadlock x1, Chamber x1
+
+nelvia#blue | kills=9 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Clove x2, Miks x2, Waylay x2
+
+rory#68395 | kills=9 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Sova x2, Reyna x1, Jett x1, Chamber x1
+
+sóló ira y ódio#1905 | kills=9 | agent le plus tue=Sage x5
+  top agents tues: Sage x5, Astra x4
+
+toothless#16810 | kills=9 | agent le plus tue=Harbor x4
+  top agents tues: Harbor x4, Waylay x2, Breach x1, Chamber x1, Phoenix x1
+
+voltigeee#wlw | kills=9 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Neon x2, Fade x2, Omen x1, Chamber x1
+
+エンゾ#0000 | kills=9 | agent le plus tue=Sage x3
+  top agents tues: Sage x3, Neon x2, Jett x2, Reyna x1, Breach x1
+
+Archidion#Beans | kills=8 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Yoru x2, Jett x2, Clove x1
+
+ChorizoTactico#A0410 | kills=8 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Jett x2, Tejo x2, Clove x1
+
+Explosive9965#9965 | kills=8 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Phoenix x2, Miks x1, Sova x1
+
+FNC saglomos#0302 | kills=8 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Skye x3, Iso x2
+
+Halal#ceo | kills=8 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Raze x2, Deadlock x2, Sova x1
+
+ITzAndr3x#6513 | kills=8 | agent le plus tue=Miks x3
+  top agents tues: Miks x3, Chamber x2, Reyna x2, Jett x1
+
+Kroma#coco | kills=8 | agent le plus tue=Omen x4
+  top agents tues: Omen x4, Iso x4
+
+Mart#7260 | kills=8 | agent le plus tue=Jett x4
+  top agents tues: Jett x4, Cypher x4
+
+Mazza23#11z | kills=8 | agent le plus tue=Vyse x3
+  top agents tues: Vyse x3, Omen x2, Neon x1, Iso x1, Sova x1
+
+Meeri3333#7634 | kills=8 | agent le plus tue=Raze x3
+  top agents tues: Raze x3, Cypher x2, Waylay x1, Chamber x1, Clove x1
+
+NONO#6954 | kills=8 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Fade x2, Clove x2, Deadlock x1, Sova x1
+
+Okami#667 | kills=8 | agent le plus tue=Clove x3
+  top agents tues: Clove x3, Cypher x2, Tejo x2, Breach x1
+
+PTT Bitoniau#7094 | kills=8 | agent le plus tue=Brimstone x3
+  top agents tues: Brimstone x3, Jett x2, Sova x2, Chamber x1
+
+Pain#haaaa | kills=8 | agent le plus tue=Veto x3
+  top agents tues: Veto x3, Waylay x2, Fade x2, Iso x1
+
+Sen SAM#3639 | kills=8 | agent le plus tue=Cypher x4
+  top agents tues: Cypher x4, Jett x2, Astra x1, Reyna x1
+
+SlipRomantique#Slip | kills=8 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Deadlock x3, Miks x2
+
+Spirit#2110 | kills=8 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Phoenix x2, Omen x1, Gekko x1, Veto x1
+
+TataneFarhan#JSGAY | kills=8 | agent le plus tue=Skye x3
+  top agents tues: Skye x3, Raze x3, Neon x1, Chamber x1
+
+ThunderfART#fART | kills=8 | agent le plus tue=Brimstone x3
+  top agents tues: Brimstone x3, Clove x2, Sage x2, Tejo x1
+
+Urmel#111 | kills=8 | agent le plus tue=Omen x2
+  top agents tues: Omen x2, Neon x2, Iso x2, Sage x1, Fade x1
+
+V1TAL#eepy | kills=8 | agent le plus tue=Raze x2
+  top agents tues: Raze x2, Iso x2, Jett x2, Harbor x1, Chamber x1
+
+Vexyrt#0000 | kills=8 | agent le plus tue=Skye x3
+  top agents tues: Skye x3, Yoru x2, Iso x2, Brimstone x1
+
+YEKHJZ#1023嘟 | kills=8 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, Sova x2, Deadlock x1, Fade x1
+
+Zephys#69696 | kills=8 | agent le plus tue=Neon x3
+  top agents tues: Neon x3, Harbor x2, Phoenix x1, Veto x1, Jett x1
+
+babannepatakayan#913 | kills=8 | agent le plus tue=Phoenix x4
+  top agents tues: Phoenix x4, Jett x2, Miks x1, Veto x1
+
+farm lack#1942 | kills=8 | agent le plus tue=Killjoy x3
+  top agents tues: Killjoy x3, Cypher x2, Tejo x1, Breach x1, Phoenix x1
+
+fresh#0009 | kills=8 | agent le plus tue=Astra x3
+  top agents tues: Astra x3, Omen x2, Yoru x1, KAY/O x1, Skye x1
+
+headbandKlay#0003 | kills=8 | agent le plus tue=Brimstone x2
+  top agents tues: Brimstone x2, Yoru x2, Vyse x2, Viper x1, Phoenix x1
+
+just daniel#999 | kills=8 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Skye x2, Fade x2, Viper x1
+
+locobaby#EUW | kills=8 | agent le plus tue=Fade x3
+  top agents tues: Fade x3, Sova x2, KAY/O x2, Cypher x1
+
+methadone#40mg | kills=8 | agent le plus tue=Waylay x3
+  top agents tues: Waylay x3, Miks x2, Raze x1, Skye x1, Fade x1
+
+nomohigga#0000 | kills=8 | agent le plus tue=Clove x3
+  top agents tues: Clove x3, Omen x2, Brimstone x2, Chamber x1
+
+pundik#1905 | kills=8 | agent le plus tue=Clove x3
+  top agents tues: Clove x3, Fade x2, Phoenix x2, Jett x1
+
+rice bunnies#212 | kills=8 | agent le plus tue=Miks x4
+  top agents tues: Miks x4, Viper x1, Jett x1, Iso x1, Gekko x1
+
+tachy#3026 | kills=8 | agent le plus tue=Raze x3
+  top agents tues: Raze x3, Jett x3, Veto x1, Yoru x1
+
+yuglishotaf7#5450 | kills=8 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Omen x2, Chamber x2, Tejo x1
+
+ßan#mee | kills=8 | agent le plus tue=Breach x4
+  top agents tues: Breach x4, Chamber x1, Brimstone x1, Jett x1, Sova x1
+
+мяукни#mommy | kills=8 | agent le plus tue=Iso x3
+  top agents tues: Iso x3, Yoru x2, Breach x1, Vyse x1, Raze x1
+
+竈門 禰豆子#アキラ | kills=8 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Breach x2, Sage x2, Yoru x1, Gekko x1
+
+12angryburgers#8600 | kills=7 | agent le plus tue=Brimstone x2
+  top agents tues: Brimstone x2, Sage x2, Killjoy x1, Skye x1, Deadlock x1
+
+BIGIBIGILAU#5848 | kills=7 | agent le plus tue=Deadlock x3
+  top agents tues: Deadlock x3, KAY/O x1, Brimstone x1, Astra x1, Phoenix x1
+
+Clav121#EUW | kills=7 | agent le plus tue=Tejo x4
+  top agents tues: Tejo x4, Clove x2, KAY/O x1
+
+DemGorlsAintLoya#Gorls | kills=7 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Neon x2, Iso x1, Omen x1, Sage x1
+
+FrazerisDAboss#BOSS | kills=7 | agent le plus tue=Cypher x2
+  top agents tues: Cypher x2, Chamber x2, Yoru x1, Clove x1, Sova x1
+
+GabberGibby19#3456 | kills=7 | agent le plus tue=Brimstone x3
+  top agents tues: Brimstone x3, Breach x1, Deadlock x1, Phoenix x1, Fade x1
+
+Gugusse86#EFHF | kills=7 | agent le plus tue=Neon x4
+  top agents tues: Neon x4, Chamber x1, Gekko x1, Skye x1
+
+Harry#2PAC | kills=7 | agent le plus tue=Killjoy x3
+  top agents tues: Killjoy x3, Astra x3, Phoenix x1
+
+IWhiffForWomen#Mika | kills=7 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Brimstone x3, Raze x1
+
+JOGUE#1401 | kills=7 | agent le plus tue=Skye x2
+  top agents tues: Skye x2, Reyna x2, Neon x1, Jett x1, Miks x1
+
+KODA1020#EUW | kills=7 | agent le plus tue=Killjoy x2
+  top agents tues: Killjoy x2, Iso x2, Skye x2, Phoenix x1
+
+Mial#6996 | kills=7 | agent le plus tue=Viper x3
+  top agents tues: Viper x3, Waylay x2, Fade x1, Iso x1
+
+Moesenmoerser#UWU | kills=7 | agent le plus tue=Sova x5
+  top agents tues: Sova x5, Iso x1, Reyna x1
+
+Nil1001#8447 | kills=7 | agent le plus tue=Chamber x4
+  top agents tues: Chamber x4, Sova x2, Sage x1
+
+Papa hat das#AUBGN | kills=7 | agent le plus tue=Miks x3
+  top agents tues: Miks x3, Jett x2, Chamber x1, Skye x1
+
+R4tAtAk#30769 | kills=7 | agent le plus tue=Raze x4
+  top agents tues: Raze x4, Clove x2, Harbor x1
+
+RealBackSheep#Ninj4 | kills=7 | agent le plus tue=Sova x3
+  top agents tues: Sova x3, Clove x2, Cypher x1, Yoru x1
+
+Ri1min#шнек | kills=7 | agent le plus tue=Cypher x3
+  top agents tues: Cypher x3, Breach x2, Fade x1, Clove x1
+
+SaMo#1357 | kills=7 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Sova x2, Deadlock x1, Jett x1
+
+Simmy4k#EUW | kills=7 | agent le plus tue=Cypher x3
+  top agents tues: Cypher x3, Phoenix x2, Skye x2
+
+Skai#doo | kills=7 | agent le plus tue=Skye x2
+  top agents tues: Skye x2, Killjoy x2, Sage x1, Deadlock x1, Brimstone x1
+
+UwU#rox | kills=7 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Reyna x2, Jett x1, Chamber x1, Waylay x1
+
+XE Th3 N0KK#00000 | kills=7 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Miks x3, Chamber x1
+
+Xtml#3703 | kills=7 | agent le plus tue=Sage x2
+  top agents tues: Sage x2, Neon x2, Jett x1, Breach x1, Reyna x1
+
+afn only w#mufin | kills=7 | agent le plus tue=Clove x3
+  top agents tues: Clove x3, Vyse x2, Phoenix x1, KAY/O x1
+
+ahahablee#2283 | kills=7 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Iso x2, Waylay x2, Sage x1
+
+freeppalestine#123 | kills=7 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Veto x2, Iso x2
+
+godi#70422 | kills=7 | agent le plus tue=Gekko x2
+  top agents tues: Gekko x2, Astra x2, Chamber x1, Yoru x1, Omen x1
+
+hey hi hello#nico | kills=7 | agent le plus tue=Veto x3
+  top agents tues: Veto x3, KAY/O x1, Breach x1, Harbor x1, Fade x1
+
+jawjia#25300 | kills=7 | agent le plus tue=Chamber x3
+  top agents tues: Chamber x3, Veto x2, Jett x1, Raze x1
+
+maze#7235 | kills=7 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Iso x2, Miks x2
+
+mmadeintyo#EUW | kills=7 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Chamber x2, Harbor x2, Raze x1
+
+nekoukej#1664 | kills=7 | agent le plus tue=Omen x3
+  top agents tues: Omen x3, Yoru x2, Reyna x1, Vyse x1
+
+noha is jouwish#0666 | kills=7 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Neon x3, KAY/O x1
+
+one of wun#5050 | kills=7 | agent le plus tue=Phoenix x3
+  top agents tues: Phoenix x3, Jett x2, Reyna x1, Neon x1
+
+plink#knilp | kills=7 | agent le plus tue=Raze x2
+  top agents tues: Raze x2, Viper x2, Yoru x2, Skye x1
+
+qBeriix#nobod | kills=7 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Neon x2, Sage x2, Omen x1
+
+spRAYO#prayo | kills=7 | agent le plus tue=Gekko x3
+  top agents tues: Gekko x3, Reyna x2, Tejo x1, Cypher x1
+
+t0mmzzz#1241 | kills=7 | agent le plus tue=Omen x2
+  top agents tues: Omen x2, Jett x2, Chamber x1, Skye x1, Deadlock x1
+
+xCafé85#EUW | kills=7 | agent le plus tue=Veto x2
+  top agents tues: Veto x2, Jett x2, Cypher x1, Harbor x1, Neon x1
+
+xphilip92x#EUNE | kills=7 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Killjoy x2, Veto x1, Skye x1
+
+宫商角徵羽#13140 | kills=7 | agent le plus tue=Fade x2
+  top agents tues: Fade x2, Harbor x2, KAY/O x1, Breach x1, Veto x1
+
+BayHarborButcher#7777 | kills=6 | agent le plus tue=Gekko x2
+  top agents tues: Gekko x2, Yoru x2, Sage x1, Breach x1
+
+CNCbunni#hmm | kills=6 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Raze x2, Veto x1, Jett x1
+
+COtter#1887 | kills=6 | agent le plus tue=Vyse x2
+  top agents tues: Vyse x2, Fade x2, Veto x2
+
+DeinAistZueng#1871 | kills=6 | agent le plus tue=Breach x2
+  top agents tues: Breach x2, Harbor x1, Veto x1, Fade x1, Gekko x1
+
+Ercantzz#tanga | kills=6 | agent le plus tue=Deadlock x2
+  top agents tues: Deadlock x2, Veto x1, Phoenix x1, Yoru x1, Cypher x1
+
+Garbage Collecto#Love | kills=6 | agent le plus tue=Killjoy x2
+  top agents tues: Killjoy x2, Waylay x1, Reyna x1, Clove x1, Astra x1
+
+GemaltO#GEM83 | kills=6 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Reyna x2, Raze x2
+
+GoSOLOSayYOLO#LFT | kills=6 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Fade x1, Cypher x1, Vyse x1
+
+GolDAce#6914 | kills=6 | agent le plus tue=Brimstone x2
+  top agents tues: Brimstone x2, Tejo x2, Skye x1, Cypher x1
+
+Gru#9155 | kills=6 | agent le plus tue=Iso x3
+  top agents tues: Iso x3, Cypher x2, Miks x1
+
+Icyy#cute | kills=6 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Iso x2, Gekko x1
+
+Ikrekdienoob#2740 | kills=6 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Killjoy x2, Clove x1, Skye x1
+
+Ippy#2002 | kills=6 | agent le plus tue=Phoenix x3
+  top agents tues: Phoenix x3, Waylay x2, Jett x1
+
+OH gotaga#THwin | kills=6 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Brimstone x2, Breach x1
+
+PalatroO#5217 | kills=6 | agent le plus tue=Cypher x2
+  top agents tues: Cypher x2, Jett x2, Breach x1, Tejo x1
+
+Prometheus2745#GRC | kills=6 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Waylay x2, Chamber x1, Breach x1
+
+QKie#luk1 | kills=6 | agent le plus tue=Omen x2
+  top agents tues: Omen x2, KAY/O x2, Chamber x1, Skye x1
+
+R2D2#1635 | kills=6 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Chamber x2, Jett x1, Sova x1
+
+Reo Sensei#11111 | kills=6 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Sage x2, Jett x1, Fade x1
+
+Sad#V0ID | kills=6 | agent le plus tue=Fade x2
+  top agents tues: Fade x2, Phoenix x2, KAY/O x1, Vyse x1
+
+TC マヌエル#187 | kills=6 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Omen x2, Waylay x1
+
+TheDiamondSquidy#3006 | kills=6 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Clove x1, Neon x1, Fade x1, Deadlock x1
+
+TurkishDelight#4540 | kills=6 | agent le plus tue=Jett x3
+  top agents tues: Jett x3, Skye x2, Reyna x1
+
+VALDEPORT#BOAT | kills=6 | agent le plus tue=Waylay x2
+  top agents tues: Waylay x2, Tejo x2, Clove x1, Reyna x1
+
+WheresYourHeadAt#creep | kills=6 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Neon x2, Reyna x1, Cypher x1
+
+YUJIN#M8WIN | kills=6 | agent le plus tue=Yoru x3
+  top agents tues: Yoru x3, Skye x2, Chamber x1
+
+adamkosifeli#ad7ms | kills=6 | agent le plus tue=Waylay x3
+  top agents tues: Waylay x3, Fade x2, Cypher x1
+
+alcadeo#9774 | kills=6 | agent le plus tue=Sage x2
+  top agents tues: Sage x2, Chamber x1, Miks x1, Gekko x1, Phoenix x1
+
+frangavedu#1997 | kills=6 | agent le plus tue=Sage x2
+  top agents tues: Sage x2, Reyna x1, Harbor x1, Phoenix x1, Yoru x1
+
+juuaanquii#007 | kills=6 | agent le plus tue=Sage x3
+  top agents tues: Sage x3, Omen x2, Reyna x1
+
+kostadin#77777 | kills=6 | agent le plus tue=Raze x2
+  top agents tues: Raze x2, Vyse x2, Breach x1, Iso x1
+
+mercedes lover#c63s | kills=6 | agent le plus tue=Gekko x2
+  top agents tues: Gekko x2, Sage x1, Yoru x1, Neon x1, Veto x1
+
+pillager#hrrrr | kills=6 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Breach x2, Gekko x1, Neon x1
+
+pink#G59 | kills=6 | agent le plus tue=Iso x3
+  top agents tues: Iso x3, Cypher x2, Gekko x1
+
+pompompurin#BLEP | kills=6 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Jett x1, Clove x1, Phoenix x1, Yoru x1
+
+skibidi nga 21cm#hooba | kills=6 | agent le plus tue=Waylay x2
+  top agents tues: Waylay x2, Clove x2, Chamber x2
+
+slaya#0001 | kills=6 | agent le plus tue=Skye x2
+  top agents tues: Skye x2, Chamber x1, KAY/O x1, Jett x1, Omen x1
+
+smsmexe#999 | kills=6 | agent le plus tue=Miks x2
+  top agents tues: Miks x2, Jett x1, Fade x1, Reyna x1, Sage x1
+
+suicd#IRL | kills=6 | agent le plus tue=Harbor x2
+  top agents tues: Harbor x2, Breach x1, Waylay x1, Sova x1, Neon x1
+
+typeonegative#277 | kills=6 | agent le plus tue=Omen x2
+  top agents tues: Omen x2, Chamber x2, Reyna x1, Phoenix x1
+
+ケンゾー#May | kills=6 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Clove x1, Neon x1, Sage x1, Killjoy x1
+
+AkisSpikis#AkBOK | kills=5 | agent le plus tue=Omen x2
+  top agents tues: Omen x2, Reyna x1, Deadlock x1, Raze x1
+
+Asahi#2758 | kills=5 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Chamber x1, Raze x1, Sova x1
+
+Avocados#2653 | kills=5 | agent le plus tue=Skye x2
+  top agents tues: Skye x2, Omen x1, Gekko x1, Chamber x1
+
+BabySpank#Spank | kills=5 | agent le plus tue=Sage x2
+  top agents tues: Sage x2, Astra x2, Clove x1
+
+BestWaifuZoro#007 | kills=5 | agent le plus tue=Sage x2
+  top agents tues: Sage x2, Jett x1, Reyna x1, Deadlock x1
+
+Ezio#hoi | kills=5 | agent le plus tue=Cypher x3
+  top agents tues: Cypher x3, Astra x1, Reyna x1
+
+FRUMSNAB#DZD | kills=5 | agent le plus tue=Vyse x2
+  top agents tues: Vyse x2, Veto x1, Phoenix x1, KAY/O x1
+
+Fabienlebandit#1649 | kills=5 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Breach x1, Reyna x1, Jett x1
+
+Faltaix#275 | kills=5 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Omen x2, Reyna x1
+
+GHARRAD#UL gg | kills=5 | agent le plus tue=Reyna x4
+  top agents tues: Reyna x4, KAY/O x1
+
+Goofy#LMFAO | kills=5 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Chamber x1, Jett x1, Veto x1
+
+Intercorn#1337 | kills=5 | agent le plus tue=Breach x2
+  top agents tues: Breach x2, Gekko x1, Cypher x1, Sova x1
+
+KIRA#xCLS | kills=5 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Sova x1, Deadlock x1, Fade x1
+
+Kame4#EUNE | kills=5 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Chamber x2, Raze x1
+
+Kapitän von Nick#394 | kills=5 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Viper x2, Chamber x1
+
+LeCaillou95#FR95 | kills=5 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Gekko x2, Jett x1
+
+Marocks#marok | kills=5 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Harbor x1, Breach x1, Phoenix x1
+
+Mireu#9043 | kills=5 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Cypher x1, Reyna x1, Iso x1
+
+MonkyFonky#RAP | kills=5 | agent le plus tue=Tejo x2
+  top agents tues: Tejo x2, Clove x2, KAY/O x1
+
+NdyAA#1967 | kills=5 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Omen x1, Deadlock x1, Jett x1
+
+PLWDKarolek#777 | kills=5 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Fade x1, Jett x1, Vyse x1
+
+Paskuda#9999 | kills=5 | agent le plus tue=Raze x3
+  top agents tues: Raze x3, Astra x1, Brimstone x1
+
+RNX Yanis#RNX | kills=5 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Tejo x1, Phoenix x1, Neon x1
+
+TaDas1s#4876 | kills=5 | agent le plus tue=Gekko x2
+  top agents tues: Gekko x2, Viper x2, Jett x1
+
+TheMuffinMan#2319 | kills=5 | agent le plus tue=Brimstone x3
+  top agents tues: Brimstone x3, Phoenix x2
+
+Valravn#vlr | kills=5 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Omen x2, Sova x1
+
+White Panther#69420 | kills=5 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Killjoy x2, Jett x1
+
+Z9 thelios#667 | kills=5 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Tejo x1, Jett x1, Breach x1
+
+bubu#bear1 | kills=5 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Reyna x2, Killjoy x1
+
+cayy#3006 | kills=5 | agent le plus tue=Gekko x1
+  top agents tues: Gekko x1, Waylay x1, Veto x1, Omen x1, Yoru x1
+
+eucaryote#0000 | kills=5 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Jett x2, Skye x1
+
+farm glizsdov#merge | kills=5 | agent le plus tue=Cypher x2
+  top agents tues: Cypher x2, Breach x2, Tejo x1
+
+icecreamsmasher#8400 | kills=5 | agent le plus tue=Vyse x1
+  top agents tues: Vyse x1, Yoru x1, Breach x1, Raze x1, Iso x1
+
+kafka#eli | kills=5 | agent le plus tue=Waylay x3
+  top agents tues: Waylay x3, Reyna x1, Phoenix x1
+
+kikinhho#TEITA | kills=5 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Chamber x1, Gekko x1, Jett x1
+
+kornelito39#7164 | kills=5 | agent le plus tue=Sova x1
+  top agents tues: Sova x1, Iso x1, Reyna x1, Veto x1, Killjoy x1
+
+mekcus#1818 | kills=5 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, KAY/O x1, Omen x1, Raze x1
+
+princess poppy#CZECH | kills=5 | agent le plus tue=Iso x2
+  top agents tues: Iso x2, Omen x2, Yoru x1
+
+suggy#nathn | kills=5 | agent le plus tue=Omen x4
+  top agents tues: Omen x4, Phoenix x1
+
+szakira#127 | kills=5 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Breach x1, Raze x1, Neon x1
+
+toromi hearts#000 | kills=5 | agent le plus tue=Fade x2
+  top agents tues: Fade x2, Veto x1, Breach x1, Harbor x1
+
+umbreon#mleh | kills=5 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Jett x2, Neon x1
+
+الحمصاني#4855 | kills=5 | agent le plus tue=Astra x2
+  top agents tues: Astra x2, Yoru x1, Raze x1, Vyse x1
+
+トライハード本#0000 | kills=5 | agent le plus tue=Miks x2
+  top agents tues: Miks x2, Breach x1, Vyse x1, Jett x1
+
+2145263765214325#fall | kills=4 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Jett x1, Veto x1
+
+ADTPanda#9259 | kills=4 | agent le plus tue=Harbor x1
+  top agents tues: Harbor x1, Chamber x1, Omen x1, Skye x1
+
+Apfelsaft#11111 | kills=4 | agent le plus tue=Yoru x1
+  top agents tues: Yoru x1, Skye x1, Viper x1, Raze x1
+
+Balor#EIRE | kills=4 | agent le plus tue=Neon x1
+  top agents tues: Neon x1, Reyna x1, Deadlock x1, Jett x1
+
+CIGOJ#wow | kills=4 | agent le plus tue=Omen x4
+  top agents tues: Omen x4
+
+Careless#15722 | kills=4 | agent le plus tue=Neon x2
+  top agents tues: Neon x2, Veto x1, Sage x1
+
+D A R K#fd1 | kills=4 | agent le plus tue=Fade x2
+  top agents tues: Fade x2, Gekko x1, Veto x1
+
+DGamet#DEV | kills=4 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Vyse x1, Iso x1
+
+DarkDiedDeath#Death | kills=4 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Reyna x1, Deadlock x1
+
+DedyLot#9216 | kills=4 | agent le plus tue=Raze x1
+  top agents tues: Raze x1, Gekko x1, Breach x1, Yoru x1
+
+Dominhiq#domca | kills=4 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Clove x1, Sova x1
+
+E corp Lover#Saul | kills=4 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Sage x1
+
+EpsyPok#29666 | kills=4 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Reyna x1, Neon x1
+
+HannahMorgana#dsny | kills=4 | agent le plus tue=Phoenix x2
+  top agents tues: Phoenix x2, Tejo x1, Neon x1
+
+Heavenly#Inf | kills=4 | agent le plus tue=Cypher x2
+  top agents tues: Cypher x2, Veto x1, Astra x1
+
+JeanJoester#bean | kills=4 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Reyna x2
+
+Krispy09#1999 | kills=4 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Veto x2
+
+MSA Ruling#4736 | kills=4 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Raze x1, Viper x1
+
+Mama mia#0003 | kills=4 | agent le plus tue=Fade x2
+  top agents tues: Fade x2, Clove x1, Neon x1
+
+Max#67420 | kills=4 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Sage x1, Gekko x1
+
+MinoriNao#762 | kills=4 | agent le plus tue=Fade x1
+  top agents tues: Fade x1, Iso x1, Killjoy x1, Skye x1
+
+Mokhtar05#0619 | kills=4 | agent le plus tue=Breach x3
+  top agents tues: Breach x3, Waylay x1
+
+OriGinS#Down | kills=4 | agent le plus tue=Raze x1
+  top agents tues: Raze x1, Neon x1, Sova x1, Chamber x1
+
+PadaoneKenobi#EUW | kills=4 | agent le plus tue=Waylay x1
+  top agents tues: Waylay x1, Reyna x1, Deadlock x1, Viper x1
+
+Piliono#EUW | kills=4 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Chamber x1, Waylay x1
+
+Pypota#4451 | kills=4 | agent le plus tue=Breach x2
+  top agents tues: Breach x2, Jett x1, Miks x1
+
+SBRUCCHICCHIATO#013 | kills=4 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Breach x1, Fade x1
+
+SimonLtm#simi | kills=4 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Clove x2
+
+Spearhead995#JSCL | kills=4 | agent le plus tue=Jett x1
+  top agents tues: Jett x1, Killjoy x1, Skye x1, Neon x1
+
+Spuncle#6741 | kills=4 | agent le plus tue=Reyna x3
+  top agents tues: Reyna x3, Viper x1
+
+SuffeGoon#RAHHH | kills=4 | agent le plus tue=Sova x2
+  top agents tues: Sova x2, Reyna x1, Viper x1
+
+Thombas#EUW | kills=4 | agent le plus tue=Cypher x2
+  top agents tues: Cypher x2, Clove x1, Yoru x1
+
+Unknown#Unknown | kills=4 | agent le plus tue=Miks x4
+  top agents tues: Miks x4
+
+Yamii#00006 | kills=4 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Gekko x1, Neon x1
+
+boykisser#seme | kills=4 | agent le plus tue=Sage x2
+  top agents tues: Sage x2, Clove x2
+
+bunipaws1#551 | kills=4 | agent le plus tue=Killjoy x2
+  top agents tues: Killjoy x2, Yoru x1, Reyna x1
+
+dumber#miu | kills=4 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Clove x1, Phoenix x1
+
+hauntr#inaj | kills=4 | agent le plus tue=Harbor x2
+  top agents tues: Harbor x2, Phoenix x1, Neon x1
+
+kazuha#7378 | kills=4 | agent le plus tue=Waylay x2
+  top agents tues: Waylay x2, Cypher x1, Clove x1
+
+lallogum#eeeee | kills=4 | agent le plus tue=Sage x1
+  top agents tues: Sage x1, Neon x1, Waylay x1, Veto x1
+
+louis#XJP0 | kills=4 | agent le plus tue=Deadlock x1
+  top agents tues: Deadlock x1, Reyna x1, Sage x1, Neon x1
+
+matapayas123#99999 | kills=4 | agent le plus tue=Iso x2
+  top agents tues: Iso x2, Omen x1, Sage x1
+
+mimikyu#3950 | kills=4 | agent le plus tue=Omen x1
+  top agents tues: Omen x1, Brimstone x1, Sova x1, Astra x1
+
+monfreak#BAWEL | kills=4 | agent le plus tue=Jett x2
+  top agents tues: Jett x2, Neon x1, Phoenix x1
+
+shi0no#1421 | kills=4 | agent le plus tue=Yoru x1
+  top agents tues: Yoru x1, Waylay x1, Veto x1, Omen x1
+
+tromb65#4100 | kills=4 | agent le plus tue=Waylay x1
+  top agents tues: Waylay x1, Iso x1, Tejo x1, Chamber x1
+
+wing#dih | kills=4 | agent le plus tue=Clove x1
+  top agents tues: Clove x1, Brimstone x1, Tejo x1, Chamber x1
+
+ヘカーテ#ONZE | kills=4 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Breach x1, Sage x1
+
+빈센트 Ψ#2705 | kills=4 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Veto x1, Gekko x1
+
+AtyPrimE#EUW | kills=3 | agent le plus tue=Astra x1
+  top agents tues: Astra x1, Tejo x1, Brimstone x1
+
+Eissa69#3250 | kills=3 | agent le plus tue=Neon x1
+  top agents tues: Neon x1, Clove x1, Phoenix x1
+
+Erza#1427 | kills=3 | agent le plus tue=Deadlock x2
+  top agents tues: Deadlock x2, Cypher x1
+
+GOJO#XG90 | kills=3 | agent le plus tue=Iso x2
+  top agents tues: Iso x2, Brimstone x1
+
+Gabriel#swag | kills=3 | agent le plus tue=Reyna x2
+  top agents tues: Reyna x2, Clove x1
+
+Hxli#2305 | kills=3 | agent le plus tue=Phoenix x1
+  top agents tues: Phoenix x1, Deadlock x1, KAY/O x1
+
+IMA#1212 | kills=3 | agent le plus tue=Clove x2
+  top agents tues: Clove x2, Reyna x1
+
+Im Fvcking Tired#Sleep | kills=3 | agent le plus tue=Skye x1
+  top agents tues: Skye x1, Harbor x1, Chamber x1
+
+Killerbee#murka | kills=3 | agent le plus tue=Deadlock x2
+  top agents tues: Deadlock x2, Jett x1
+
+Lady and a cramp#444 | kills=3 | agent le plus tue=Chamber x2
+  top agents tues: Chamber x2, Iso x1
+
+Lo0kupCz#5110 | kills=3 | agent le plus tue=Sage x1
+  top agents tues: Sage x1, Reyna x1, Phoenix x1
+
+MO23#7254 | kills=3 | agent le plus tue=Waylay x1
+  top agents tues: Waylay x1, Gekko x1, Raze x1
+
+Madalina#6907 | kills=3 | agent le plus tue=Waylay x1
+  top agents tues: Waylay x1, Phoenix x1, Chamber x1
+
+Mattaitas#4024 | kills=3 | agent le plus tue=Yoru x2
+  top agents tues: Yoru x2, Phoenix x1
+
+Naxy#CHAVO | kills=3 | agent le plus tue=Reyna x1
+  top agents tues: Reyna x1, Jett x1, Fade x1
+
+Rockcube123#8363 | kills=3 | agent le plus tue=Vyse x1
+  top agents tues: Vyse x1, Chamber x1, Gekko x1
+
+Sakutarou98#EUNE | kills=3 | agent le plus tue=Breach x1
+  top agents tues: Breach x1, Neon x1, Sage x1
+
+TOFT#4000 | kills=3 | agent le plus tue=Skye x1
+  top agents tues: Skye x1, KAY/O x1, Jett x1
+
+Tea#SMG | kills=3 | agent le plus tue=Harbor x2
+  top agents tues: Harbor x2, KAY/O x1
+
+TheBINisCalling#12345 | kills=3 | agent le plus tue=Fade x1
+  top agents tues: Fade x1, Skye x1, Phoenix x1
+
+TheDavidsn#5337 | kills=3 | agent le plus tue=Reyna x1
+  top agents tues: Reyna x1, Neon x1, Jett x1
+
+Tonka5#9368 | kills=3 | agent le plus tue=Waylay x1
+  top agents tues: Waylay x1, Iso x1, Neon x1
+
+Vujke#5023 | kills=3 | agent le plus tue=Breach x1
+  top agents tues: Breach x1, Sova x1, Harbor x1
+
+alucard#Gidle | kills=3 | agent le plus tue=Viper x1
+  top agents tues: Viper x1, Veto x1, Fade x1
+
+f1shy#0115 | kills=3 | agent le plus tue=Brimstone x1
+  top agents tues: Brimstone x1, Chamber x1, Tejo x1
+
+farm gass#2114 | kills=3 | agent le plus tue=Breach x1
+  top agents tues: Breach x1, Killjoy x1, Cypher x1
+
+impierce#2207 | kills=3 | agent le plus tue=Sage x1
+  top agents tues: Sage x1, Jett x1, Neon x1
+
+kac2#2222 | kills=3 | agent le plus tue=Yoru x1
+  top agents tues: Yoru x1, Waylay x1, Raze x1
+
+koanjinn#2311 | kills=3 | agent le plus tue=Waylay x1
+  top agents tues: Waylay x1, Deadlock x1, Fade x1
+
+kızıl kurt#0006 | kills=3 | agent le plus tue=Skye x2
+  top agents tues: Skye x2, Reyna x1
+
+llcasca#casca | kills=3 | agent le plus tue=Raze x2
+  top agents tues: Raze x2, Deadlock x1
+
+seli#Noble | kills=3 | agent le plus tue=Chamber x1
+  top agents tues: Chamber x1, Gekko x1, Astra x1
+
+squiffze#06969 | kills=3 | agent le plus tue=Tejo x2
+  top agents tues: Tejo x2, Brimstone x1
+
+stormbros#EUW | kills=3 | agent le plus tue=Phoenix x1
+  top agents tues: Phoenix x1, Skye x1, Iso x1
+
+ぜつ Zetsu#N1n | kills=3 | agent le plus tue=Waylay x2
+  top agents tues: Waylay x2, Neon x1
+
+牢mo#5555 | kills=3 | agent le plus tue=Viper x2
+  top agents tues: Viper x2, Fade x1
+
+Top agents -> joueurs qui les tuent le plus
+
+Jett | morts enregistrees=8257 | top killer=demooo#0000 x703
+  top killers: demooo#0000 x703, Kaisen#9999 x475, Lox#728 x353, Hallux goûtu#MIAM x327, Natew#EUW x308, Xern0#EUW x307, Lagia#0102 x286, Ang3lFall#003 x283
+
+Omen | morts enregistrees=6082 | top killer=demooo#0000 x337
+  top killers: demooo#0000 x337, Lox#728 x202, Hallux goûtu#MIAM x171, Kaisen#9999 x133, Lagia#0102 x133, Natew#EUW x132, Xern0#EUW x129, 3ceraptor#EUW x80
+
+Skye | morts enregistrees=5346 | top killer=Lox#728 x274
+  top killers: Lox#728 x274, demooo#0000 x223, Hallux goûtu#MIAM x209, Natew#EUW x200, Lagia#0102 x151, Xern0#EUW x131, Kaisen#9999 x130, Gabriel#sau6 x82
+
+Sage | morts enregistrees=4032 | top killer=demooo#0000 x405
+  top killers: demooo#0000 x405, Kaisen#9999 x265, Lox#728 x219, Lagia#0102 x211, Hallux goûtu#MIAM x210, Natew#EUW x192, 3ceraptor#EUW x176, Xern0#EUW x106
+
+Cypher | morts enregistrees=3770 | top killer=Kaisen#9999 x193
+  top killers: Kaisen#9999 x193, demooo#0000 x184, Lox#728 x114, 3ceraptor#EUW x102, Hallux goûtu#MIAM x101, Lagia#0102 x90, Natew#EUW x65, Snakefingers#6969 x48
+
+Chamber | morts enregistrees=3703 | top killer=demooo#0000 x482
+  top killers: demooo#0000 x482, Lagia#0102 x323, Kaisen#9999 x274, Lox#728 x251, Hallux goûtu#MIAM x229, Natew#EUW x185, Ang3lFall#003 x149, Xern0#EUW x130
+
+Neon | morts enregistrees=3343 | top killer=demooo#0000 x433
+  top killers: demooo#0000 x433, Hallux goûtu#MIAM x307, Lox#728 x286, Kaisen#9999 x259, Lagia#0102 x204, Ang3lFall#003 x147, Natew#EUW x140, Xern0#EUW x139
+
+Reyna | morts enregistrees=3343 | top killer=demooo#0000 x362
+  top killers: demooo#0000 x362, Lagia#0102 x314, Hallux goûtu#MIAM x216, Lox#728 x196, 3ceraptor#EUW x192, Kaisen#9999 x152, Xern0#EUW x143, Ang3lFall#003 x132
+
+Miks | morts enregistrees=3230 | top killer=demooo#0000 x359
+  top killers: demooo#0000 x359, Lagia#0102 x319, Kaisen#9999 x312, Lox#728 x205, Natew#EUW x168, Hallux goûtu#MIAM x148, Ang3lFall#003 x114, Xern0#EUW x91
+
+Raze | morts enregistrees=3005 | top killer=demooo#0000 x232
+  top killers: demooo#0000 x232, Lox#728 x182, Hallux goûtu#MIAM x101, Ang3lFall#003 x97, Lagia#0102 x96, 3ceraptor#EUW x82, Ben1ØLaden#Pog x72, Kaisen#9999 x71
+
+Clove | morts enregistrees=2989 | top killer=demooo#0000 x330
+  top killers: demooo#0000 x330, Kaisen#9999 x244, Lox#728 x238, Hallux goûtu#MIAM x206, Lagia#0102 x205, 3ceraptor#EUW x183, Ang3lFall#003 x129, Ben1ØLaden#Pog x101
+
+Phoenix | morts enregistrees=2564 | top killer=demooo#0000 x306
+  top killers: demooo#0000 x306, Kaisen#9999 x262, Lagia#0102 x219, Hallux goûtu#MIAM x200, 3ceraptor#EUW x137, Lox#728 x131, Natew#EUW x122, Ang3lFall#003 x86
+
+Deadlock | morts enregistrees=2152 | top killer=demooo#0000 x222
+  top killers: demooo#0000 x222, Lagia#0102 x153, Lox#728 x147, Kaisen#9999 x142, Hallux goûtu#MIAM x138, Ang3lFall#003 x76, Natew#EUW x73, HodeoFachkraft#8697 x45
+
+Tejo | morts enregistrees=2134 | top killer=Lagia#0102 x171
+  top killers: Lagia#0102 x171, demooo#0000 x134, Natew#EUW x95, Kaisen#9999 x83, 3ceraptor#EUW x73, Gottlos#1111 x63, t0ni#7600x x45, 王 林#1207 x42
+
+Gekko | morts enregistrees=1906 | top killer=demooo#0000 x199
+  top killers: demooo#0000 x199, Kaisen#9999 x163, Hallux goûtu#MIAM x101, Ang3lFall#003 x90, 3ceraptor#EUW x85, Lagia#0102 x76, Natew#EUW x75, Lox#728 x64
+
+Breach | morts enregistrees=1882 | top killer=demooo#0000 x214
+  top killers: demooo#0000 x214, Hallux goûtu#MIAM x86, Ang3lFall#003 x79, Kaisen#9999 x77, Xern0#EUW x75, Lagia#0102 x74, TANGGOL#TANGS x64, Lox#728 x60
+
+KAY/O | morts enregistrees=1803 | top killer=Lox#728 x198
+  top killers: Lox#728 x198, Lagia#0102 x144, demooo#0000 x139, Natew#EUW x130, Kaisen#9999 x109, autostopom#al7qp x56, Gabriel#sau6 x56, Lux Exodus#balou x55
+
+Sova | morts enregistrees=1757 | top killer=demooo#0000 x248
+  top killers: demooo#0000 x248, Lagia#0102 x166, Kaisen#9999 x106, Lox#728 x105, Hallux goûtu#MIAM x100, Ang3lFall#003 x65, Xern0#EUW x56, Natew#EUW x55
+
+Fade | morts enregistrees=1751 | top killer=demooo#0000 x216
+  top killers: demooo#0000 x216, Lox#728 x144, Kaisen#9999 x132, Natew#EUW x101, Hallux goûtu#MIAM x98, Lagia#0102 x93, 3ceraptor#EUW x65, Ang3lFall#003 x63
+
+Brimstone | morts enregistrees=1504 | top killer=Lox#728 x128
+  top killers: Lox#728 x128, Natew#EUW x123, Hallux goûtu#MIAM x117, Xern0#EUW x70, Kaisen#9999 x68, Lagia#0102 x64, demooo#0000 x58, autostopom#al7qp x40
+
+Iso | morts enregistrees=1387 | top killer=demooo#0000 x173
+  top killers: demooo#0000 x173, Lagia#0102 x145, Kaisen#9999 x115, Lox#728 x67, Xern0#EUW x66, Hallux goûtu#MIAM x60, Natew#EUW x52, mimie#lie x35
+
+Killjoy | morts enregistrees=1293 | top killer=demooo#0000 x162
+  top killers: demooo#0000 x162, Kaisen#9999 x84, Lox#728 x73, Natew#EUW x49, Hallux goûtu#MIAM x49, Lagia#0102 x47, 3ceraptor#EUW x34, LasseMcFly#Döner x32
+
+Waylay | morts enregistrees=1114 | top killer=demooo#0000 x145
+  top killers: demooo#0000 x145, Kaisen#9999 x131, Lagia#0102 x109, Natew#EUW x91, Hallux goûtu#MIAM x67, Ang3lFall#003 x56, Lox#728 x44, 3ceraptor#EUW x40
+
+Viper | morts enregistrees=1070 | top killer=Lox#728 x147
+  top killers: Lox#728 x147, demooo#0000 x85, Lagia#0102 x84, Kaisen#9999 x65, Natew#EUW x64, autostopom#al7qp x58, Hallux goûtu#MIAM x48, Ang3lFall#003 x44
+
+Yoru | morts enregistrees=864 | top killer=demooo#0000 x127
+  top killers: demooo#0000 x127, Natew#EUW x94, Kaisen#9999 x41, Teltta#KMKGG x40, Jugo de Mipalo#3078 x28, ANTON69#26041 x25, Hani#1101 x25, 3ceraptor#EUW x24
+
+Vyse | morts enregistrees=731 | top killer=demooo#0000 x137
+  top killers: demooo#0000 x137, Lox#728 x65, Lagia#0102 x64, 3ceraptor#EUW x35, Hallux goûtu#MIAM x28, BladeO#KCORP x27, Kaisen#9999 x24, yasu#5546 x15
+
+Harbor | morts enregistrees=633 | top killer=demooo#0000 x132
+  top killers: demooo#0000 x132, Natew#EUW x94, Lagia#0102 x86, Kaisen#9999 x54, Hallux goûtu#MIAM x40, Ang3lFall#003 x38, 3ceraptor#EUW x36, IraPitzz#EUW x16
+
+Astra | morts enregistrees=454 | top killer=demooo#0000 x55
+  top killers: demooo#0000 x55, Lagia#0102 x48, Lox#728 x38, Hallux goûtu#MIAM x32, Gabriel#sau6 x24, Natew#EUW x15, WildChiefJoe#420 x15, BloonsPro69#POP x12
+
+Veto | morts enregistrees=405 | top killer=Kaisen#9999 x48
+  top killers: Kaisen#9999 x48, Lagia#0102 x45, demooo#0000 x42, BladeO#KCORP x36, 3ceraptor#EUW x27, myo#mezzo x16, autostopom#al7qp x15, DerAxt  神様#0187 x10

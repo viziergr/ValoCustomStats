@@ -1,0 +1,5775 @@
+{
+  "players": [
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 331,
+      "total_kills": 6844,
+      "top_killed_agents": [
+        {
+          "name": "Vyse",
+          "kills": 137,
+          "rounds_against": 507,
+          "kills_per_round": 0.2702169625246548
+        },
+        {
+          "name": "Yoru",
+          "kills": 127,
+          "rounds_against": 476,
+          "kills_per_round": 0.2668067226890756
+        },
+        {
+          "name": "Astra",
+          "kills": 55,
+          "rounds_against": 207,
+          "kills_per_round": 0.26570048309178745
+        },
+        {
+          "name": "Harbor",
+          "kills": 132,
+          "rounds_against": 507,
+          "kills_per_round": 0.2603550295857988
+        },
+        {
+          "name": "Raze",
+          "kills": 232,
+          "rounds_against": 920,
+          "kills_per_round": 0.25217391304347825
+        },
+        {
+          "name": "Killjoy",
+          "kills": 162,
+          "rounds_against": 649,
+          "kills_per_round": 0.24961479198767333
+        },
+        {
+          "name": "Tejo",
+          "kills": 134,
+          "rounds_against": 549,
+          "kills_per_round": 0.24408014571949
+        },
+        {
+          "name": "Sova",
+          "kills": 248,
+          "rounds_against": 1023,
+          "kills_per_round": 0.24242424242424243
+        },
+        {
+          "name": "KAY/O",
+          "kills": 139,
+          "rounds_against": 602,
+          "kills_per_round": 0.23089700996677742
+        },
+        {
+          "name": "Reyna",
+          "kills": 362,
+          "rounds_against": 1568,
+          "kills_per_round": 0.2308673469387755
+        },
+        {
+          "name": "Sage",
+          "kills": 405,
+          "rounds_against": 1789,
+          "kills_per_round": 0.22638345444382338
+        },
+        {
+          "name": "Phoenix",
+          "kills": 306,
+          "rounds_against": 1355,
+          "kills_per_round": 0.22583025830258302
+        },
+        {
+          "name": "Neon",
+          "kills": 433,
+          "rounds_against": 1944,
+          "kills_per_round": 0.2227366255144033
+        },
+        {
+          "name": "Cypher",
+          "kills": 184,
+          "rounds_against": 833,
+          "kills_per_round": 0.22088835534213686
+        },
+        {
+          "name": "Skye",
+          "kills": 223,
+          "rounds_against": 1091,
+          "kills_per_round": 0.20439963336388633
+        },
+        {
+          "name": "Jett",
+          "kills": 703,
+          "rounds_against": 3441,
+          "kills_per_round": 0.20430107526881722
+        },
+        {
+          "name": "Miks",
+          "kills": 359,
+          "rounds_against": 1768,
+          "kills_per_round": 0.20305429864253394
+        },
+        {
+          "name": "Omen",
+          "kills": 337,
+          "rounds_against": 1676,
+          "kills_per_round": 0.20107398568019094
+        },
+        {
+          "name": "Clove",
+          "kills": 330,
+          "rounds_against": 1651,
+          "kills_per_round": 0.19987886129618412
+        },
+        {
+          "name": "Breach",
+          "kills": 214,
+          "rounds_against": 1079,
+          "kills_per_round": 0.19833178869323448
+        },
+        {
+          "name": "Iso",
+          "kills": 173,
+          "rounds_against": 879,
+          "kills_per_round": 0.19681456200227532
+        },
+        {
+          "name": "Chamber",
+          "kills": 482,
+          "rounds_against": 2472,
+          "kills_per_round": 0.19498381877022652
+        },
+        {
+          "name": "Deadlock",
+          "kills": 222,
+          "rounds_against": 1200,
+          "kills_per_round": 0.185
+        },
+        {
+          "name": "Gekko",
+          "kills": 199,
+          "rounds_against": 1127,
+          "kills_per_round": 0.17657497781721385
+        },
+        {
+          "name": "Viper",
+          "kills": 85,
+          "rounds_against": 487,
+          "kills_per_round": 0.17453798767967146
+        },
+        {
+          "name": "Fade",
+          "kills": 216,
+          "rounds_against": 1280,
+          "kills_per_round": 0.16875
+        },
+        {
+          "name": "Waylay",
+          "kills": 145,
+          "rounds_against": 869,
+          "kills_per_round": 0.1668584579976985
+        },
+        {
+          "name": "Veto",
+          "kills": 42,
+          "rounds_against": 310,
+          "kills_per_round": 0.13548387096774195
+        },
+        {
+          "name": "Brimstone",
+          "kills": 58,
+          "rounds_against": 522,
+          "kills_per_round": 0.1111111111111111
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        703
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Vyse",
+        "kills": 137,
+        "rounds_against": 507,
+        "kills_per_round": 0.2702169625246548
+      }
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 274,
+      "total_kills": 4217,
+      "top_killed_agents": [
+        {
+          "name": "Clove",
+          "kills": 244,
+          "rounds_against": 1233,
+          "kills_per_round": 0.1978913219789132
+        },
+        {
+          "name": "Cypher",
+          "kills": 193,
+          "rounds_against": 979,
+          "kills_per_round": 0.19713993871297242
+        },
+        {
+          "name": "Jett",
+          "kills": 475,
+          "rounds_against": 2489,
+          "kills_per_round": 0.19083969465648856
+        },
+        {
+          "name": "Gekko",
+          "kills": 163,
+          "rounds_against": 855,
+          "kills_per_round": 0.19064327485380117
+        },
+        {
+          "name": "Neon",
+          "kills": 259,
+          "rounds_against": 1366,
+          "kills_per_round": 0.18960468521229867
+        },
+        {
+          "name": "Sage",
+          "kills": 265,
+          "rounds_against": 1499,
+          "kills_per_round": 0.17678452301534356
+        },
+        {
+          "name": "Miks",
+          "kills": 312,
+          "rounds_against": 1799,
+          "kills_per_round": 0.1734296831573096
+        },
+        {
+          "name": "Veto",
+          "kills": 48,
+          "rounds_against": 291,
+          "kills_per_round": 0.16494845360824742
+        },
+        {
+          "name": "KAY/O",
+          "kills": 109,
+          "rounds_against": 663,
+          "kills_per_round": 0.16440422322775264
+        },
+        {
+          "name": "Fade",
+          "kills": 132,
+          "rounds_against": 814,
+          "kills_per_round": 0.16216216216216217
+        },
+        {
+          "name": "Waylay",
+          "kills": 131,
+          "rounds_against": 817,
+          "kills_per_round": 0.16034271725826194
+        },
+        {
+          "name": "Killjoy",
+          "kills": 84,
+          "rounds_against": 548,
+          "kills_per_round": 0.15328467153284672
+        },
+        {
+          "name": "Tejo",
+          "kills": 83,
+          "rounds_against": 571,
+          "kills_per_round": 0.14535901926444833
+        },
+        {
+          "name": "Phoenix",
+          "kills": 262,
+          "rounds_against": 1883,
+          "kills_per_round": 0.13913967073818376
+        },
+        {
+          "name": "Deadlock",
+          "kills": 142,
+          "rounds_against": 1022,
+          "kills_per_round": 0.13894324853228962
+        },
+        {
+          "name": "Skye",
+          "kills": 130,
+          "rounds_against": 937,
+          "kills_per_round": 0.13874066168623267
+        },
+        {
+          "name": "Breach",
+          "kills": 77,
+          "rounds_against": 558,
+          "kills_per_round": 0.13799283154121864
+        },
+        {
+          "name": "Omen",
+          "kills": 133,
+          "rounds_against": 976,
+          "kills_per_round": 0.1362704918032787
+        },
+        {
+          "name": "Iso",
+          "kills": 115,
+          "rounds_against": 848,
+          "kills_per_round": 0.13561320754716982
+        },
+        {
+          "name": "Brimstone",
+          "kills": 68,
+          "rounds_against": 512,
+          "kills_per_round": 0.1328125
+        },
+        {
+          "name": "Chamber",
+          "kills": 274,
+          "rounds_against": 2148,
+          "kills_per_round": 0.12756052141527002
+        },
+        {
+          "name": "Reyna",
+          "kills": 152,
+          "rounds_against": 1251,
+          "kills_per_round": 0.12150279776179057
+        },
+        {
+          "name": "Viper",
+          "kills": 65,
+          "rounds_against": 535,
+          "kills_per_round": 0.12149532710280374
+        },
+        {
+          "name": "Raze",
+          "kills": 71,
+          "rounds_against": 625,
+          "kills_per_round": 0.1136
+        },
+        {
+          "name": "Yoru",
+          "kills": 41,
+          "rounds_against": 386,
+          "kills_per_round": 0.10621761658031088
+        },
+        {
+          "name": "Sova",
+          "kills": 106,
+          "rounds_against": 1019,
+          "kills_per_round": 0.10402355250245339
+        },
+        {
+          "name": "Harbor",
+          "kills": 54,
+          "rounds_against": 573,
+          "kills_per_round": 0.09424083769633508
+        },
+        {
+          "name": "Vyse",
+          "kills": 24,
+          "rounds_against": 414,
+          "kills_per_round": 0.057971014492753624
+        },
+        {
+          "name": "Astra",
+          "kills": 5,
+          "rounds_against": 140,
+          "kills_per_round": 0.03571428571428571
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        475
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Clove",
+        "kills": 244,
+        "rounds_against": 1233,
+        "kills_per_round": 0.1978913219789132
+      }
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 302,
+      "total_kills": 4141,
+      "top_killed_agents": [
+        {
+          "name": "Reyna",
+          "kills": 314,
+          "rounds_against": 1590,
+          "kills_per_round": 0.19748427672955976
+        },
+        {
+          "name": "Tejo",
+          "kills": 171,
+          "rounds_against": 882,
+          "kills_per_round": 0.19387755102040816
+        },
+        {
+          "name": "Veto",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Miks",
+          "kills": 319,
+          "rounds_against": 1770,
+          "kills_per_round": 0.18022598870056497
+        },
+        {
+          "name": "Iso",
+          "kills": 145,
+          "rounds_against": 817,
+          "kills_per_round": 0.17747858017135862
+        },
+        {
+          "name": "Harbor",
+          "kills": 86,
+          "rounds_against": 501,
+          "kills_per_round": 0.17165668662674652
+        },
+        {
+          "name": "Deadlock",
+          "kills": 153,
+          "rounds_against": 893,
+          "kills_per_round": 0.1713325867861142
+        },
+        {
+          "name": "Vyse",
+          "kills": 64,
+          "rounds_against": 382,
+          "kills_per_round": 0.16753926701570682
+        },
+        {
+          "name": "Astra",
+          "kills": 48,
+          "rounds_against": 300,
+          "kills_per_round": 0.16
+        },
+        {
+          "name": "Breach",
+          "kills": 74,
+          "rounds_against": 463,
+          "kills_per_round": 0.15982721382289417
+        },
+        {
+          "name": "KAY/O",
+          "kills": 144,
+          "rounds_against": 924,
+          "kills_per_round": 0.15584415584415584
+        },
+        {
+          "name": "Brimstone",
+          "kills": 64,
+          "rounds_against": 464,
+          "kills_per_round": 0.13793103448275862
+        },
+        {
+          "name": "Sova",
+          "kills": 166,
+          "rounds_against": 1222,
+          "kills_per_round": 0.13584288052373159
+        },
+        {
+          "name": "Gekko",
+          "kills": 76,
+          "rounds_against": 568,
+          "kills_per_round": 0.13380281690140844
+        },
+        {
+          "name": "Killjoy",
+          "kills": 47,
+          "rounds_against": 355,
+          "kills_per_round": 0.1323943661971831
+        },
+        {
+          "name": "Chamber",
+          "kills": 323,
+          "rounds_against": 2443,
+          "kills_per_round": 0.1322144903806795
+        },
+        {
+          "name": "Omen",
+          "kills": 133,
+          "rounds_against": 1007,
+          "kills_per_round": 0.1320754716981132
+        },
+        {
+          "name": "Waylay",
+          "kills": 109,
+          "rounds_against": 830,
+          "kills_per_round": 0.13132530120481928
+        },
+        {
+          "name": "Phoenix",
+          "kills": 219,
+          "rounds_against": 1691,
+          "kills_per_round": 0.12950916617386163
+        },
+        {
+          "name": "Viper",
+          "kills": 84,
+          "rounds_against": 652,
+          "kills_per_round": 0.12883435582822086
+        },
+        {
+          "name": "Neon",
+          "kills": 204,
+          "rounds_against": 1588,
+          "kills_per_round": 0.12846347607052896
+        },
+        {
+          "name": "Clove",
+          "kills": 205,
+          "rounds_against": 1605,
+          "kills_per_round": 0.1277258566978193
+        },
+        {
+          "name": "Fade",
+          "kills": 93,
+          "rounds_against": 741,
+          "kills_per_round": 0.12550607287449392
+        },
+        {
+          "name": "Skye",
+          "kills": 151,
+          "rounds_against": 1278,
+          "kills_per_round": 0.11815336463223787
+        },
+        {
+          "name": "Jett",
+          "kills": 286,
+          "rounds_against": 2559,
+          "kills_per_round": 0.11176240719030871
+        },
+        {
+          "name": "Sage",
+          "kills": 211,
+          "rounds_against": 1969,
+          "kills_per_round": 0.10716099542915185
+        },
+        {
+          "name": "Cypher",
+          "kills": 90,
+          "rounds_against": 895,
+          "kills_per_round": 0.1005586592178771
+        },
+        {
+          "name": "Raze",
+          "kills": 96,
+          "rounds_against": 990,
+          "kills_per_round": 0.09696969696969697
+        },
+        {
+          "name": "Yoru",
+          "kills": 21,
+          "rounds_against": 346,
+          "kills_per_round": 0.06069364161849711
+        }
+      ],
+      "most_killed_agent": [
+        "Chamber",
+        323
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Reyna",
+        "kills": 314,
+        "rounds_against": 1590,
+        "kills_per_round": 0.19748427672955976
+      }
+    },
+    {
+      "riot_id": "Lox#728",
+      "match_count": 225,
+      "total_kills": 3984,
+      "top_killed_agents": [
+        {
+          "name": "Clove",
+          "kills": 238,
+          "rounds_against": 810,
+          "kills_per_round": 0.2938271604938272
+        },
+        {
+          "name": "Raze",
+          "kills": 182,
+          "rounds_against": 750,
+          "kills_per_round": 0.24266666666666667
+        },
+        {
+          "name": "Vyse",
+          "kills": 65,
+          "rounds_against": 270,
+          "kills_per_round": 0.24074074074074073
+        },
+        {
+          "name": "Cypher",
+          "kills": 114,
+          "rounds_against": 491,
+          "kills_per_round": 0.23217922606924643
+        },
+        {
+          "name": "Skye",
+          "kills": 274,
+          "rounds_against": 1185,
+          "kills_per_round": 0.23122362869198312
+        },
+        {
+          "name": "Deadlock",
+          "kills": 147,
+          "rounds_against": 648,
+          "kills_per_round": 0.22685185185185186
+        },
+        {
+          "name": "KAY/O",
+          "kills": 198,
+          "rounds_against": 907,
+          "kills_per_round": 0.21830209481808158
+        },
+        {
+          "name": "Omen",
+          "kills": 202,
+          "rounds_against": 942,
+          "kills_per_round": 0.21443736730360935
+        },
+        {
+          "name": "Brimstone",
+          "kills": 128,
+          "rounds_against": 612,
+          "kills_per_round": 0.20915032679738563
+        },
+        {
+          "name": "Miks",
+          "kills": 205,
+          "rounds_against": 1010,
+          "kills_per_round": 0.20297029702970298
+        },
+        {
+          "name": "Viper",
+          "kills": 147,
+          "rounds_against": 761,
+          "kills_per_round": 0.19316688567674112
+        },
+        {
+          "name": "Reyna",
+          "kills": 196,
+          "rounds_against": 1026,
+          "kills_per_round": 0.19103313840155944
+        },
+        {
+          "name": "Iso",
+          "kills": 67,
+          "rounds_against": 351,
+          "kills_per_round": 0.1908831908831909
+        },
+        {
+          "name": "Fade",
+          "kills": 144,
+          "rounds_against": 770,
+          "kills_per_round": 0.18701298701298702
+        },
+        {
+          "name": "Killjoy",
+          "kills": 73,
+          "rounds_against": 393,
+          "kills_per_round": 0.18575063613231552
+        },
+        {
+          "name": "Neon",
+          "kills": 286,
+          "rounds_against": 1552,
+          "kills_per_round": 0.18427835051546393
+        },
+        {
+          "name": "Phoenix",
+          "kills": 131,
+          "rounds_against": 719,
+          "kills_per_round": 0.18219749652294853
+        },
+        {
+          "name": "Sage",
+          "kills": 219,
+          "rounds_against": 1216,
+          "kills_per_round": 0.18009868421052633
+        },
+        {
+          "name": "Sova",
+          "kills": 105,
+          "rounds_against": 595,
+          "kills_per_round": 0.17647058823529413
+        },
+        {
+          "name": "Waylay",
+          "kills": 44,
+          "rounds_against": 252,
+          "kills_per_round": 0.1746031746031746
+        },
+        {
+          "name": "Chamber",
+          "kills": 251,
+          "rounds_against": 1469,
+          "kills_per_round": 0.1708645336963921
+        },
+        {
+          "name": "Jett",
+          "kills": 353,
+          "rounds_against": 2073,
+          "kills_per_round": 0.17028461167390255
+        },
+        {
+          "name": "Breach",
+          "kills": 60,
+          "rounds_against": 405,
+          "kills_per_round": 0.14814814814814814
+        },
+        {
+          "name": "Gekko",
+          "kills": 64,
+          "rounds_against": 446,
+          "kills_per_round": 0.14349775784753363
+        },
+        {
+          "name": "Tejo",
+          "kills": 22,
+          "rounds_against": 155,
+          "kills_per_round": 0.14193548387096774
+        },
+        {
+          "name": "Veto",
+          "kills": 9,
+          "rounds_against": 66,
+          "kills_per_round": 0.13636363636363635
+        },
+        {
+          "name": "Harbor",
+          "kills": 6,
+          "rounds_against": 49,
+          "kills_per_round": 0.12244897959183673
+        },
+        {
+          "name": "Yoru",
+          "kills": 16,
+          "rounds_against": 139,
+          "kills_per_round": 0.11510791366906475
+        },
+        {
+          "name": "Astra",
+          "kills": 38,
+          "rounds_against": 346,
+          "kills_per_round": 0.10982658959537572
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        353
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Clove",
+        "kills": 238,
+        "rounds_against": 810,
+        "kills_per_round": 0.2938271604938272
+      }
+    },
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 275,
+      "total_kills": 3491,
+      "top_killed_agents": [
+        {
+          "name": "Astra",
+          "kills": 32,
+          "rounds_against": 160,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Brimstone",
+          "kills": 117,
+          "rounds_against": 604,
+          "kills_per_round": 0.19370860927152317
+        },
+        {
+          "name": "Phoenix",
+          "kills": 200,
+          "rounds_against": 1095,
+          "kills_per_round": 0.182648401826484
+        },
+        {
+          "name": "Yoru",
+          "kills": 24,
+          "rounds_against": 144,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Skye",
+          "kills": 209,
+          "rounds_against": 1272,
+          "kills_per_round": 0.16430817610062892
+        },
+        {
+          "name": "Neon",
+          "kills": 307,
+          "rounds_against": 1931,
+          "kills_per_round": 0.15898498187467633
+        },
+        {
+          "name": "Killjoy",
+          "kills": 49,
+          "rounds_against": 353,
+          "kills_per_round": 0.1388101983002833
+        },
+        {
+          "name": "Iso",
+          "kills": 60,
+          "rounds_against": 456,
+          "kills_per_round": 0.13157894736842105
+        },
+        {
+          "name": "Raze",
+          "kills": 101,
+          "rounds_against": 768,
+          "kills_per_round": 0.13151041666666666
+        },
+        {
+          "name": "Deadlock",
+          "kills": 138,
+          "rounds_against": 1056,
+          "kills_per_round": 0.13068181818181818
+        },
+        {
+          "name": "Reyna",
+          "kills": 216,
+          "rounds_against": 1655,
+          "kills_per_round": 0.13051359516616315
+        },
+        {
+          "name": "Clove",
+          "kills": 206,
+          "rounds_against": 1651,
+          "kills_per_round": 0.12477286493034524
+        },
+        {
+          "name": "Jett",
+          "kills": 327,
+          "rounds_against": 2652,
+          "kills_per_round": 0.12330316742081449
+        },
+        {
+          "name": "Sova",
+          "kills": 100,
+          "rounds_against": 818,
+          "kills_per_round": 0.12224938875305623
+        },
+        {
+          "name": "Omen",
+          "kills": 171,
+          "rounds_against": 1403,
+          "kills_per_round": 0.12188168210976479
+        },
+        {
+          "name": "Chamber",
+          "kills": 229,
+          "rounds_against": 1924,
+          "kills_per_round": 0.11902286902286903
+        },
+        {
+          "name": "Waylay",
+          "kills": 67,
+          "rounds_against": 569,
+          "kills_per_round": 0.11775043936731107
+        },
+        {
+          "name": "Sage",
+          "kills": 210,
+          "rounds_against": 1810,
+          "kills_per_round": 0.11602209944751381
+        },
+        {
+          "name": "Harbor",
+          "kills": 40,
+          "rounds_against": 365,
+          "kills_per_round": 0.1095890410958904
+        },
+        {
+          "name": "Viper",
+          "kills": 48,
+          "rounds_against": 448,
+          "kills_per_round": 0.10714285714285714
+        },
+        {
+          "name": "Gekko",
+          "kills": 101,
+          "rounds_against": 953,
+          "kills_per_round": 0.10598111227701994
+        },
+        {
+          "name": "Fade",
+          "kills": 98,
+          "rounds_against": 935,
+          "kills_per_round": 0.10481283422459893
+        },
+        {
+          "name": "Breach",
+          "kills": 86,
+          "rounds_against": 831,
+          "kills_per_round": 0.10348977135980746
+        },
+        {
+          "name": "Cypher",
+          "kills": 101,
+          "rounds_against": 996,
+          "kills_per_round": 0.10140562248995984
+        },
+        {
+          "name": "Miks",
+          "kills": 148,
+          "rounds_against": 1487,
+          "kills_per_round": 0.09952925353059852
+        },
+        {
+          "name": "Vyse",
+          "kills": 28,
+          "rounds_against": 292,
+          "kills_per_round": 0.0958904109589041
+        },
+        {
+          "name": "Tejo",
+          "kills": 29,
+          "rounds_against": 308,
+          "kills_per_round": 0.09415584415584416
+        },
+        {
+          "name": "KAY/O",
+          "kills": 49,
+          "rounds_against": 591,
+          "kills_per_round": 0.0829103214890017
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        327
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Astra",
+        "kills": 32,
+        "rounds_against": 160,
+        "kills_per_round": 0.2
+      }
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 167,
+      "total_kills": 2921,
+      "top_killed_agents": [
+        {
+          "name": "Veto",
+          "kills": 2,
+          "rounds_against": 7,
+          "kills_per_round": 0.2857142857142857
+        },
+        {
+          "name": "Fade",
+          "kills": 101,
+          "rounds_against": 369,
+          "kills_per_round": 0.27371273712737126
+        },
+        {
+          "name": "Harbor",
+          "kills": 94,
+          "rounds_against": 349,
+          "kills_per_round": 0.2693409742120344
+        },
+        {
+          "name": "Yoru",
+          "kills": 94,
+          "rounds_against": 385,
+          "kills_per_round": 0.24415584415584415
+        },
+        {
+          "name": "Tejo",
+          "kills": 95,
+          "rounds_against": 417,
+          "kills_per_round": 0.2278177458033573
+        },
+        {
+          "name": "Waylay",
+          "kills": 91,
+          "rounds_against": 450,
+          "kills_per_round": 0.20222222222222222
+        },
+        {
+          "name": "Omen",
+          "kills": 132,
+          "rounds_against": 679,
+          "kills_per_round": 0.19440353460972018
+        },
+        {
+          "name": "Gekko",
+          "kills": 75,
+          "rounds_against": 396,
+          "kills_per_round": 0.1893939393939394
+        },
+        {
+          "name": "Skye",
+          "kills": 200,
+          "rounds_against": 1061,
+          "kills_per_round": 0.1885014137606032
+        },
+        {
+          "name": "Miks",
+          "kills": 168,
+          "rounds_against": 912,
+          "kills_per_round": 0.18421052631578946
+        },
+        {
+          "name": "Brimstone",
+          "kills": 123,
+          "rounds_against": 670,
+          "kills_per_round": 0.18358208955223881
+        },
+        {
+          "name": "Sage",
+          "kills": 192,
+          "rounds_against": 1068,
+          "kills_per_round": 0.1797752808988764
+        },
+        {
+          "name": "Viper",
+          "kills": 64,
+          "rounds_against": 360,
+          "kills_per_round": 0.17777777777777778
+        },
+        {
+          "name": "Chamber",
+          "kills": 185,
+          "rounds_against": 1084,
+          "kills_per_round": 0.1706642066420664
+        },
+        {
+          "name": "KAY/O",
+          "kills": 130,
+          "rounds_against": 764,
+          "kills_per_round": 0.17015706806282724
+        },
+        {
+          "name": "Raze",
+          "kills": 60,
+          "rounds_against": 353,
+          "kills_per_round": 0.16997167138810199
+        },
+        {
+          "name": "Iso",
+          "kills": 52,
+          "rounds_against": 309,
+          "kills_per_round": 0.16828478964401294
+        },
+        {
+          "name": "Vyse",
+          "kills": 6,
+          "rounds_against": 36,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Neon",
+          "kills": 140,
+          "rounds_against": 844,
+          "kills_per_round": 0.16587677725118483
+        },
+        {
+          "name": "Clove",
+          "kills": 93,
+          "rounds_against": 561,
+          "kills_per_round": 0.1657754010695187
+        },
+        {
+          "name": "Reyna",
+          "kills": 127,
+          "rounds_against": 793,
+          "kills_per_round": 0.1601513240857503
+        },
+        {
+          "name": "Deadlock",
+          "kills": 73,
+          "rounds_against": 502,
+          "kills_per_round": 0.1454183266932271
+        },
+        {
+          "name": "Jett",
+          "kills": 308,
+          "rounds_against": 2217,
+          "kills_per_round": 0.13892647722147045
+        },
+        {
+          "name": "Phoenix",
+          "kills": 122,
+          "rounds_against": 899,
+          "kills_per_round": 0.135706340378198
+        },
+        {
+          "name": "Killjoy",
+          "kills": 49,
+          "rounds_against": 407,
+          "kills_per_round": 0.12039312039312039
+        },
+        {
+          "name": "Cypher",
+          "kills": 65,
+          "rounds_against": 591,
+          "kills_per_round": 0.10998307952622674
+        },
+        {
+          "name": "Astra",
+          "kills": 15,
+          "rounds_against": 140,
+          "kills_per_round": 0.10714285714285714
+        },
+        {
+          "name": "Sova",
+          "kills": 55,
+          "rounds_against": 556,
+          "kills_per_round": 0.09892086330935251
+        },
+        {
+          "name": "Breach",
+          "kills": 10,
+          "rounds_against": 115,
+          "kills_per_round": 0.08695652173913043
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        308
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Veto",
+        "kills": 2,
+        "rounds_against": 7,
+        "kills_per_round": 0.2857142857142857
+      }
+    },
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 192,
+      "total_kills": 1997,
+      "top_killed_agents": [
+        {
+          "name": "Fade",
+          "kills": 65,
+          "rounds_against": 384,
+          "kills_per_round": 0.16927083333333334
+        },
+        {
+          "name": "Tejo",
+          "kills": 73,
+          "rounds_against": 452,
+          "kills_per_round": 0.16150442477876106
+        },
+        {
+          "name": "Cypher",
+          "kills": 102,
+          "rounds_against": 672,
+          "kills_per_round": 0.15178571428571427
+        },
+        {
+          "name": "Phoenix",
+          "kills": 137,
+          "rounds_against": 905,
+          "kills_per_round": 0.15138121546961325
+        },
+        {
+          "name": "Reyna",
+          "kills": 192,
+          "rounds_against": 1280,
+          "kills_per_round": 0.15
+        },
+        {
+          "name": "Miks",
+          "kills": 68,
+          "rounds_against": 456,
+          "kills_per_round": 0.14912280701754385
+        },
+        {
+          "name": "Killjoy",
+          "kills": 34,
+          "rounds_against": 235,
+          "kills_per_round": 0.14468085106382977
+        },
+        {
+          "name": "Clove",
+          "kills": 183,
+          "rounds_against": 1313,
+          "kills_per_round": 0.13937547600913938
+        },
+        {
+          "name": "Sage",
+          "kills": 176,
+          "rounds_against": 1296,
+          "kills_per_round": 0.13580246913580246
+        },
+        {
+          "name": "Skye",
+          "kills": 69,
+          "rounds_against": 540,
+          "kills_per_round": 0.12777777777777777
+        },
+        {
+          "name": "Gekko",
+          "kills": 85,
+          "rounds_against": 696,
+          "kills_per_round": 0.1221264367816092
+        },
+        {
+          "name": "Veto",
+          "kills": 27,
+          "rounds_against": 234,
+          "kills_per_round": 0.11538461538461539
+        },
+        {
+          "name": "Brimstone",
+          "kills": 24,
+          "rounds_against": 218,
+          "kills_per_round": 0.11009174311926606
+        },
+        {
+          "name": "Raze",
+          "kills": 82,
+          "rounds_against": 778,
+          "kills_per_round": 0.10539845758354756
+        },
+        {
+          "name": "Waylay",
+          "kills": 40,
+          "rounds_against": 404,
+          "kills_per_round": 0.09900990099009901
+        },
+        {
+          "name": "Chamber",
+          "kills": 90,
+          "rounds_against": 1012,
+          "kills_per_round": 0.08893280632411067
+        },
+        {
+          "name": "Neon",
+          "kills": 116,
+          "rounds_against": 1318,
+          "kills_per_round": 0.08801213960546282
+        },
+        {
+          "name": "Jett",
+          "kills": 136,
+          "rounds_against": 1547,
+          "kills_per_round": 0.08791208791208792
+        },
+        {
+          "name": "Iso",
+          "kills": 16,
+          "rounds_against": 192,
+          "kills_per_round": 0.08333333333333333
+        },
+        {
+          "name": "Breach",
+          "kills": 12,
+          "rounds_against": 152,
+          "kills_per_round": 0.07894736842105263
+        },
+        {
+          "name": "KAY/O",
+          "kills": 35,
+          "rounds_against": 444,
+          "kills_per_round": 0.07882882882882883
+        },
+        {
+          "name": "Sova",
+          "kills": 28,
+          "rounds_against": 360,
+          "kills_per_round": 0.07777777777777778
+        },
+        {
+          "name": "Vyse",
+          "kills": 35,
+          "rounds_against": 454,
+          "kills_per_round": 0.07709251101321586
+        },
+        {
+          "name": "Harbor",
+          "kills": 36,
+          "rounds_against": 472,
+          "kills_per_round": 0.07627118644067797
+        },
+        {
+          "name": "Yoru",
+          "kills": 24,
+          "rounds_against": 320,
+          "kills_per_round": 0.075
+        },
+        {
+          "name": "Omen",
+          "kills": 80,
+          "rounds_against": 1130,
+          "kills_per_round": 0.07079646017699115
+        },
+        {
+          "name": "Deadlock",
+          "kills": 24,
+          "rounds_against": 495,
+          "kills_per_round": 0.048484848484848485
+        },
+        {
+          "name": "Viper",
+          "kills": 8,
+          "rounds_against": 288,
+          "kills_per_round": 0.027777777777777776
+        }
+      ],
+      "most_killed_agent": [
+        "Reyna",
+        192
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Fade",
+        "kills": 65,
+        "rounds_against": 384,
+        "kills_per_round": 0.16927083333333334
+      }
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 259,
+      "total_kills": 1962,
+      "top_killed_agents": [
+        {
+          "name": "Raze",
+          "kills": 97,
+          "rounds_against": 769,
+          "kills_per_round": 0.12613784135240572
+        },
+        {
+          "name": "Jett",
+          "kills": 283,
+          "rounds_against": 2274,
+          "kills_per_round": 0.12445030782761654
+        },
+        {
+          "name": "Breach",
+          "kills": 79,
+          "rounds_against": 636,
+          "kills_per_round": 0.12421383647798742
+        },
+        {
+          "name": "Viper",
+          "kills": 44,
+          "rounds_against": 384,
+          "kills_per_round": 0.11458333333333333
+        },
+        {
+          "name": "Neon",
+          "kills": 147,
+          "rounds_against": 1334,
+          "kills_per_round": 0.11019490254872563
+        },
+        {
+          "name": "Deadlock",
+          "kills": 76,
+          "rounds_against": 690,
+          "kills_per_round": 0.11014492753623188
+        },
+        {
+          "name": "Gekko",
+          "kills": 90,
+          "rounds_against": 880,
+          "kills_per_round": 0.10227272727272728
+        },
+        {
+          "name": "Harbor",
+          "kills": 38,
+          "rounds_against": 413,
+          "kills_per_round": 0.09200968523002422
+        },
+        {
+          "name": "Fade",
+          "kills": 63,
+          "rounds_against": 689,
+          "kills_per_round": 0.09143686502177069
+        },
+        {
+          "name": "Waylay",
+          "kills": 56,
+          "rounds_against": 618,
+          "kills_per_round": 0.09061488673139159
+        },
+        {
+          "name": "Clove",
+          "kills": 129,
+          "rounds_against": 1466,
+          "kills_per_round": 0.08799454297407913
+        },
+        {
+          "name": "Chamber",
+          "kills": 149,
+          "rounds_against": 1901,
+          "kills_per_round": 0.07837980010520779
+        },
+        {
+          "name": "Reyna",
+          "kills": 132,
+          "rounds_against": 1688,
+          "kills_per_round": 0.07819905213270142
+        },
+        {
+          "name": "Miks",
+          "kills": 114,
+          "rounds_against": 1590,
+          "kills_per_round": 0.07169811320754717
+        },
+        {
+          "name": "Phoenix",
+          "kills": 86,
+          "rounds_against": 1226,
+          "kills_per_round": 0.0701468189233279
+        },
+        {
+          "name": "Sova",
+          "kills": 65,
+          "rounds_against": 964,
+          "kills_per_round": 0.06742738589211618
+        },
+        {
+          "name": "Vyse",
+          "kills": 12,
+          "rounds_against": 220,
+          "kills_per_round": 0.05454545454545454
+        },
+        {
+          "name": "Sage",
+          "kills": 90,
+          "rounds_against": 1806,
+          "kills_per_round": 0.04983388704318937
+        },
+        {
+          "name": "Omen",
+          "kills": 44,
+          "rounds_against": 964,
+          "kills_per_round": 0.04564315352697095
+        },
+        {
+          "name": "Cypher",
+          "kills": 46,
+          "rounds_against": 1059,
+          "kills_per_round": 0.04343720491029273
+        },
+        {
+          "name": "Skye",
+          "kills": 31,
+          "rounds_against": 758,
+          "kills_per_round": 0.040897097625329816
+        },
+        {
+          "name": "Yoru",
+          "kills": 5,
+          "rounds_against": 130,
+          "kills_per_round": 0.038461538461538464
+        },
+        {
+          "name": "Brimstone",
+          "kills": 26,
+          "rounds_against": 724,
+          "kills_per_round": 0.03591160220994475
+        },
+        {
+          "name": "Tejo",
+          "kills": 24,
+          "rounds_against": 700,
+          "kills_per_round": 0.03428571428571429
+        },
+        {
+          "name": "Killjoy",
+          "kills": 11,
+          "rounds_against": 326,
+          "kills_per_round": 0.03374233128834356
+        },
+        {
+          "name": "KAY/O",
+          "kills": 13,
+          "rounds_against": 428,
+          "kills_per_round": 0.030373831775700934
+        },
+        {
+          "name": "Iso",
+          "kills": 12,
+          "rounds_against": 556,
+          "kills_per_round": 0.02158273381294964
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        283
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Raze",
+        "kills": 97,
+        "rounds_against": 769,
+        "kills_per_round": 0.12613784135240572
+      }
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 154,
+      "total_kills": 1853,
+      "top_killed_agents": [
+        {
+          "name": "Jett",
+          "kills": 307,
+          "rounds_against": 1554,
+          "kills_per_round": 0.19755469755469757
+        },
+        {
+          "name": "Iso",
+          "kills": 66,
+          "rounds_against": 365,
+          "kills_per_round": 0.18082191780821918
+        },
+        {
+          "name": "KAY/O",
+          "kills": 46,
+          "rounds_against": 264,
+          "kills_per_round": 0.17424242424242425
+        },
+        {
+          "name": "Skye",
+          "kills": 131,
+          "rounds_against": 843,
+          "kills_per_round": 0.1553973902728351
+        },
+        {
+          "name": "Reyna",
+          "kills": 143,
+          "rounds_against": 1028,
+          "kills_per_round": 0.13910505836575876
+        },
+        {
+          "name": "Omen",
+          "kills": 129,
+          "rounds_against": 982,
+          "kills_per_round": 0.13136456211812628
+        },
+        {
+          "name": "Breach",
+          "kills": 75,
+          "rounds_against": 573,
+          "kills_per_round": 0.13089005235602094
+        },
+        {
+          "name": "Chamber",
+          "kills": 130,
+          "rounds_against": 1018,
+          "kills_per_round": 0.12770137524557956
+        },
+        {
+          "name": "Neon",
+          "kills": 139,
+          "rounds_against": 1090,
+          "kills_per_round": 0.12752293577981652
+        },
+        {
+          "name": "Tejo",
+          "kills": 15,
+          "rounds_against": 121,
+          "kills_per_round": 0.12396694214876033
+        },
+        {
+          "name": "Brimstone",
+          "kills": 70,
+          "rounds_against": 572,
+          "kills_per_round": 0.12237762237762238
+        },
+        {
+          "name": "Killjoy",
+          "kills": 18,
+          "rounds_against": 150,
+          "kills_per_round": 0.12
+        },
+        {
+          "name": "Raze",
+          "kills": 56,
+          "rounds_against": 472,
+          "kills_per_round": 0.11864406779661017
+        },
+        {
+          "name": "Miks",
+          "kills": 91,
+          "rounds_against": 798,
+          "kills_per_round": 0.11403508771929824
+        },
+        {
+          "name": "Phoenix",
+          "kills": 80,
+          "rounds_against": 760,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Sage",
+          "kills": 106,
+          "rounds_against": 1009,
+          "kills_per_round": 0.10505450941526263
+        },
+        {
+          "name": "Fade",
+          "kills": 40,
+          "rounds_against": 405,
+          "kills_per_round": 0.09876543209876543
+        },
+        {
+          "name": "Sova",
+          "kills": 56,
+          "rounds_against": 574,
+          "kills_per_round": 0.0975609756097561
+        },
+        {
+          "name": "Veto",
+          "kills": 5,
+          "rounds_against": 58,
+          "kills_per_round": 0.08620689655172414
+        },
+        {
+          "name": "Clove",
+          "kills": 58,
+          "rounds_against": 675,
+          "kills_per_round": 0.08592592592592592
+        },
+        {
+          "name": "Deadlock",
+          "kills": 45,
+          "rounds_against": 589,
+          "kills_per_round": 0.07640067911714771
+        },
+        {
+          "name": "Cypher",
+          "kills": 20,
+          "rounds_against": 272,
+          "kills_per_round": 0.07352941176470588
+        },
+        {
+          "name": "Waylay",
+          "kills": 8,
+          "rounds_against": 112,
+          "kills_per_round": 0.07142857142857142
+        },
+        {
+          "name": "Gekko",
+          "kills": 15,
+          "rounds_against": 549,
+          "kills_per_round": 0.0273224043715847
+        },
+        {
+          "name": "Viper",
+          "kills": 4,
+          "rounds_against": 156,
+          "kills_per_round": 0.02564102564102564
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        307
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Jett",
+        "kills": 307,
+        "rounds_against": 1554,
+        "kills_per_round": 0.19755469755469757
+      }
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 38,
+      "total_kills": 763,
+      "top_killed_agents": [
+        {
+          "name": "Fade",
+          "kills": 6,
+          "rounds_against": 19,
+          "kills_per_round": 0.3157894736842105
+        },
+        {
+          "name": "Tejo",
+          "kills": 20,
+          "rounds_against": 64,
+          "kills_per_round": 0.3125
+        },
+        {
+          "name": "KAY/O",
+          "kills": 56,
+          "rounds_against": 184,
+          "kills_per_round": 0.30434782608695654
+        },
+        {
+          "name": "Deadlock",
+          "kills": 15,
+          "rounds_against": 57,
+          "kills_per_round": 0.2631578947368421
+        },
+        {
+          "name": "Veto",
+          "kills": 15,
+          "rounds_against": 57,
+          "kills_per_round": 0.2631578947368421
+        },
+        {
+          "name": "Vyse",
+          "kills": 8,
+          "rounds_against": 36,
+          "kills_per_round": 0.2222222222222222
+        },
+        {
+          "name": "Brimstone",
+          "kills": 40,
+          "rounds_against": 184,
+          "kills_per_round": 0.21739130434782608
+        },
+        {
+          "name": "Jett",
+          "kills": 73,
+          "rounds_against": 347,
+          "kills_per_round": 0.21037463976945245
+        },
+        {
+          "name": "Neon",
+          "kills": 78,
+          "rounds_against": 382,
+          "kills_per_round": 0.20418848167539266
+        },
+        {
+          "name": "Chamber",
+          "kills": 83,
+          "rounds_against": 414,
+          "kills_per_round": 0.20048309178743962
+        },
+        {
+          "name": "Killjoy",
+          "kills": 26,
+          "rounds_against": 130,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Clove",
+          "kills": 14,
+          "rounds_against": 76,
+          "kills_per_round": 0.18421052631578946
+        },
+        {
+          "name": "Sova",
+          "kills": 50,
+          "rounds_against": 285,
+          "kills_per_round": 0.17543859649122806
+        },
+        {
+          "name": "Reyna",
+          "kills": 40,
+          "rounds_against": 228,
+          "kills_per_round": 0.17543859649122806
+        },
+        {
+          "name": "Miks",
+          "kills": 56,
+          "rounds_against": 330,
+          "kills_per_round": 0.1696969696969697
+        },
+        {
+          "name": "Phoenix",
+          "kills": 48,
+          "rounds_against": 291,
+          "kills_per_round": 0.16494845360824742
+        },
+        {
+          "name": "Iso",
+          "kills": 3,
+          "rounds_against": 19,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Viper",
+          "kills": 58,
+          "rounds_against": 379,
+          "kills_per_round": 0.15303430079155672
+        },
+        {
+          "name": "Raze",
+          "kills": 14,
+          "rounds_against": 96,
+          "kills_per_round": 0.14583333333333334
+        },
+        {
+          "name": "Sage",
+          "kills": 24,
+          "rounds_against": 184,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Skye",
+          "kills": 18,
+          "rounds_against": 148,
+          "kills_per_round": 0.12162162162162163
+        },
+        {
+          "name": "Cypher",
+          "kills": 4,
+          "rounds_against": 36,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Omen",
+          "kills": 6,
+          "rounds_against": 55,
+          "kills_per_round": 0.10909090909090909
+        },
+        {
+          "name": "Waylay",
+          "kills": 2,
+          "rounds_against": 19,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Breach",
+          "kills": 6,
+          "rounds_against": 66,
+          "kills_per_round": 0.09090909090909091
+        }
+      ],
+      "most_killed_agent": [
+        "Chamber",
+        83
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Fade",
+        "kills": 6,
+        "rounds_against": 19,
+        "kills_per_round": 0.3157894736842105
+      }
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 26,
+      "total_kills": 587,
+      "top_killed_agents": [
+        {
+          "name": "Raze",
+          "kills": 72,
+          "rounds_against": 204,
+          "kills_per_round": 0.35294117647058826
+        },
+        {
+          "name": "Phoenix",
+          "kills": 48,
+          "rounds_against": 138,
+          "kills_per_round": 0.34782608695652173
+        },
+        {
+          "name": "Clove",
+          "kills": 101,
+          "rounds_against": 306,
+          "kills_per_round": 0.3300653594771242
+        },
+        {
+          "name": "Waylay",
+          "kills": 10,
+          "rounds_against": 36,
+          "kills_per_round": 0.2777777777777778
+        },
+        {
+          "name": "Neon",
+          "kills": 50,
+          "rounds_against": 185,
+          "kills_per_round": 0.2702702702702703
+        },
+        {
+          "name": "Sage",
+          "kills": 49,
+          "rounds_against": 185,
+          "kills_per_round": 0.2648648648648649
+        },
+        {
+          "name": "Killjoy",
+          "kills": 18,
+          "rounds_against": 72,
+          "kills_per_round": 0.25
+        },
+        {
+          "name": "Chamber",
+          "kills": 30,
+          "rounds_against": 138,
+          "kills_per_round": 0.21739130434782608
+        },
+        {
+          "name": "Omen",
+          "kills": 21,
+          "rounds_against": 112,
+          "kills_per_round": 0.1875
+        },
+        {
+          "name": "Brimstone",
+          "kills": 24,
+          "rounds_against": 138,
+          "kills_per_round": 0.17391304347826086
+        },
+        {
+          "name": "Miks",
+          "kills": 15,
+          "rounds_against": 89,
+          "kills_per_round": 0.16853932584269662
+        },
+        {
+          "name": "Reyna",
+          "kills": 48,
+          "rounds_against": 286,
+          "kills_per_round": 0.16783216783216784
+        },
+        {
+          "name": "KAY/O",
+          "kills": 12,
+          "rounds_against": 72,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Gekko",
+          "kills": 42,
+          "rounds_against": 280,
+          "kills_per_round": 0.15
+        },
+        {
+          "name": "Yoru",
+          "kills": 9,
+          "rounds_against": 72,
+          "kills_per_round": 0.125
+        },
+        {
+          "name": "Fade",
+          "kills": 2,
+          "rounds_against": 17,
+          "kills_per_round": 0.11764705882352941
+        },
+        {
+          "name": "Jett",
+          "kills": 25,
+          "rounds_against": 220,
+          "kills_per_round": 0.11363636363636363
+        },
+        {
+          "name": "Iso",
+          "kills": 4,
+          "rounds_against": 36,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Cypher",
+          "kills": 7,
+          "rounds_against": 112,
+          "kills_per_round": 0.0625
+        }
+      ],
+      "most_killed_agent": [
+        "Clove",
+        101
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Raze",
+        "kills": 72,
+        "rounds_against": 204,
+        "kills_per_round": 0.35294117647058826
+      }
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 37,
+      "total_kills": 499,
+      "top_killed_agents": [
+        {
+          "name": "Miks",
+          "kills": 35,
+          "rounds_against": 49,
+          "kills_per_round": 0.7142857142857143
+        },
+        {
+          "name": "KAY/O",
+          "kills": 56,
+          "rounds_against": 176,
+          "kills_per_round": 0.3181818181818182
+        },
+        {
+          "name": "Skye",
+          "kills": 82,
+          "rounds_against": 262,
+          "kills_per_round": 0.31297709923664124
+        },
+        {
+          "name": "Reyna",
+          "kills": 32,
+          "rounds_against": 121,
+          "kills_per_round": 0.2644628099173554
+        },
+        {
+          "name": "Chamber",
+          "kills": 40,
+          "rounds_against": 160,
+          "kills_per_round": 0.25
+        },
+        {
+          "name": "Neon",
+          "kills": 40,
+          "rounds_against": 160,
+          "kills_per_round": 0.25
+        },
+        {
+          "name": "Clove",
+          "kills": 56,
+          "rounds_against": 278,
+          "kills_per_round": 0.2014388489208633
+        },
+        {
+          "name": "Raze",
+          "kills": 32,
+          "rounds_against": 176,
+          "kills_per_round": 0.18181818181818182
+        },
+        {
+          "name": "Sage",
+          "kills": 32,
+          "rounds_against": 176,
+          "kills_per_round": 0.18181818181818182
+        },
+        {
+          "name": "Jett",
+          "kills": 18,
+          "rounds_against": 102,
+          "kills_per_round": 0.17647058823529413
+        },
+        {
+          "name": "Phoenix",
+          "kills": 18,
+          "rounds_against": 102,
+          "kills_per_round": 0.17647058823529413
+        },
+        {
+          "name": "Astra",
+          "kills": 24,
+          "rounds_against": 160,
+          "kills_per_round": 0.15
+        },
+        {
+          "name": "Deadlock",
+          "kills": 12,
+          "rounds_against": 102,
+          "kills_per_round": 0.11764705882352941
+        },
+        {
+          "name": "Tejo",
+          "kills": 14,
+          "rounds_against": 121,
+          "kills_per_round": 0.11570247933884298
+        },
+        {
+          "name": "Sova",
+          "kills": 8,
+          "rounds_against": 72,
+          "kills_per_round": 0.1111111111111111
+        }
+      ],
+      "most_killed_agent": [
+        "Skye",
+        82
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Miks",
+        "kills": 35,
+        "rounds_against": 49,
+        "kills_per_round": 0.7142857142857143
+      }
+    },
+    {
+      "riot_id": "Hedarabe#GMK",
+      "match_count": 32,
+      "total_kills": 442,
+      "top_killed_agents": [
+        {
+          "name": "KAY/O",
+          "kills": 13,
+          "rounds_against": 61,
+          "kills_per_round": 0.21311475409836064
+        },
+        {
+          "name": "Clove",
+          "kills": 36,
+          "rounds_against": 186,
+          "kills_per_round": 0.1935483870967742
+        },
+        {
+          "name": "Phoenix",
+          "kills": 11,
+          "rounds_against": 60,
+          "kills_per_round": 0.18333333333333332
+        },
+        {
+          "name": "Iso",
+          "kills": 11,
+          "rounds_against": 65,
+          "kills_per_round": 0.16923076923076924
+        },
+        {
+          "name": "Neon",
+          "kills": 30,
+          "rounds_against": 180,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Sage",
+          "kills": 13,
+          "rounds_against": 79,
+          "kills_per_round": 0.16455696202531644
+        },
+        {
+          "name": "Waylay",
+          "kills": 17,
+          "rounds_against": 106,
+          "kills_per_round": 0.16037735849056603
+        },
+        {
+          "name": "Jett",
+          "kills": 77,
+          "rounds_against": 493,
+          "kills_per_round": 0.15618661257606492
+        },
+        {
+          "name": "Raze",
+          "kills": 16,
+          "rounds_against": 111,
+          "kills_per_round": 0.14414414414414414
+        },
+        {
+          "name": "Fade",
+          "kills": 21,
+          "rounds_against": 146,
+          "kills_per_round": 0.14383561643835616
+        },
+        {
+          "name": "Deadlock",
+          "kills": 14,
+          "rounds_against": 98,
+          "kills_per_round": 0.14285714285714285
+        },
+        {
+          "name": "Omen",
+          "kills": 8,
+          "rounds_against": 58,
+          "kills_per_round": 0.13793103448275862
+        },
+        {
+          "name": "Reyna",
+          "kills": 35,
+          "rounds_against": 261,
+          "kills_per_round": 0.13409961685823754
+        },
+        {
+          "name": "Skye",
+          "kills": 33,
+          "rounds_against": 253,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Killjoy",
+          "kills": 10,
+          "rounds_against": 82,
+          "kills_per_round": 0.12195121951219512
+        },
+        {
+          "name": "Breach",
+          "kills": 15,
+          "rounds_against": 129,
+          "kills_per_round": 0.11627906976744186
+        },
+        {
+          "name": "Gekko",
+          "kills": 7,
+          "rounds_against": 63,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Miks",
+          "kills": 30,
+          "rounds_against": 275,
+          "kills_per_round": 0.10909090909090909
+        },
+        {
+          "name": "Veto",
+          "kills": 2,
+          "rounds_against": 19,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Sova",
+          "kills": 4,
+          "rounds_against": 40,
+          "kills_per_round": 0.1
+        },
+        {
+          "name": "Astra",
+          "kills": 4,
+          "rounds_against": 44,
+          "kills_per_round": 0.09090909090909091
+        },
+        {
+          "name": "Chamber",
+          "kills": 24,
+          "rounds_against": 274,
+          "kills_per_round": 0.08759124087591241
+        },
+        {
+          "name": "Viper",
+          "kills": 4,
+          "rounds_against": 46,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Vyse",
+          "kills": 1,
+          "rounds_against": 19,
+          "kills_per_round": 0.05263157894736842
+        },
+        {
+          "name": "Brimstone",
+          "kills": 4,
+          "rounds_against": 90,
+          "kills_per_round": 0.044444444444444446
+        },
+        {
+          "name": "Harbor",
+          "kills": 1,
+          "rounds_against": 35,
+          "kills_per_round": 0.02857142857142857
+        },
+        {
+          "name": "Cypher",
+          "kills": 1,
+          "rounds_against": 42,
+          "kills_per_round": 0.023809523809523808
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        77
+      ],
+      "best_kills_per_round_agent": {
+        "name": "KAY/O",
+        "kills": 13,
+        "rounds_against": 61,
+        "kills_per_round": 0.21311475409836064
+      }
+    },
+    {
+      "riot_id": "myo#mezzo",
+      "match_count": 40,
+      "total_kills": 322,
+      "top_killed_agents": [
+        {
+          "name": "Sage",
+          "kills": 25,
+          "rounds_against": 72,
+          "kills_per_round": 0.3472222222222222
+        },
+        {
+          "name": "KAY/O",
+          "kills": 18,
+          "rounds_against": 54,
+          "kills_per_round": 0.3333333333333333
+        },
+        {
+          "name": "Omen",
+          "kills": 17,
+          "rounds_against": 57,
+          "kills_per_round": 0.2982456140350877
+        },
+        {
+          "name": "Harbor",
+          "kills": 14,
+          "rounds_against": 49,
+          "kills_per_round": 0.2857142857142857
+        },
+        {
+          "name": "Skye",
+          "kills": 12,
+          "rounds_against": 44,
+          "kills_per_round": 0.2727272727272727
+        },
+        {
+          "name": "Gekko",
+          "kills": 13,
+          "rounds_against": 50,
+          "kills_per_round": 0.26
+        },
+        {
+          "name": "Reyna",
+          "kills": 24,
+          "rounds_against": 98,
+          "kills_per_round": 0.24489795918367346
+        },
+        {
+          "name": "Veto",
+          "kills": 16,
+          "rounds_against": 66,
+          "kills_per_round": 0.24242424242424243
+        },
+        {
+          "name": "Vyse",
+          "kills": 11,
+          "rounds_against": 46,
+          "kills_per_round": 0.2391304347826087
+        },
+        {
+          "name": "Brimstone",
+          "kills": 10,
+          "rounds_against": 42,
+          "kills_per_round": 0.23809523809523808
+        },
+        {
+          "name": "Sova",
+          "kills": 9,
+          "rounds_against": 39,
+          "kills_per_round": 0.23076923076923078
+        },
+        {
+          "name": "Viper",
+          "kills": 14,
+          "rounds_against": 61,
+          "kills_per_round": 0.22950819672131148
+        },
+        {
+          "name": "Chamber",
+          "kills": 13,
+          "rounds_against": 57,
+          "kills_per_round": 0.22807017543859648
+        },
+        {
+          "name": "Breach",
+          "kills": 2,
+          "rounds_against": 9,
+          "kills_per_round": 0.2222222222222222
+        },
+        {
+          "name": "Fade",
+          "kills": 9,
+          "rounds_against": 42,
+          "kills_per_round": 0.21428571428571427
+        },
+        {
+          "name": "Waylay",
+          "kills": 11,
+          "rounds_against": 52,
+          "kills_per_round": 0.21153846153846154
+        },
+        {
+          "name": "Killjoy",
+          "kills": 9,
+          "rounds_against": 45,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Cypher",
+          "kills": 10,
+          "rounds_against": 51,
+          "kills_per_round": 0.19607843137254902
+        },
+        {
+          "name": "Deadlock",
+          "kills": 12,
+          "rounds_against": 62,
+          "kills_per_round": 0.1935483870967742
+        },
+        {
+          "name": "Yoru",
+          "kills": 14,
+          "rounds_against": 75,
+          "kills_per_round": 0.18666666666666668
+        },
+        {
+          "name": "Iso",
+          "kills": 13,
+          "rounds_against": 71,
+          "kills_per_round": 0.18309859154929578
+        },
+        {
+          "name": "Neon",
+          "kills": 11,
+          "rounds_against": 62,
+          "kills_per_round": 0.1774193548387097
+        },
+        {
+          "name": "Raze",
+          "kills": 5,
+          "rounds_against": 29,
+          "kills_per_round": 0.1724137931034483
+        },
+        {
+          "name": "Phoenix",
+          "kills": 10,
+          "rounds_against": 68,
+          "kills_per_round": 0.14705882352941177
+        },
+        {
+          "name": "Tejo",
+          "kills": 6,
+          "rounds_against": 45,
+          "kills_per_round": 0.13333333333333333
+        },
+        {
+          "name": "Astra",
+          "kills": 6,
+          "rounds_against": 46,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Jett",
+          "kills": 4,
+          "rounds_against": 37,
+          "kills_per_round": 0.10810810810810811
+        },
+        {
+          "name": "Clove",
+          "kills": 4,
+          "rounds_against": 46,
+          "kills_per_round": 0.08695652173913043
+        }
+      ],
+      "most_killed_agent": [
+        "Sage",
+        25
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Sage",
+        "kills": 25,
+        "rounds_against": 72,
+        "kills_per_round": 0.3472222222222222
+      }
+    },
+    {
+      "riot_id": "BladeO#KCORP",
+      "match_count": 18,
+      "total_kills": 279,
+      "top_killed_agents": [
+        {
+          "name": "Jett",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Neon",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Phoenix",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Omen",
+          "kills": 27,
+          "rounds_against": 171,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Sova",
+          "kills": 27,
+          "rounds_against": 171,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Veto",
+          "kills": 36,
+          "rounds_against": 234,
+          "kills_per_round": 0.15384615384615385
+        },
+        {
+          "name": "Vyse",
+          "kills": 27,
+          "rounds_against": 234,
+          "kills_per_round": 0.11538461538461539
+        },
+        {
+          "name": "Deadlock",
+          "kills": 18,
+          "rounds_against": 171,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Raze",
+          "kills": 9,
+          "rounds_against": 171,
+          "kills_per_round": 0.05263157894736842
+        }
+      ],
+      "most_killed_agent": [
+        "Phoenix",
+        45
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Jett",
+        "kills": 45,
+        "rounds_against": 234,
+        "kills_per_round": 0.19230769230769232
+      }
+    },
+    {
+      "riot_id": "SEIICHI#L0V3U",
+      "match_count": 13,
+      "total_kills": 231,
+      "top_killed_agents": [
+        {
+          "name": "Chamber",
+          "kills": 36,
+          "rounds_against": 148,
+          "kills_per_round": 0.24324324324324326
+        },
+        {
+          "name": "Iso",
+          "kills": 11,
+          "rounds_against": 46,
+          "kills_per_round": 0.2391304347826087
+        },
+        {
+          "name": "Skye",
+          "kills": 29,
+          "rounds_against": 127,
+          "kills_per_round": 0.2283464566929134
+        },
+        {
+          "name": "Jett",
+          "kills": 43,
+          "rounds_against": 190,
+          "kills_per_round": 0.22631578947368422
+        },
+        {
+          "name": "Gekko",
+          "kills": 4,
+          "rounds_against": 19,
+          "kills_per_round": 0.21052631578947367
+        },
+        {
+          "name": "Fade",
+          "kills": 9,
+          "rounds_against": 46,
+          "kills_per_round": 0.1956521739130435
+        },
+        {
+          "name": "Deadlock",
+          "kills": 7,
+          "rounds_against": 42,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Harbor",
+          "kills": 3,
+          "rounds_against": 18,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Vyse",
+          "kills": 3,
+          "rounds_against": 19,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Neon",
+          "kills": 19,
+          "rounds_against": 121,
+          "kills_per_round": 0.15702479338842976
+        },
+        {
+          "name": "Clove",
+          "kills": 11,
+          "rounds_against": 78,
+          "kills_per_round": 0.14102564102564102
+        },
+        {
+          "name": "Breach",
+          "kills": 6,
+          "rounds_against": 46,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Phoenix",
+          "kills": 3,
+          "rounds_against": 23,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Reyna",
+          "kills": 15,
+          "rounds_against": 119,
+          "kills_per_round": 0.12605042016806722
+        },
+        {
+          "name": "Miks",
+          "kills": 10,
+          "rounds_against": 86,
+          "kills_per_round": 0.11627906976744186
+        },
+        {
+          "name": "Brimstone",
+          "kills": 10,
+          "rounds_against": 90,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Raze",
+          "kills": 5,
+          "rounds_against": 46,
+          "kills_per_round": 0.10869565217391304
+        },
+        {
+          "name": "KAY/O",
+          "kills": 2,
+          "rounds_against": 22,
+          "kills_per_round": 0.09090909090909091
+        },
+        {
+          "name": "Astra",
+          "kills": 2,
+          "rounds_against": 23,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Killjoy",
+          "kills": 2,
+          "rounds_against": 23,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Sage",
+          "kills": 1,
+          "rounds_against": 20,
+          "kills_per_round": 0.05
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        43
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Chamber",
+        "kills": 36,
+        "rounds_against": 148,
+        "kills_per_round": 0.24324324324324326
+      }
+    },
+    {
+      "riot_id": "Knut#crepe",
+      "match_count": 10,
+      "total_kills": 162,
+      "top_killed_agents": [
+        {
+          "name": "Deadlock",
+          "kills": 8,
+          "rounds_against": 24,
+          "kills_per_round": 0.3333333333333333
+        },
+        {
+          "name": "Raze",
+          "kills": 7,
+          "rounds_against": 24,
+          "kills_per_round": 0.2916666666666667
+        },
+        {
+          "name": "Reyna",
+          "kills": 9,
+          "rounds_against": 38,
+          "kills_per_round": 0.23684210526315788
+        },
+        {
+          "name": "Miks",
+          "kills": 9,
+          "rounds_against": 42,
+          "kills_per_round": 0.21428571428571427
+        },
+        {
+          "name": "Viper",
+          "kills": 4,
+          "rounds_against": 20,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Brimstone",
+          "kills": 9,
+          "rounds_against": 47,
+          "kills_per_round": 0.19148936170212766
+        },
+        {
+          "name": "Fade",
+          "kills": 4,
+          "rounds_against": 23,
+          "kills_per_round": 0.17391304347826086
+        },
+        {
+          "name": "Killjoy",
+          "kills": 8,
+          "rounds_against": 47,
+          "kills_per_round": 0.1702127659574468
+        },
+        {
+          "name": "Waylay",
+          "kills": 4,
+          "rounds_against": 24,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "KAY/O",
+          "kills": 10,
+          "rounds_against": 61,
+          "kills_per_round": 0.16393442622950818
+        },
+        {
+          "name": "Skye",
+          "kills": 18,
+          "rounds_against": 111,
+          "kills_per_round": 0.16216216216216217
+        },
+        {
+          "name": "Clove",
+          "kills": 13,
+          "rounds_against": 84,
+          "kills_per_round": 0.15476190476190477
+        },
+        {
+          "name": "Sage",
+          "kills": 9,
+          "rounds_against": 59,
+          "kills_per_round": 0.15254237288135594
+        },
+        {
+          "name": "Breach",
+          "kills": 6,
+          "rounds_against": 42,
+          "kills_per_round": 0.14285714285714285
+        },
+        {
+          "name": "Astra",
+          "kills": 3,
+          "rounds_against": 21,
+          "kills_per_round": 0.14285714285714285
+        },
+        {
+          "name": "Neon",
+          "kills": 7,
+          "rounds_against": 63,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Chamber",
+          "kills": 7,
+          "rounds_against": 65,
+          "kills_per_round": 0.1076923076923077
+        },
+        {
+          "name": "Jett",
+          "kills": 23,
+          "rounds_against": 214,
+          "kills_per_round": 0.10747663551401869
+        },
+        {
+          "name": "Iso",
+          "kills": 2,
+          "rounds_against": 23,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Gekko",
+          "kills": 1,
+          "rounds_against": 19,
+          "kills_per_round": 0.05263157894736842
+        },
+        {
+          "name": "Vyse",
+          "kills": 1,
+          "rounds_against": 19,
+          "kills_per_round": 0.05263157894736842
+        }
+      ],
+      "most_killed_agent": [
+        "Jett",
+        23
+      ],
+      "best_kills_per_round_agent": {
+        "name": "Deadlock",
+        "kills": 8,
+        "rounds_against": 24,
+        "kills_per_round": 0.3333333333333333
+      }
+    }
+  ],
+  "agents": [
+    {
+      "agent": "Jett",
+      "total_deaths": 8257,
+      "top_killers": [
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 43,
+          "rounds_against": 190,
+          "kills_per_round": 0.22631578947368422
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 73,
+          "rounds_against": 347,
+          "kills_per_round": 0.21037463976945245
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 703,
+          "rounds_against": 3441,
+          "kills_per_round": 0.20430107526881722
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 307,
+          "rounds_against": 1554,
+          "kills_per_round": 0.19755469755469757
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 475,
+          "rounds_against": 2489,
+          "kills_per_round": 0.19083969465648856
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 18,
+          "rounds_against": 102,
+          "kills_per_round": 0.17647058823529413
+        },
+        {
+          "name": "Lox#728",
+          "kills": 353,
+          "rounds_against": 2073,
+          "kills_per_round": 0.17028461167390255
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 77,
+          "rounds_against": 493,
+          "kills_per_round": 0.15618661257606492
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 308,
+          "rounds_against": 2217,
+          "kills_per_round": 0.13892647722147045
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 283,
+          "rounds_against": 2274,
+          "kills_per_round": 0.12445030782761654
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 327,
+          "rounds_against": 2652,
+          "kills_per_round": 0.12330316742081449
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 25,
+          "rounds_against": 220,
+          "kills_per_round": 0.11363636363636363
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 286,
+          "rounds_against": 2559,
+          "kills_per_round": 0.11176240719030871
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 4,
+          "rounds_against": 37,
+          "kills_per_round": 0.10810810810810811
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 23,
+          "rounds_against": 214,
+          "kills_per_round": 0.10747663551401869
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 136,
+          "rounds_against": 1547,
+          "kills_per_round": 0.08791208791208792
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        703
+      ],
+      "most_efficient_killer": {
+        "name": "SEIICHI#L0V3U",
+        "kills": 43,
+        "rounds_against": 190,
+        "kills_per_round": 0.22631578947368422
+      }
+    },
+    {
+      "agent": "Omen",
+      "total_deaths": 6082,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 17,
+          "rounds_against": 57,
+          "kills_per_round": 0.2982456140350877
+        },
+        {
+          "name": "Lox#728",
+          "kills": 202,
+          "rounds_against": 942,
+          "kills_per_round": 0.21443736730360935
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 337,
+          "rounds_against": 1676,
+          "kills_per_round": 0.20107398568019094
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 132,
+          "rounds_against": 679,
+          "kills_per_round": 0.19440353460972018
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 21,
+          "rounds_against": 112,
+          "kills_per_round": 0.1875
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 27,
+          "rounds_against": 171,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 8,
+          "rounds_against": 58,
+          "kills_per_round": 0.13793103448275862
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 133,
+          "rounds_against": 976,
+          "kills_per_round": 0.1362704918032787
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 133,
+          "rounds_against": 1007,
+          "kills_per_round": 0.1320754716981132
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 129,
+          "rounds_against": 982,
+          "kills_per_round": 0.13136456211812628
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 171,
+          "rounds_against": 1403,
+          "kills_per_round": 0.12188168210976479
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 6,
+          "rounds_against": 55,
+          "kills_per_round": 0.10909090909090909
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 80,
+          "rounds_against": 1130,
+          "kills_per_round": 0.07079646017699115
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 44,
+          "rounds_against": 964,
+          "kills_per_round": 0.04564315352697095
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        337
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 17,
+        "rounds_against": 57,
+        "kills_per_round": 0.2982456140350877
+      }
+    },
+    {
+      "agent": "Skye",
+      "total_deaths": 5346,
+      "top_killers": [
+        {
+          "name": "Gabriel#sau6",
+          "kills": 82,
+          "rounds_against": 262,
+          "kills_per_round": 0.31297709923664124
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 12,
+          "rounds_against": 44,
+          "kills_per_round": 0.2727272727272727
+        },
+        {
+          "name": "Lox#728",
+          "kills": 274,
+          "rounds_against": 1185,
+          "kills_per_round": 0.23122362869198312
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 29,
+          "rounds_against": 127,
+          "kills_per_round": 0.2283464566929134
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 223,
+          "rounds_against": 1091,
+          "kills_per_round": 0.20439963336388633
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 200,
+          "rounds_against": 1061,
+          "kills_per_round": 0.1885014137606032
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 209,
+          "rounds_against": 1272,
+          "kills_per_round": 0.16430817610062892
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 18,
+          "rounds_against": 111,
+          "kills_per_round": 0.16216216216216217
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 131,
+          "rounds_against": 843,
+          "kills_per_round": 0.1553973902728351
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 130,
+          "rounds_against": 937,
+          "kills_per_round": 0.13874066168623267
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 33,
+          "rounds_against": 253,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 69,
+          "rounds_against": 540,
+          "kills_per_round": 0.12777777777777777
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 18,
+          "rounds_against": 148,
+          "kills_per_round": 0.12162162162162163
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 151,
+          "rounds_against": 1278,
+          "kills_per_round": 0.11815336463223787
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 31,
+          "rounds_against": 758,
+          "kills_per_round": 0.040897097625329816
+        }
+      ],
+      "most_common_killer": [
+        "Lox#728",
+        274
+      ],
+      "most_efficient_killer": {
+        "name": "Gabriel#sau6",
+        "kills": 82,
+        "rounds_against": 262,
+        "kills_per_round": 0.31297709923664124
+      }
+    },
+    {
+      "agent": "Sage",
+      "total_deaths": 4032,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 25,
+          "rounds_against": 72,
+          "kills_per_round": 0.3472222222222222
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 49,
+          "rounds_against": 185,
+          "kills_per_round": 0.2648648648648649
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 405,
+          "rounds_against": 1789,
+          "kills_per_round": 0.22638345444382338
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 32,
+          "rounds_against": 176,
+          "kills_per_round": 0.18181818181818182
+        },
+        {
+          "name": "Lox#728",
+          "kills": 219,
+          "rounds_against": 1216,
+          "kills_per_round": 0.18009868421052633
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 192,
+          "rounds_against": 1068,
+          "kills_per_round": 0.1797752808988764
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 265,
+          "rounds_against": 1499,
+          "kills_per_round": 0.17678452301534356
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 13,
+          "rounds_against": 79,
+          "kills_per_round": 0.16455696202531644
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 9,
+          "rounds_against": 59,
+          "kills_per_round": 0.15254237288135594
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 176,
+          "rounds_against": 1296,
+          "kills_per_round": 0.13580246913580246
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 24,
+          "rounds_against": 184,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 210,
+          "rounds_against": 1810,
+          "kills_per_round": 0.11602209944751381
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 211,
+          "rounds_against": 1969,
+          "kills_per_round": 0.10716099542915185
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 106,
+          "rounds_against": 1009,
+          "kills_per_round": 0.10505450941526263
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 1,
+          "rounds_against": 20,
+          "kills_per_round": 0.05
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 90,
+          "rounds_against": 1806,
+          "kills_per_round": 0.04983388704318937
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        405
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 25,
+        "rounds_against": 72,
+        "kills_per_round": 0.3472222222222222
+      }
+    },
+    {
+      "agent": "Cypher",
+      "total_deaths": 3770,
+      "top_killers": [
+        {
+          "name": "Lox#728",
+          "kills": 114,
+          "rounds_against": 491,
+          "kills_per_round": 0.23217922606924643
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 184,
+          "rounds_against": 833,
+          "kills_per_round": 0.22088835534213686
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 193,
+          "rounds_against": 979,
+          "kills_per_round": 0.19713993871297242
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 10,
+          "rounds_against": 51,
+          "kills_per_round": 0.19607843137254902
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 102,
+          "rounds_against": 672,
+          "kills_per_round": 0.15178571428571427
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 4,
+          "rounds_against": 36,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 65,
+          "rounds_against": 591,
+          "kills_per_round": 0.10998307952622674
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 101,
+          "rounds_against": 996,
+          "kills_per_round": 0.10140562248995984
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 90,
+          "rounds_against": 895,
+          "kills_per_round": 0.1005586592178771
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 20,
+          "rounds_against": 272,
+          "kills_per_round": 0.07352941176470588
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 7,
+          "rounds_against": 112,
+          "kills_per_round": 0.0625
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 46,
+          "rounds_against": 1059,
+          "kills_per_round": 0.04343720491029273
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 1,
+          "rounds_against": 42,
+          "kills_per_round": 0.023809523809523808
+        }
+      ],
+      "most_common_killer": [
+        "Kaisen#9999",
+        193
+      ],
+      "most_efficient_killer": {
+        "name": "Lox#728",
+        "kills": 114,
+        "rounds_against": 491,
+        "kills_per_round": 0.23217922606924643
+      }
+    },
+    {
+      "agent": "Chamber",
+      "total_deaths": 3703,
+      "top_killers": [
+        {
+          "name": "Gabriel#sau6",
+          "kills": 40,
+          "rounds_against": 160,
+          "kills_per_round": 0.25
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 36,
+          "rounds_against": 148,
+          "kills_per_round": 0.24324324324324326
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 13,
+          "rounds_against": 57,
+          "kills_per_round": 0.22807017543859648
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 30,
+          "rounds_against": 138,
+          "kills_per_round": 0.21739130434782608
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 83,
+          "rounds_against": 414,
+          "kills_per_round": 0.20048309178743962
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 482,
+          "rounds_against": 2472,
+          "kills_per_round": 0.19498381877022652
+        },
+        {
+          "name": "Lox#728",
+          "kills": 251,
+          "rounds_against": 1469,
+          "kills_per_round": 0.1708645336963921
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 185,
+          "rounds_against": 1084,
+          "kills_per_round": 0.1706642066420664
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 323,
+          "rounds_against": 2443,
+          "kills_per_round": 0.1322144903806795
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 130,
+          "rounds_against": 1018,
+          "kills_per_round": 0.12770137524557956
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 274,
+          "rounds_against": 2148,
+          "kills_per_round": 0.12756052141527002
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 229,
+          "rounds_against": 1924,
+          "kills_per_round": 0.11902286902286903
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 7,
+          "rounds_against": 65,
+          "kills_per_round": 0.1076923076923077
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 90,
+          "rounds_against": 1012,
+          "kills_per_round": 0.08893280632411067
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 24,
+          "rounds_against": 274,
+          "kills_per_round": 0.08759124087591241
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 149,
+          "rounds_against": 1901,
+          "kills_per_round": 0.07837980010520779
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        482
+      ],
+      "most_efficient_killer": {
+        "name": "Gabriel#sau6",
+        "kills": 40,
+        "rounds_against": 160,
+        "kills_per_round": 0.25
+      }
+    },
+    {
+      "agent": "Neon",
+      "total_deaths": 3343,
+      "top_killers": [
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 50,
+          "rounds_against": 185,
+          "kills_per_round": 0.2702702702702703
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 40,
+          "rounds_against": 160,
+          "kills_per_round": 0.25
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 433,
+          "rounds_against": 1944,
+          "kills_per_round": 0.2227366255144033
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 78,
+          "rounds_against": 382,
+          "kills_per_round": 0.20418848167539266
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 259,
+          "rounds_against": 1366,
+          "kills_per_round": 0.18960468521229867
+        },
+        {
+          "name": "Lox#728",
+          "kills": 286,
+          "rounds_against": 1552,
+          "kills_per_round": 0.18427835051546393
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 11,
+          "rounds_against": 62,
+          "kills_per_round": 0.1774193548387097
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 30,
+          "rounds_against": 180,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 140,
+          "rounds_against": 844,
+          "kills_per_round": 0.16587677725118483
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 307,
+          "rounds_against": 1931,
+          "kills_per_round": 0.15898498187467633
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 19,
+          "rounds_against": 121,
+          "kills_per_round": 0.15702479338842976
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 204,
+          "rounds_against": 1588,
+          "kills_per_round": 0.12846347607052896
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 139,
+          "rounds_against": 1090,
+          "kills_per_round": 0.12752293577981652
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 7,
+          "rounds_against": 63,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 147,
+          "rounds_against": 1334,
+          "kills_per_round": 0.11019490254872563
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 116,
+          "rounds_against": 1318,
+          "kills_per_round": 0.08801213960546282
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        433
+      ],
+      "most_efficient_killer": {
+        "name": "Ben1ØLaden#Pog",
+        "kills": 50,
+        "rounds_against": 185,
+        "kills_per_round": 0.2702702702702703
+      }
+    },
+    {
+      "agent": "Reyna",
+      "total_deaths": 3343,
+      "top_killers": [
+        {
+          "name": "Gabriel#sau6",
+          "kills": 32,
+          "rounds_against": 121,
+          "kills_per_round": 0.2644628099173554
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 24,
+          "rounds_against": 98,
+          "kills_per_round": 0.24489795918367346
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 9,
+          "rounds_against": 38,
+          "kills_per_round": 0.23684210526315788
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 362,
+          "rounds_against": 1568,
+          "kills_per_round": 0.2308673469387755
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 314,
+          "rounds_against": 1590,
+          "kills_per_round": 0.19748427672955976
+        },
+        {
+          "name": "Lox#728",
+          "kills": 196,
+          "rounds_against": 1026,
+          "kills_per_round": 0.19103313840155944
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 40,
+          "rounds_against": 228,
+          "kills_per_round": 0.17543859649122806
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 48,
+          "rounds_against": 286,
+          "kills_per_round": 0.16783216783216784
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 127,
+          "rounds_against": 793,
+          "kills_per_round": 0.1601513240857503
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 192,
+          "rounds_against": 1280,
+          "kills_per_round": 0.15
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 143,
+          "rounds_against": 1028,
+          "kills_per_round": 0.13910505836575876
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 35,
+          "rounds_against": 261,
+          "kills_per_round": 0.13409961685823754
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 216,
+          "rounds_against": 1655,
+          "kills_per_round": 0.13051359516616315
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 15,
+          "rounds_against": 119,
+          "kills_per_round": 0.12605042016806722
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 152,
+          "rounds_against": 1251,
+          "kills_per_round": 0.12150279776179057
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 132,
+          "rounds_against": 1688,
+          "kills_per_round": 0.07819905213270142
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        362
+      ],
+      "most_efficient_killer": {
+        "name": "Gabriel#sau6",
+        "kills": 32,
+        "rounds_against": 121,
+        "kills_per_round": 0.2644628099173554
+      }
+    },
+    {
+      "agent": "Miks",
+      "total_deaths": 3230,
+      "top_killers": [
+        {
+          "name": "Gabriel#sau6",
+          "kills": 35,
+          "rounds_against": 49,
+          "kills_per_round": 0.7142857142857143
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 9,
+          "rounds_against": 42,
+          "kills_per_round": 0.21428571428571427
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 359,
+          "rounds_against": 1768,
+          "kills_per_round": 0.20305429864253394
+        },
+        {
+          "name": "Lox#728",
+          "kills": 205,
+          "rounds_against": 1010,
+          "kills_per_round": 0.20297029702970298
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 168,
+          "rounds_against": 912,
+          "kills_per_round": 0.18421052631578946
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 319,
+          "rounds_against": 1770,
+          "kills_per_round": 0.18022598870056497
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 312,
+          "rounds_against": 1799,
+          "kills_per_round": 0.1734296831573096
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 56,
+          "rounds_against": 330,
+          "kills_per_round": 0.1696969696969697
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 15,
+          "rounds_against": 89,
+          "kills_per_round": 0.16853932584269662
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 68,
+          "rounds_against": 456,
+          "kills_per_round": 0.14912280701754385
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 10,
+          "rounds_against": 86,
+          "kills_per_round": 0.11627906976744186
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 91,
+          "rounds_against": 798,
+          "kills_per_round": 0.11403508771929824
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 30,
+          "rounds_against": 275,
+          "kills_per_round": 0.10909090909090909
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 148,
+          "rounds_against": 1487,
+          "kills_per_round": 0.09952925353059852
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 114,
+          "rounds_against": 1590,
+          "kills_per_round": 0.07169811320754717
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        359
+      ],
+      "most_efficient_killer": {
+        "name": "Gabriel#sau6",
+        "kills": 35,
+        "rounds_against": 49,
+        "kills_per_round": 0.7142857142857143
+      }
+    },
+    {
+      "agent": "Raze",
+      "total_deaths": 3005,
+      "top_killers": [
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 72,
+          "rounds_against": 204,
+          "kills_per_round": 0.35294117647058826
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 7,
+          "rounds_against": 24,
+          "kills_per_round": 0.2916666666666667
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 232,
+          "rounds_against": 920,
+          "kills_per_round": 0.25217391304347825
+        },
+        {
+          "name": "Lox#728",
+          "kills": 182,
+          "rounds_against": 750,
+          "kills_per_round": 0.24266666666666667
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 32,
+          "rounds_against": 176,
+          "kills_per_round": 0.18181818181818182
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 5,
+          "rounds_against": 29,
+          "kills_per_round": 0.1724137931034483
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 60,
+          "rounds_against": 353,
+          "kills_per_round": 0.16997167138810199
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 14,
+          "rounds_against": 96,
+          "kills_per_round": 0.14583333333333334
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 16,
+          "rounds_against": 111,
+          "kills_per_round": 0.14414414414414414
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 101,
+          "rounds_against": 768,
+          "kills_per_round": 0.13151041666666666
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 97,
+          "rounds_against": 769,
+          "kills_per_round": 0.12613784135240572
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 56,
+          "rounds_against": 472,
+          "kills_per_round": 0.11864406779661017
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 71,
+          "rounds_against": 625,
+          "kills_per_round": 0.1136
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 5,
+          "rounds_against": 46,
+          "kills_per_round": 0.10869565217391304
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 82,
+          "rounds_against": 778,
+          "kills_per_round": 0.10539845758354756
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 96,
+          "rounds_against": 990,
+          "kills_per_round": 0.09696969696969697
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 9,
+          "rounds_against": 171,
+          "kills_per_round": 0.05263157894736842
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        232
+      ],
+      "most_efficient_killer": {
+        "name": "Ben1ØLaden#Pog",
+        "kills": 72,
+        "rounds_against": 204,
+        "kills_per_round": 0.35294117647058826
+      }
+    },
+    {
+      "agent": "Clove",
+      "total_deaths": 2989,
+      "top_killers": [
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 101,
+          "rounds_against": 306,
+          "kills_per_round": 0.3300653594771242
+        },
+        {
+          "name": "Lox#728",
+          "kills": 238,
+          "rounds_against": 810,
+          "kills_per_round": 0.2938271604938272
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 56,
+          "rounds_against": 278,
+          "kills_per_round": 0.2014388489208633
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 330,
+          "rounds_against": 1651,
+          "kills_per_round": 0.19987886129618412
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 244,
+          "rounds_against": 1233,
+          "kills_per_round": 0.1978913219789132
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 36,
+          "rounds_against": 186,
+          "kills_per_round": 0.1935483870967742
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 14,
+          "rounds_against": 76,
+          "kills_per_round": 0.18421052631578946
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 93,
+          "rounds_against": 561,
+          "kills_per_round": 0.1657754010695187
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 13,
+          "rounds_against": 84,
+          "kills_per_round": 0.15476190476190477
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 11,
+          "rounds_against": 78,
+          "kills_per_round": 0.14102564102564102
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 183,
+          "rounds_against": 1313,
+          "kills_per_round": 0.13937547600913938
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 205,
+          "rounds_against": 1605,
+          "kills_per_round": 0.1277258566978193
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 206,
+          "rounds_against": 1651,
+          "kills_per_round": 0.12477286493034524
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 129,
+          "rounds_against": 1466,
+          "kills_per_round": 0.08799454297407913
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 4,
+          "rounds_against": 46,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 58,
+          "rounds_against": 675,
+          "kills_per_round": 0.08592592592592592
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        330
+      ],
+      "most_efficient_killer": {
+        "name": "Ben1ØLaden#Pog",
+        "kills": 101,
+        "rounds_against": 306,
+        "kills_per_round": 0.3300653594771242
+      }
+    },
+    {
+      "agent": "Phoenix",
+      "total_deaths": 2564,
+      "top_killers": [
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 48,
+          "rounds_against": 138,
+          "kills_per_round": 0.34782608695652173
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 306,
+          "rounds_against": 1355,
+          "kills_per_round": 0.22583025830258302
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 11,
+          "rounds_against": 60,
+          "kills_per_round": 0.18333333333333332
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 200,
+          "rounds_against": 1095,
+          "kills_per_round": 0.182648401826484
+        },
+        {
+          "name": "Lox#728",
+          "kills": 131,
+          "rounds_against": 719,
+          "kills_per_round": 0.18219749652294853
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 18,
+          "rounds_against": 102,
+          "kills_per_round": 0.17647058823529413
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 48,
+          "rounds_against": 291,
+          "kills_per_round": 0.16494845360824742
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 137,
+          "rounds_against": 905,
+          "kills_per_round": 0.15138121546961325
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 10,
+          "rounds_against": 68,
+          "kills_per_round": 0.14705882352941177
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 262,
+          "rounds_against": 1883,
+          "kills_per_round": 0.13913967073818376
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 122,
+          "rounds_against": 899,
+          "kills_per_round": 0.135706340378198
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 3,
+          "rounds_against": 23,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 219,
+          "rounds_against": 1691,
+          "kills_per_round": 0.12950916617386163
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 80,
+          "rounds_against": 760,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 86,
+          "rounds_against": 1226,
+          "kills_per_round": 0.0701468189233279
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        306
+      ],
+      "most_efficient_killer": {
+        "name": "Ben1ØLaden#Pog",
+        "kills": 48,
+        "rounds_against": 138,
+        "kills_per_round": 0.34782608695652173
+      }
+    },
+    {
+      "agent": "Deadlock",
+      "total_deaths": 2152,
+      "top_killers": [
+        {
+          "name": "Knut#crepe",
+          "kills": 8,
+          "rounds_against": 24,
+          "kills_per_round": 0.3333333333333333
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 15,
+          "rounds_against": 57,
+          "kills_per_round": 0.2631578947368421
+        },
+        {
+          "name": "Lox#728",
+          "kills": 147,
+          "rounds_against": 648,
+          "kills_per_round": 0.22685185185185186
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 12,
+          "rounds_against": 62,
+          "kills_per_round": 0.1935483870967742
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 222,
+          "rounds_against": 1200,
+          "kills_per_round": 0.185
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 153,
+          "rounds_against": 893,
+          "kills_per_round": 0.1713325867861142
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 7,
+          "rounds_against": 42,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 73,
+          "rounds_against": 502,
+          "kills_per_round": 0.1454183266932271
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 14,
+          "rounds_against": 98,
+          "kills_per_round": 0.14285714285714285
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 142,
+          "rounds_against": 1022,
+          "kills_per_round": 0.13894324853228962
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 138,
+          "rounds_against": 1056,
+          "kills_per_round": 0.13068181818181818
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 12,
+          "rounds_against": 102,
+          "kills_per_round": 0.11764705882352941
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 76,
+          "rounds_against": 690,
+          "kills_per_round": 0.11014492753623188
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 18,
+          "rounds_against": 171,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 45,
+          "rounds_against": 589,
+          "kills_per_round": 0.07640067911714771
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 24,
+          "rounds_against": 495,
+          "kills_per_round": 0.048484848484848485
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        222
+      ],
+      "most_efficient_killer": {
+        "name": "Knut#crepe",
+        "kills": 8,
+        "rounds_against": 24,
+        "kills_per_round": 0.3333333333333333
+      }
+    },
+    {
+      "agent": "Tejo",
+      "total_deaths": 2134,
+      "top_killers": [
+        {
+          "name": "autostopom#al7qp",
+          "kills": 20,
+          "rounds_against": 64,
+          "kills_per_round": 0.3125
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 134,
+          "rounds_against": 549,
+          "kills_per_round": 0.24408014571949
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 95,
+          "rounds_against": 417,
+          "kills_per_round": 0.2278177458033573
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 171,
+          "rounds_against": 882,
+          "kills_per_round": 0.19387755102040816
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 73,
+          "rounds_against": 452,
+          "kills_per_round": 0.16150442477876106
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 83,
+          "rounds_against": 571,
+          "kills_per_round": 0.14535901926444833
+        },
+        {
+          "name": "Lox#728",
+          "kills": 22,
+          "rounds_against": 155,
+          "kills_per_round": 0.14193548387096774
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 6,
+          "rounds_against": 45,
+          "kills_per_round": 0.13333333333333333
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 15,
+          "rounds_against": 121,
+          "kills_per_round": 0.12396694214876033
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 14,
+          "rounds_against": 121,
+          "kills_per_round": 0.11570247933884298
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 29,
+          "rounds_against": 308,
+          "kills_per_round": 0.09415584415584416
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 24,
+          "rounds_against": 700,
+          "kills_per_round": 0.03428571428571429
+        }
+      ],
+      "most_common_killer": [
+        "Lagia#0102",
+        171
+      ],
+      "most_efficient_killer": {
+        "name": "autostopom#al7qp",
+        "kills": 20,
+        "rounds_against": 64,
+        "kills_per_round": 0.3125
+      }
+    },
+    {
+      "agent": "Gekko",
+      "total_deaths": 1906,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 13,
+          "rounds_against": 50,
+          "kills_per_round": 0.26
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 4,
+          "rounds_against": 19,
+          "kills_per_round": 0.21052631578947367
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 163,
+          "rounds_against": 855,
+          "kills_per_round": 0.19064327485380117
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 75,
+          "rounds_against": 396,
+          "kills_per_round": 0.1893939393939394
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 199,
+          "rounds_against": 1127,
+          "kills_per_round": 0.17657497781721385
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 42,
+          "rounds_against": 280,
+          "kills_per_round": 0.15
+        },
+        {
+          "name": "Lox#728",
+          "kills": 64,
+          "rounds_against": 446,
+          "kills_per_round": 0.14349775784753363
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 76,
+          "rounds_against": 568,
+          "kills_per_round": 0.13380281690140844
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 85,
+          "rounds_against": 696,
+          "kills_per_round": 0.1221264367816092
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 7,
+          "rounds_against": 63,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 101,
+          "rounds_against": 953,
+          "kills_per_round": 0.10598111227701994
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 90,
+          "rounds_against": 880,
+          "kills_per_round": 0.10227272727272728
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 1,
+          "rounds_against": 19,
+          "kills_per_round": 0.05263157894736842
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 15,
+          "rounds_against": 549,
+          "kills_per_round": 0.0273224043715847
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        199
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 13,
+        "rounds_against": 50,
+        "kills_per_round": 0.26
+      }
+    },
+    {
+      "agent": "Breach",
+      "total_deaths": 1882,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 2,
+          "rounds_against": 9,
+          "kills_per_round": 0.2222222222222222
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 214,
+          "rounds_against": 1079,
+          "kills_per_round": 0.19833178869323448
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 74,
+          "rounds_against": 463,
+          "kills_per_round": 0.15982721382289417
+        },
+        {
+          "name": "Lox#728",
+          "kills": 60,
+          "rounds_against": 405,
+          "kills_per_round": 0.14814814814814814
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 6,
+          "rounds_against": 42,
+          "kills_per_round": 0.14285714285714285
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 77,
+          "rounds_against": 558,
+          "kills_per_round": 0.13799283154121864
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 75,
+          "rounds_against": 573,
+          "kills_per_round": 0.13089005235602094
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 6,
+          "rounds_against": 46,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 79,
+          "rounds_against": 636,
+          "kills_per_round": 0.12421383647798742
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 15,
+          "rounds_against": 129,
+          "kills_per_round": 0.11627906976744186
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 86,
+          "rounds_against": 831,
+          "kills_per_round": 0.10348977135980746
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 6,
+          "rounds_against": 66,
+          "kills_per_round": 0.09090909090909091
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 10,
+          "rounds_against": 115,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 12,
+          "rounds_against": 152,
+          "kills_per_round": 0.07894736842105263
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        214
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 2,
+        "rounds_against": 9,
+        "kills_per_round": 0.2222222222222222
+      }
+    },
+    {
+      "agent": "KAY/O",
+      "total_deaths": 1803,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 18,
+          "rounds_against": 54,
+          "kills_per_round": 0.3333333333333333
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 56,
+          "rounds_against": 176,
+          "kills_per_round": 0.3181818181818182
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 56,
+          "rounds_against": 184,
+          "kills_per_round": 0.30434782608695654
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 139,
+          "rounds_against": 602,
+          "kills_per_round": 0.23089700996677742
+        },
+        {
+          "name": "Lox#728",
+          "kills": 198,
+          "rounds_against": 907,
+          "kills_per_round": 0.21830209481808158
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 13,
+          "rounds_against": 61,
+          "kills_per_round": 0.21311475409836064
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 46,
+          "rounds_against": 264,
+          "kills_per_round": 0.17424242424242425
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 130,
+          "rounds_against": 764,
+          "kills_per_round": 0.17015706806282724
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 12,
+          "rounds_against": 72,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 109,
+          "rounds_against": 663,
+          "kills_per_round": 0.16440422322775264
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 10,
+          "rounds_against": 61,
+          "kills_per_round": 0.16393442622950818
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 144,
+          "rounds_against": 924,
+          "kills_per_round": 0.15584415584415584
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 2,
+          "rounds_against": 22,
+          "kills_per_round": 0.09090909090909091
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 49,
+          "rounds_against": 591,
+          "kills_per_round": 0.0829103214890017
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 35,
+          "rounds_against": 444,
+          "kills_per_round": 0.07882882882882883
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 13,
+          "rounds_against": 428,
+          "kills_per_round": 0.030373831775700934
+        }
+      ],
+      "most_common_killer": [
+        "Lox#728",
+        198
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 18,
+        "rounds_against": 54,
+        "kills_per_round": 0.3333333333333333
+      }
+    },
+    {
+      "agent": "Sova",
+      "total_deaths": 1757,
+      "top_killers": [
+        {
+          "name": "demooo#0000",
+          "kills": 248,
+          "rounds_against": 1023,
+          "kills_per_round": 0.24242424242424243
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 9,
+          "rounds_against": 39,
+          "kills_per_round": 0.23076923076923078
+        },
+        {
+          "name": "Lox#728",
+          "kills": 105,
+          "rounds_against": 595,
+          "kills_per_round": 0.17647058823529413
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 50,
+          "rounds_against": 285,
+          "kills_per_round": 0.17543859649122806
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 27,
+          "rounds_against": 171,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 166,
+          "rounds_against": 1222,
+          "kills_per_round": 0.13584288052373159
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 100,
+          "rounds_against": 818,
+          "kills_per_round": 0.12224938875305623
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 8,
+          "rounds_against": 72,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 106,
+          "rounds_against": 1019,
+          "kills_per_round": 0.10402355250245339
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 4,
+          "rounds_against": 40,
+          "kills_per_round": 0.1
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 55,
+          "rounds_against": 556,
+          "kills_per_round": 0.09892086330935251
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 56,
+          "rounds_against": 574,
+          "kills_per_round": 0.0975609756097561
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 28,
+          "rounds_against": 360,
+          "kills_per_round": 0.07777777777777778
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 65,
+          "rounds_against": 964,
+          "kills_per_round": 0.06742738589211618
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        248
+      ],
+      "most_efficient_killer": {
+        "name": "demooo#0000",
+        "kills": 248,
+        "rounds_against": 1023,
+        "kills_per_round": 0.24242424242424243
+      }
+    },
+    {
+      "agent": "Fade",
+      "total_deaths": 1751,
+      "top_killers": [
+        {
+          "name": "autostopom#al7qp",
+          "kills": 6,
+          "rounds_against": 19,
+          "kills_per_round": 0.3157894736842105
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 101,
+          "rounds_against": 369,
+          "kills_per_round": 0.27371273712737126
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 9,
+          "rounds_against": 42,
+          "kills_per_round": 0.21428571428571427
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 9,
+          "rounds_against": 46,
+          "kills_per_round": 0.1956521739130435
+        },
+        {
+          "name": "Lox#728",
+          "kills": 144,
+          "rounds_against": 770,
+          "kills_per_round": 0.18701298701298702
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 4,
+          "rounds_against": 23,
+          "kills_per_round": 0.17391304347826086
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 65,
+          "rounds_against": 384,
+          "kills_per_round": 0.16927083333333334
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 216,
+          "rounds_against": 1280,
+          "kills_per_round": 0.16875
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 132,
+          "rounds_against": 814,
+          "kills_per_round": 0.16216216216216217
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 21,
+          "rounds_against": 146,
+          "kills_per_round": 0.14383561643835616
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 93,
+          "rounds_against": 741,
+          "kills_per_round": 0.12550607287449392
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 2,
+          "rounds_against": 17,
+          "kills_per_round": 0.11764705882352941
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 98,
+          "rounds_against": 935,
+          "kills_per_round": 0.10481283422459893
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 40,
+          "rounds_against": 405,
+          "kills_per_round": 0.09876543209876543
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 63,
+          "rounds_against": 689,
+          "kills_per_round": 0.09143686502177069
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        216
+      ],
+      "most_efficient_killer": {
+        "name": "autostopom#al7qp",
+        "kills": 6,
+        "rounds_against": 19,
+        "kills_per_round": 0.3157894736842105
+      }
+    },
+    {
+      "agent": "Brimstone",
+      "total_deaths": 1504,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 10,
+          "rounds_against": 42,
+          "kills_per_round": 0.23809523809523808
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 40,
+          "rounds_against": 184,
+          "kills_per_round": 0.21739130434782608
+        },
+        {
+          "name": "Lox#728",
+          "kills": 128,
+          "rounds_against": 612,
+          "kills_per_round": 0.20915032679738563
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 117,
+          "rounds_against": 604,
+          "kills_per_round": 0.19370860927152317
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 9,
+          "rounds_against": 47,
+          "kills_per_round": 0.19148936170212766
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 123,
+          "rounds_against": 670,
+          "kills_per_round": 0.18358208955223881
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 24,
+          "rounds_against": 138,
+          "kills_per_round": 0.17391304347826086
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 64,
+          "rounds_against": 464,
+          "kills_per_round": 0.13793103448275862
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 68,
+          "rounds_against": 512,
+          "kills_per_round": 0.1328125
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 70,
+          "rounds_against": 572,
+          "kills_per_round": 0.12237762237762238
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 58,
+          "rounds_against": 522,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 10,
+          "rounds_against": 90,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 24,
+          "rounds_against": 218,
+          "kills_per_round": 0.11009174311926606
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 4,
+          "rounds_against": 90,
+          "kills_per_round": 0.044444444444444446
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 26,
+          "rounds_against": 724,
+          "kills_per_round": 0.03591160220994475
+        }
+      ],
+      "most_common_killer": [
+        "Lox#728",
+        128
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 10,
+        "rounds_against": 42,
+        "kills_per_round": 0.23809523809523808
+      }
+    },
+    {
+      "agent": "Iso",
+      "total_deaths": 1387,
+      "top_killers": [
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 11,
+          "rounds_against": 46,
+          "kills_per_round": 0.2391304347826087
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 173,
+          "rounds_against": 879,
+          "kills_per_round": 0.19681456200227532
+        },
+        {
+          "name": "Lox#728",
+          "kills": 67,
+          "rounds_against": 351,
+          "kills_per_round": 0.1908831908831909
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 13,
+          "rounds_against": 71,
+          "kills_per_round": 0.18309859154929578
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 66,
+          "rounds_against": 365,
+          "kills_per_round": 0.18082191780821918
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 145,
+          "rounds_against": 817,
+          "kills_per_round": 0.17747858017135862
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 11,
+          "rounds_against": 65,
+          "kills_per_round": 0.16923076923076924
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 52,
+          "rounds_against": 309,
+          "kills_per_round": 0.16828478964401294
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 3,
+          "rounds_against": 19,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 115,
+          "rounds_against": 848,
+          "kills_per_round": 0.13561320754716982
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 60,
+          "rounds_against": 456,
+          "kills_per_round": 0.13157894736842105
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 4,
+          "rounds_against": 36,
+          "kills_per_round": 0.1111111111111111
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 2,
+          "rounds_against": 23,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 16,
+          "rounds_against": 192,
+          "kills_per_round": 0.08333333333333333
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 12,
+          "rounds_against": 556,
+          "kills_per_round": 0.02158273381294964
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        173
+      ],
+      "most_efficient_killer": {
+        "name": "SEIICHI#L0V3U",
+        "kills": 11,
+        "rounds_against": 46,
+        "kills_per_round": 0.2391304347826087
+      }
+    },
+    {
+      "agent": "Killjoy",
+      "total_deaths": 1293,
+      "top_killers": [
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 18,
+          "rounds_against": 72,
+          "kills_per_round": 0.25
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 162,
+          "rounds_against": 649,
+          "kills_per_round": 0.24961479198767333
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 26,
+          "rounds_against": 130,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 9,
+          "rounds_against": 45,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Lox#728",
+          "kills": 73,
+          "rounds_against": 393,
+          "kills_per_round": 0.18575063613231552
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 8,
+          "rounds_against": 47,
+          "kills_per_round": 0.1702127659574468
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 84,
+          "rounds_against": 548,
+          "kills_per_round": 0.15328467153284672
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 34,
+          "rounds_against": 235,
+          "kills_per_round": 0.14468085106382977
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 49,
+          "rounds_against": 353,
+          "kills_per_round": 0.1388101983002833
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 47,
+          "rounds_against": 355,
+          "kills_per_round": 0.1323943661971831
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 10,
+          "rounds_against": 82,
+          "kills_per_round": 0.12195121951219512
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 49,
+          "rounds_against": 407,
+          "kills_per_round": 0.12039312039312039
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 18,
+          "rounds_against": 150,
+          "kills_per_round": 0.12
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 2,
+          "rounds_against": 23,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 11,
+          "rounds_against": 326,
+          "kills_per_round": 0.03374233128834356
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        162
+      ],
+      "most_efficient_killer": {
+        "name": "Ben1ØLaden#Pog",
+        "kills": 18,
+        "rounds_against": 72,
+        "kills_per_round": 0.25
+      }
+    },
+    {
+      "agent": "Waylay",
+      "total_deaths": 1114,
+      "top_killers": [
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 10,
+          "rounds_against": 36,
+          "kills_per_round": 0.2777777777777778
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 11,
+          "rounds_against": 52,
+          "kills_per_round": 0.21153846153846154
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 91,
+          "rounds_against": 450,
+          "kills_per_round": 0.20222222222222222
+        },
+        {
+          "name": "Lox#728",
+          "kills": 44,
+          "rounds_against": 252,
+          "kills_per_round": 0.1746031746031746
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 145,
+          "rounds_against": 869,
+          "kills_per_round": 0.1668584579976985
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 4,
+          "rounds_against": 24,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 17,
+          "rounds_against": 106,
+          "kills_per_round": 0.16037735849056603
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 131,
+          "rounds_against": 817,
+          "kills_per_round": 0.16034271725826194
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 109,
+          "rounds_against": 830,
+          "kills_per_round": 0.13132530120481928
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 67,
+          "rounds_against": 569,
+          "kills_per_round": 0.11775043936731107
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 2,
+          "rounds_against": 19,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 40,
+          "rounds_against": 404,
+          "kills_per_round": 0.09900990099009901
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 56,
+          "rounds_against": 618,
+          "kills_per_round": 0.09061488673139159
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 8,
+          "rounds_against": 112,
+          "kills_per_round": 0.07142857142857142
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        145
+      ],
+      "most_efficient_killer": {
+        "name": "Ben1ØLaden#Pog",
+        "kills": 10,
+        "rounds_against": 36,
+        "kills_per_round": 0.2777777777777778
+      }
+    },
+    {
+      "agent": "Viper",
+      "total_deaths": 1070,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 14,
+          "rounds_against": 61,
+          "kills_per_round": 0.22950819672131148
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 4,
+          "rounds_against": 20,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Lox#728",
+          "kills": 147,
+          "rounds_against": 761,
+          "kills_per_round": 0.19316688567674112
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 64,
+          "rounds_against": 360,
+          "kills_per_round": 0.17777777777777778
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 85,
+          "rounds_against": 487,
+          "kills_per_round": 0.17453798767967146
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 58,
+          "rounds_against": 379,
+          "kills_per_round": 0.15303430079155672
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 84,
+          "rounds_against": 652,
+          "kills_per_round": 0.12883435582822086
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 65,
+          "rounds_against": 535,
+          "kills_per_round": 0.12149532710280374
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 44,
+          "rounds_against": 384,
+          "kills_per_round": 0.11458333333333333
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 48,
+          "rounds_against": 448,
+          "kills_per_round": 0.10714285714285714
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 4,
+          "rounds_against": 46,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 8,
+          "rounds_against": 288,
+          "kills_per_round": 0.027777777777777776
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 4,
+          "rounds_against": 156,
+          "kills_per_round": 0.02564102564102564
+        }
+      ],
+      "most_common_killer": [
+        "Lox#728",
+        147
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 14,
+        "rounds_against": 61,
+        "kills_per_round": 0.22950819672131148
+      }
+    },
+    {
+      "agent": "Yoru",
+      "total_deaths": 864,
+      "top_killers": [
+        {
+          "name": "demooo#0000",
+          "kills": 127,
+          "rounds_against": 476,
+          "kills_per_round": 0.2668067226890756
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 94,
+          "rounds_against": 385,
+          "kills_per_round": 0.24415584415584415
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 14,
+          "rounds_against": 75,
+          "kills_per_round": 0.18666666666666668
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 24,
+          "rounds_against": 144,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Ben1ØLaden#Pog",
+          "kills": 9,
+          "rounds_against": 72,
+          "kills_per_round": 0.125
+        },
+        {
+          "name": "Lox#728",
+          "kills": 16,
+          "rounds_against": 139,
+          "kills_per_round": 0.11510791366906475
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 41,
+          "rounds_against": 386,
+          "kills_per_round": 0.10621761658031088
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 24,
+          "rounds_against": 320,
+          "kills_per_round": 0.075
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 21,
+          "rounds_against": 346,
+          "kills_per_round": 0.06069364161849711
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 5,
+          "rounds_against": 130,
+          "kills_per_round": 0.038461538461538464
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        127
+      ],
+      "most_efficient_killer": {
+        "name": "demooo#0000",
+        "kills": 127,
+        "rounds_against": 476,
+        "kills_per_round": 0.2668067226890756
+      }
+    },
+    {
+      "agent": "Vyse",
+      "total_deaths": 731,
+      "top_killers": [
+        {
+          "name": "demooo#0000",
+          "kills": 137,
+          "rounds_against": 507,
+          "kills_per_round": 0.2702169625246548
+        },
+        {
+          "name": "Lox#728",
+          "kills": 65,
+          "rounds_against": 270,
+          "kills_per_round": 0.24074074074074073
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 11,
+          "rounds_against": 46,
+          "kills_per_round": 0.2391304347826087
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 8,
+          "rounds_against": 36,
+          "kills_per_round": 0.2222222222222222
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 64,
+          "rounds_against": 382,
+          "kills_per_round": 0.16753926701570682
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 6,
+          "rounds_against": 36,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 3,
+          "rounds_against": 19,
+          "kills_per_round": 0.15789473684210525
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 27,
+          "rounds_against": 234,
+          "kills_per_round": 0.11538461538461539
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 28,
+          "rounds_against": 292,
+          "kills_per_round": 0.0958904109589041
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 35,
+          "rounds_against": 454,
+          "kills_per_round": 0.07709251101321586
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 24,
+          "rounds_against": 414,
+          "kills_per_round": 0.057971014492753624
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 12,
+          "rounds_against": 220,
+          "kills_per_round": 0.05454545454545454
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 1,
+          "rounds_against": 19,
+          "kills_per_round": 0.05263157894736842
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 1,
+          "rounds_against": 19,
+          "kills_per_round": 0.05263157894736842
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        137
+      ],
+      "most_efficient_killer": {
+        "name": "demooo#0000",
+        "kills": 137,
+        "rounds_against": 507,
+        "kills_per_round": 0.2702169625246548
+      }
+    },
+    {
+      "agent": "Harbor",
+      "total_deaths": 633,
+      "top_killers": [
+        {
+          "name": "myo#mezzo",
+          "kills": 14,
+          "rounds_against": 49,
+          "kills_per_round": 0.2857142857142857
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 94,
+          "rounds_against": 349,
+          "kills_per_round": 0.2693409742120344
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 132,
+          "rounds_against": 507,
+          "kills_per_round": 0.2603550295857988
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 86,
+          "rounds_against": 501,
+          "kills_per_round": 0.17165668662674652
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 3,
+          "rounds_against": 18,
+          "kills_per_round": 0.16666666666666666
+        },
+        {
+          "name": "Lox#728",
+          "kills": 6,
+          "rounds_against": 49,
+          "kills_per_round": 0.12244897959183673
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 40,
+          "rounds_against": 365,
+          "kills_per_round": 0.1095890410958904
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 54,
+          "rounds_against": 573,
+          "kills_per_round": 0.09424083769633508
+        },
+        {
+          "name": "Ang3lFall#003",
+          "kills": 38,
+          "rounds_against": 413,
+          "kills_per_round": 0.09200968523002422
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 36,
+          "rounds_against": 472,
+          "kills_per_round": 0.07627118644067797
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 1,
+          "rounds_against": 35,
+          "kills_per_round": 0.02857142857142857
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        132
+      ],
+      "most_efficient_killer": {
+        "name": "myo#mezzo",
+        "kills": 14,
+        "rounds_against": 49,
+        "kills_per_round": 0.2857142857142857
+      }
+    },
+    {
+      "agent": "Astra",
+      "total_deaths": 454,
+      "top_killers": [
+        {
+          "name": "demooo#0000",
+          "kills": 55,
+          "rounds_against": 207,
+          "kills_per_round": 0.26570048309178745
+        },
+        {
+          "name": "Hallux goûtu#MIAM",
+          "kills": 32,
+          "rounds_against": 160,
+          "kills_per_round": 0.2
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 48,
+          "rounds_against": 300,
+          "kills_per_round": 0.16
+        },
+        {
+          "name": "Gabriel#sau6",
+          "kills": 24,
+          "rounds_against": 160,
+          "kills_per_round": 0.15
+        },
+        {
+          "name": "Knut#crepe",
+          "kills": 3,
+          "rounds_against": 21,
+          "kills_per_round": 0.14285714285714285
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 6,
+          "rounds_against": 46,
+          "kills_per_round": 0.13043478260869565
+        },
+        {
+          "name": "Lox#728",
+          "kills": 38,
+          "rounds_against": 346,
+          "kills_per_round": 0.10982658959537572
+        },
+        {
+          "name": "Natew#EUW",
+          "kills": 15,
+          "rounds_against": 140,
+          "kills_per_round": 0.10714285714285714
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 4,
+          "rounds_against": 44,
+          "kills_per_round": 0.09090909090909091
+        },
+        {
+          "name": "SEIICHI#L0V3U",
+          "kills": 2,
+          "rounds_against": 23,
+          "kills_per_round": 0.08695652173913043
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 5,
+          "rounds_against": 140,
+          "kills_per_round": 0.03571428571428571
+        }
+      ],
+      "most_common_killer": [
+        "demooo#0000",
+        55
+      ],
+      "most_efficient_killer": {
+        "name": "demooo#0000",
+        "kills": 55,
+        "rounds_against": 207,
+        "kills_per_round": 0.26570048309178745
+      }
+    },
+    {
+      "agent": "Veto",
+      "total_deaths": 405,
+      "top_killers": [
+        {
+          "name": "Natew#EUW",
+          "kills": 2,
+          "rounds_against": 7,
+          "kills_per_round": 0.2857142857142857
+        },
+        {
+          "name": "autostopom#al7qp",
+          "kills": 15,
+          "rounds_against": 57,
+          "kills_per_round": 0.2631578947368421
+        },
+        {
+          "name": "myo#mezzo",
+          "kills": 16,
+          "rounds_against": 66,
+          "kills_per_round": 0.24242424242424243
+        },
+        {
+          "name": "Lagia#0102",
+          "kills": 45,
+          "rounds_against": 234,
+          "kills_per_round": 0.19230769230769232
+        },
+        {
+          "name": "Kaisen#9999",
+          "kills": 48,
+          "rounds_against": 291,
+          "kills_per_round": 0.16494845360824742
+        },
+        {
+          "name": "BladeO#KCORP",
+          "kills": 36,
+          "rounds_against": 234,
+          "kills_per_round": 0.15384615384615385
+        },
+        {
+          "name": "Lox#728",
+          "kills": 9,
+          "rounds_against": 66,
+          "kills_per_round": 0.13636363636363635
+        },
+        {
+          "name": "demooo#0000",
+          "kills": 42,
+          "rounds_against": 310,
+          "kills_per_round": 0.13548387096774195
+        },
+        {
+          "name": "3ceraptor#EUW",
+          "kills": 27,
+          "rounds_against": 234,
+          "kills_per_round": 0.11538461538461539
+        },
+        {
+          "name": "Hedarabe#GMK",
+          "kills": 2,
+          "rounds_against": 19,
+          "kills_per_round": 0.10526315789473684
+        },
+        {
+          "name": "Xern0#EUW",
+          "kills": 5,
+          "rounds_against": 58,
+          "kills_per_round": 0.08620689655172414
+        }
+      ],
+      "most_common_killer": [
+        "Kaisen#9999",
+        48
+      ],
+      "most_efficient_killer": {
+        "name": "Natew#EUW",
+        "kills": 2,
+        "rounds_against": 7,
+        "kills_per_round": 0.2857142857142857
+      }
+    }
+  ]
+}

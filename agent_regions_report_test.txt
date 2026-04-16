@@ -1,0 +1,307 @@
+Analyse des performances contre les regions d'origine des agents ennemis
+
+Global - region dominante ennemie
+
+Afrique: matchs=157 win_rate=50.32% score=3630.0 K/D/A=12.7/12.1/4.2
+Ameriques: matchs=475 win_rate=53.47% score=3448.8 K/D/A=12.0/11.9/4.2
+Asie de l'Est: matchs=513 win_rate=51.07% score=3774.2 K/D/A=13.1/12.8/4.4
+Asie du Sud: matchs=39 win_rate=23.08% score=2293.0 K/D/A=8.0/9.3/3.2
+Asie du Sud-Est: matchs=116 win_rate=42.24% score=3119.7 K/D/A=10.9/11.0/3.9
+Europe: matchs=622 win_rate=43.09% score=3411.1 K/D/A=11.8/12.2/4.2
+Inconnu: matchs=391 win_rate=58.57% score=3790.2 K/D/A=13.3/12.8/4.6
+Moyen-Orient: matchs=78 win_rate=44.87% score=3353.3 K/D/A=11.7/11.7/4.2
+Oceanie: matchs=159 win_rate=47.17% score=4215.4 K/D/A=14.7/14.5/4.8
+
+Global - presence d'au moins un agent ennemi de la region
+
+Afrique: matchs=412 win_rate=48.30% score=3409.4 K/D/A=11.9/11.8/4.1
+Ameriques: matchs=825 win_rate=54.42% score=3309.5 K/D/A=11.5/11.3/4.1
+Asie de l'Est: matchs=923 win_rate=52.22% score=3597.1 K/D/A=12.4/12.5/4.4
+Asie du Sud: matchs=94 win_rate=41.49% score=2406.1 K/D/A=8.4/8.5/3.4
+Asie du Sud-Est: matchs=375 win_rate=46.40% score=3077.5 K/D/A=10.6/10.8/4.0
+Europe: matchs=930 win_rate=45.27% score=3338.7 K/D/A=11.5/11.9/4.1
+Inconnu: matchs=839 win_rate=55.66% score=3663.5 K/D/A=12.7/12.5/4.5
+Moyen-Orient: matchs=168 win_rate=44.64% score=3187.3 K/D/A=11.0/11.1/4.0
+Oceanie: matchs=349 win_rate=54.44% score=3995.8 K/D/A=13.9/13.6/4.8
+
+Joueurs
+
+Lox#728 | matchs=83 | agents=Jett x15, Breach x11, Skye x9, Sova x8, Neon x5
+  Region dominante ennemie:
+    Afrique: matchs=10 win_rate=50.00% score=3472.9 K/D/A=11.6/11.9/4.2
+    Ameriques: matchs=36 win_rate=52.78% score=3542.9 K/D/A=12.3/11.0/3.3
+    Asie de l'Est: matchs=32 win_rate=65.62% score=4202.2 K/D/A=14.7/11.2/3.7
+    Asie du Sud: matchs=3 win_rate=33.33% score=1017.7 K/D/A=3.3/7.3/2.7
+    Asie du Sud-Est: matchs=10 win_rate=70.00% score=3911.4 K/D/A=13.8/11.1/3.9
+    Europe: matchs=48 win_rate=47.92% score=3846.7 K/D/A=13.2/12.3/3.9
+    Inconnu: matchs=25 win_rate=80.00% score=4129.1 K/D/A=14.2/11.5/4.1
+    Moyen-Orient: matchs=7 win_rate=42.86% score=4163.1 K/D/A=13.9/14.1/4.0
+    Oceanie: matchs=8 win_rate=50.00% score=3846.0 K/D/A=13.5/11.2/3.8
+  Presence region ennemie:
+    Afrique: matchs=20 win_rate=55.00% score=3242.4 K/D/A=11.1/10.2/3.0
+    Ameriques: matchs=61 win_rate=54.10% score=3477.8 K/D/A=12.1/10.6/3.6
+    Asie de l'Est: matchs=60 win_rate=60.00% score=3987.3 K/D/A=13.8/11.5/4.1
+    Asie du Sud: matchs=7 win_rate=42.86% score=966.0 K/D/A=3.3/6.6/2.4
+    Asie du Sud-Est: matchs=33 win_rate=54.55% score=3881.2 K/D/A=13.5/10.8/3.7
+    Europe: matchs=64 win_rate=45.31% score=3615.1 K/D/A=12.4/11.8/3.9
+    Inconnu: matchs=55 win_rate=63.64% score=3934.8 K/D/A=13.5/11.4/4.1
+    Moyen-Orient: matchs=13 win_rate=46.15% score=4304.7 K/D/A=14.2/13.3/4.3
+    Oceanie: matchs=16 win_rate=62.50% score=4299.8 K/D/A=15.1/12.1/4.8
+
+Lagia#0102 | matchs=59 | agents=Omen x53, Reyna x2, Neon x1, Viper x1, Sage x1
+  Region dominante ennemie:
+    Afrique: matchs=5 win_rate=40.00% score=3681.8 K/D/A=12.8/16.8/6.8
+    Ameriques: matchs=24 win_rate=62.50% score=3835.5 K/D/A=13.0/13.0/6.3
+    Asie de l'Est: matchs=20 win_rate=50.00% score=4161.8 K/D/A=14.2/14.8/6.8
+    Asie du Sud: matchs=2 win_rate=0.00% score=4031.5 K/D/A=13.5/15.5/5.5
+    Asie du Sud-Est: matchs=8 win_rate=50.00% score=2969.8 K/D/A=10.2/12.4/5.6
+    Europe: matchs=36 win_rate=55.56% score=3994.4 K/D/A=13.5/14.6/6.9
+    Inconnu: matchs=16 win_rate=62.50% score=3813.7 K/D/A=13.1/14.1/7.0
+    Moyen-Orient: matchs=5 win_rate=40.00% score=3901.4 K/D/A=13.8/14.8/7.0
+    Oceanie: matchs=5 win_rate=80.00% score=3330.6 K/D/A=10.2/11.0/7.6
+  Presence region ennemie:
+    Afrique: matchs=11 win_rate=36.36% score=4412.2 K/D/A=15.3/15.5/5.8
+    Ameriques: matchs=38 win_rate=57.89% score=3922.7 K/D/A=13.4/13.9/6.4
+    Asie de l'Est: matchs=45 win_rate=55.56% score=4132.8 K/D/A=13.9/15.2/7.4
+    Asie du Sud: matchs=4 win_rate=50.00% score=4830.2 K/D/A=16.5/15.2/6.2
+    Asie du Sud-Est: matchs=21 win_rate=61.90% score=3892.6 K/D/A=13.3/14.5/7.0
+    Europe: matchs=48 win_rate=52.08% score=4036.1 K/D/A=13.8/14.8/6.8
+    Inconnu: matchs=37 win_rate=62.16% score=4164.1 K/D/A=14.3/14.4/7.1
+    Moyen-Orient: matchs=8 win_rate=50.00% score=3933.2 K/D/A=13.8/15.2/7.6
+    Oceanie: matchs=12 win_rate=75.00% score=3847.8 K/D/A=12.1/13.8/9.0
+
+demooo#0000 | matchs=58 | agents=Jett x33, Miks x7, Iso x5, Chamber x4, Raze x2
+  Region dominante ennemie:
+    Afrique: matchs=6 win_rate=50.00% score=6221.5 K/D/A=22.7/14.0/5.2
+    Ameriques: matchs=21 win_rate=52.38% score=5635.2 K/D/A=19.6/13.2/5.4
+    Asie de l'Est: matchs=23 win_rate=52.17% score=6073.4 K/D/A=21.3/13.0/5.1
+    Asie du Sud: matchs=3 win_rate=33.33% score=5147.3 K/D/A=19.0/15.0/1.7
+    Asie du Sud-Est: matchs=10 win_rate=60.00% score=4777.3 K/D/A=17.3/10.0/3.2
+    Europe: matchs=36 win_rate=47.22% score=6213.7 K/D/A=21.5/14.8/5.2
+    Inconnu: matchs=16 win_rate=62.50% score=5948.5 K/D/A=21.2/12.2/5.1
+    Moyen-Orient: matchs=7 win_rate=42.86% score=4920.3 K/D/A=17.1/12.1/6.3
+    Oceanie: matchs=3 win_rate=100.00% score=6951.7 K/D/A=25.3/9.0/3.3
+  Presence region ennemie:
+    Afrique: matchs=9 win_rate=44.44% score=5740.0 K/D/A=20.3/13.8/4.2
+    Ameriques: matchs=38 win_rate=50.00% score=6087.2 K/D/A=21.0/13.9/4.8
+    Asie de l'Est: matchs=48 win_rate=52.08% score=6297.1 K/D/A=21.8/14.6/5.2
+    Asie du Sud: matchs=4 win_rate=50.00% score=5978.8 K/D/A=22.0/15.2/2.2
+    Asie du Sud-Est: matchs=22 win_rate=59.09% score=5746.8 K/D/A=20.1/13.9/4.1
+    Europe: matchs=46 win_rate=45.65% score=6424.5 K/D/A=22.1/15.2/5.2
+    Inconnu: matchs=36 win_rate=58.33% score=6293.3 K/D/A=21.9/14.1/5.0
+    Moyen-Orient: matchs=12 win_rate=50.00% score=5769.8 K/D/A=20.1/13.8/5.4
+    Oceanie: matchs=8 win_rate=87.50% score=6996.1 K/D/A=24.9/13.6/4.5
+
+Hallux goûtu#MIAM | matchs=53 | agents=Cypher x36, Deadlock x8, Killjoy x3, Gekko x3, Brimstone x1
+  Region dominante ennemie:
+    Afrique: matchs=5 win_rate=40.00% score=3121.8 K/D/A=9.8/13.6/4.0
+    Ameriques: matchs=22 win_rate=50.00% score=3351.1 K/D/A=11.4/13.4/4.2
+    Asie de l'Est: matchs=20 win_rate=55.00% score=3331.3 K/D/A=11.2/13.3/4.4
+    Asie du Sud: matchs=1 win_rate=0.00% score=2518.0 K/D/A=7.0/16.0/4.0
+    Asie du Sud-Est: matchs=8 win_rate=50.00% score=3289.8 K/D/A=11.1/11.9/3.6
+    Europe: matchs=34 win_rate=50.00% score=3767.6 K/D/A=12.8/13.9/4.8
+    Inconnu: matchs=14 win_rate=78.57% score=3461.7 K/D/A=12.0/11.7/4.1
+    Moyen-Orient: matchs=6 win_rate=50.00% score=2863.3 K/D/A=9.7/12.0/3.8
+    Oceanie: matchs=5 win_rate=60.00% score=3567.4 K/D/A=12.0/14.8/4.8
+  Presence region ennemie:
+    Afrique: matchs=12 win_rate=41.67% score=3527.0 K/D/A=11.7/13.5/4.1
+    Ameriques: matchs=35 win_rate=48.57% score=3445.9 K/D/A=11.6/13.3/4.4
+    Asie de l'Est: matchs=39 win_rate=48.72% score=3514.5 K/D/A=11.8/13.9/4.6
+    Asie du Sud: matchs=3 win_rate=66.67% score=4766.3 K/D/A=17.3/12.0/5.7
+    Asie du Sud-Est: matchs=22 win_rate=63.64% score=4069.7 K/D/A=14.2/13.0/4.5
+    Europe: matchs=42 win_rate=45.24% score=3680.6 K/D/A=12.6/14.2/4.5
+    Inconnu: matchs=33 win_rate=57.58% score=3622.8 K/D/A=12.5/13.0/4.5
+    Moyen-Orient: matchs=10 win_rate=50.00% score=2947.9 K/D/A=9.8/13.7/4.3
+    Oceanie: matchs=10 win_rate=70.00% score=4283.0 K/D/A=14.7/14.1/5.6
+
+Ang3lFall#003 | matchs=48 | agents=Tejo x16, KAY/O x8, Fade x6, Deadlock x5, Sova x4
+  Region dominante ennemie:
+    Afrique: matchs=3 win_rate=66.67% score=1869.0 K/D/A=5.7/15.3/6.3
+    Ameriques: matchs=21 win_rate=42.86% score=2216.6 K/D/A=7.7/14.7/4.5
+    Asie de l'Est: matchs=14 win_rate=50.00% score=2036.4 K/D/A=6.8/14.4/5.4
+    Asie du Sud: matchs=1 win_rate=0.00% score=1088.0 K/D/A=2.0/15.0/5.0
+    Asie du Sud-Est: matchs=4 win_rate=0.00% score=1707.2 K/D/A=5.5/16.0/3.2
+    Europe: matchs=30 win_rate=46.67% score=2208.5 K/D/A=7.4/15.2/5.4
+    Inconnu: matchs=11 win_rate=63.64% score=1682.3 K/D/A=5.6/13.0/4.9
+    Moyen-Orient: matchs=4 win_rate=25.00% score=1982.0 K/D/A=7.5/13.0/3.0
+    Oceanie: matchs=2 win_rate=50.00% score=2299.5 K/D/A=8.0/17.5/7.0
+  Presence region ennemie:
+    Afrique: matchs=11 win_rate=45.45% score=2014.0 K/D/A=6.3/14.2/5.3
+    Ameriques: matchs=35 win_rate=51.43% score=2212.7 K/D/A=7.6/14.6/4.9
+    Asie de l'Est: matchs=38 win_rate=47.37% score=2182.2 K/D/A=7.4/14.8/4.9
+    Asie du Sud: matchs=3 win_rate=66.67% score=2235.3 K/D/A=6.0/15.0/9.3
+    Asie du Sud-Est: matchs=17 win_rate=52.94% score=2309.2 K/D/A=7.8/15.4/4.9
+    Europe: matchs=38 win_rate=47.37% score=2228.4 K/D/A=7.4/15.1/5.1
+    Inconnu: matchs=29 win_rate=58.62% score=2151.9 K/D/A=7.4/13.7/5.1
+    Moyen-Orient: matchs=7 win_rate=42.86% score=2586.4 K/D/A=10.1/13.4/2.4
+    Oceanie: matchs=5 win_rate=80.00% score=2562.2 K/D/A=8.4/16.0/7.4
+
+Kaisen#9999 | matchs=47 | agents=Skye x36, Clove x5, Reyna x2, Breach x1, Phoenix x1
+  Region dominante ennemie:
+    Afrique: matchs=7 win_rate=57.14% score=5179.1 K/D/A=18.4/14.3/7.4
+    Ameriques: matchs=19 win_rate=47.37% score=4527.3 K/D/A=15.4/14.9/6.7
+    Asie de l'Est: matchs=16 win_rate=50.00% score=4834.9 K/D/A=16.9/15.8/5.9
+    Asie du Sud: matchs=3 win_rate=33.33% score=3667.3 K/D/A=13.0/14.3/5.0
+    Asie du Sud-Est: matchs=5 win_rate=60.00% score=4887.4 K/D/A=16.6/13.0/8.6
+    Europe: matchs=32 win_rate=46.88% score=4550.4 K/D/A=15.6/15.2/6.5
+    Inconnu: matchs=14 win_rate=64.29% score=4807.3 K/D/A=16.9/14.0/6.4
+    Moyen-Orient: matchs=5 win_rate=20.00% score=4885.6 K/D/A=16.6/15.6/8.0
+    Oceanie: matchs=2 win_rate=100.00% score=4157.0 K/D/A=15.0/13.5/5.0
+  Presence region ennemie:
+    Afrique: matchs=10 win_rate=50.00% score=5009.1 K/D/A=17.5/14.9/7.3
+    Ameriques: matchs=29 win_rate=51.72% score=4663.9 K/D/A=16.1/14.7/6.8
+    Asie de l'Est: matchs=36 win_rate=50.00% score=4535.2 K/D/A=15.6/15.8/7.0
+    Asie du Sud: matchs=4 win_rate=50.00% score=4165.2 K/D/A=14.8/14.8/6.2
+    Asie du Sud-Est: matchs=16 win_rate=56.25% score=4747.2 K/D/A=16.1/15.9/8.1
+    Europe: matchs=40 win_rate=45.00% score=4610.4 K/D/A=15.7/15.6/6.8
+    Inconnu: matchs=30 win_rate=60.00% score=4556.6 K/D/A=15.6/14.9/6.8
+    Moyen-Orient: matchs=7 win_rate=42.86% score=4751.6 K/D/A=16.3/15.4/8.7
+    Oceanie: matchs=8 win_rate=62.50% score=4384.8 K/D/A=14.8/16.4/5.6
+
+myo#mezzo | matchs=40 | agents=Skye x3, Waylay x3, Chamber x3, Fade x3, Veto x2
+  Region dominante ennemie:
+    Afrique: matchs=5 win_rate=60.00% score=2231.2 K/D/A=8.8/5.0/2.0
+    Ameriques: matchs=17 win_rate=41.18% score=2161.1 K/D/A=8.2/5.2/1.8
+    Asie de l'Est: matchs=13 win_rate=61.54% score=2476.8 K/D/A=9.3/5.5/1.9
+    Asie du Sud: matchs=3 win_rate=33.33% score=2234.3 K/D/A=8.3/5.7/3.3
+    Asie du Sud-Est: matchs=3 win_rate=66.67% score=2194.7 K/D/A=8.7/5.3/2.3
+    Europe: matchs=20 win_rate=45.00% score=1934.5 K/D/A=7.2/5.4/2.1
+    Inconnu: matchs=9 win_rate=77.78% score=2860.2 K/D/A=10.8/5.3/2.7
+    Moyen-Orient: matchs=2 win_rate=50.00% score=3013.0 K/D/A=11.0/6.0/5.0
+    Oceanie: matchs=3 win_rate=33.33% score=2567.7 K/D/A=10.0/5.0/1.3
+  Presence region ennemie:
+    Afrique: matchs=12 win_rate=58.33% score=1881.8 K/D/A=7.2/5.4/1.9
+    Ameriques: matchs=31 win_rate=45.16% score=2060.0 K/D/A=7.7/5.5/1.9
+    Asie de l'Est: matchs=25 win_rate=56.00% score=2039.3 K/D/A=7.6/5.6/1.8
+    Asie du Sud: matchs=7 win_rate=42.86% score=2109.6 K/D/A=7.9/5.3/2.3
+    Asie du Sud-Est: matchs=16 win_rate=50.00% score=2058.3 K/D/A=7.8/5.3/2.1
+    Europe: matchs=30 win_rate=43.33% score=1967.3 K/D/A=7.2/5.6/2.0
+    Inconnu: matchs=25 win_rate=64.00% score=2505.4 K/D/A=9.2/5.5/2.4
+    Moyen-Orient: matchs=5 win_rate=60.00% score=2840.2 K/D/A=10.4/6.4/3.2
+    Oceanie: matchs=6 win_rate=66.67% score=2822.7 K/D/A=10.7/5.2/1.8
+
+3ceraptor#EUW | matchs=34 | agents=Sage x20, Neon x6, Killjoy x3, Reyna x2, Sova x1
+  Region dominante ennemie:
+    Afrique: matchs=3 win_rate=66.67% score=2984.3 K/D/A=11.0/12.7/3.7
+    Ameriques: matchs=17 win_rate=41.18% score=2888.5 K/D/A=9.6/13.9/4.7
+    Asie de l'Est: matchs=14 win_rate=42.86% score=2789.3 K/D/A=9.6/12.8/5.7
+    Asie du Sud: matchs=3 win_rate=33.33% score=3208.7 K/D/A=11.3/14.0/3.7
+    Asie du Sud-Est: matchs=8 win_rate=62.50% score=1924.4 K/D/A=6.8/10.2/3.5
+    Europe: matchs=17 win_rate=47.06% score=2942.3 K/D/A=9.9/14.6/5.2
+    Inconnu: matchs=10 win_rate=60.00% score=2830.7 K/D/A=10.0/12.8/5.9
+    Moyen-Orient: matchs=3 win_rate=33.33% score=2061.0 K/D/A=8.0/7.7/2.3
+    Oceanie: matchs=3 win_rate=100.00% score=3209.3 K/D/A=11.3/11.0/8.3
+  Presence region ennemie:
+    Afrique: matchs=7 win_rate=57.14% score=3012.0 K/D/A=10.4/14.4/4.7
+    Ameriques: matchs=24 win_rate=41.67% score=3078.7 K/D/A=10.3/14.7/5.1
+    Asie de l'Est: matchs=25 win_rate=52.00% score=3143.0 K/D/A=10.7/14.5/5.4
+    Asie du Sud: matchs=4 win_rate=50.00% score=2903.8 K/D/A=10.0/15.2/4.5
+    Asie du Sud-Est: matchs=16 win_rate=68.75% score=2491.2 K/D/A=8.2/14.1/4.8
+    Europe: matchs=25 win_rate=44.00% score=3155.8 K/D/A=10.4/15.3/5.6
+    Inconnu: matchs=19 win_rate=47.37% score=2901.9 K/D/A=9.8/14.5/5.5
+    Moyen-Orient: matchs=4 win_rate=25.00% score=2513.0 K/D/A=9.0/10.8/5.0
+    Oceanie: matchs=6 win_rate=83.33% score=2730.0 K/D/A=9.3/14.7/7.5
+
+Xern0#EUW | matchs=28 | agents=Omen x6, Phoenix x5, Brimstone x4, Miks x3, Yoru x3
+  Region dominante ennemie:
+    Ameriques: matchs=10 win_rate=50.00% score=2924.0 K/D/A=9.5/13.6/5.2
+    Asie de l'Est: matchs=7 win_rate=57.14% score=4277.6 K/D/A=15.3/16.7/5.7
+    Asie du Sud-Est: matchs=3 win_rate=33.33% score=4182.7 K/D/A=14.0/17.3/6.0
+    Europe: matchs=16 win_rate=43.75% score=4018.7 K/D/A=14.2/15.8/5.9
+    Inconnu: matchs=3 win_rate=100.00% score=3917.7 K/D/A=14.0/11.0/5.7
+    Moyen-Orient: matchs=2 win_rate=100.00% score=3762.0 K/D/A=14.0/11.0/4.0
+    Oceanie: matchs=1 win_rate=0.00% score=6583.0 K/D/A=23.0/21.0/10.0
+  Presence region ennemie:
+    Afrique: matchs=3 win_rate=33.33% score=1810.7 K/D/A=6.0/13.7/2.3
+    Ameriques: matchs=19 win_rate=47.37% score=3394.8 K/D/A=11.3/14.7/5.6
+    Asie de l'Est: matchs=21 win_rate=47.62% score=3790.4 K/D/A=13.1/16.2/5.0
+    Asie du Sud-Est: matchs=9 win_rate=44.44% score=3842.8 K/D/A=12.7/17.0/8.4
+    Europe: matchs=21 win_rate=42.86% score=3778.1 K/D/A=13.0/15.9/5.8
+    Inconnu: matchs=17 win_rate=64.71% score=3726.0 K/D/A=13.1/15.0/4.4
+    Moyen-Orient: matchs=5 win_rate=80.00% score=3566.8 K/D/A=12.0/15.2/5.6
+    Oceanie: matchs=6 win_rate=50.00% score=4472.3 K/D/A=15.8/15.5/7.2
+
+Natew#EUW | matchs=25 | agents=Raze x16, Chamber x2, Sage x2, Gekko x1, Omen x1
+  Region dominante ennemie:
+    Afrique: matchs=3 win_rate=66.67% score=5099.7 K/D/A=17.3/17.0/5.0
+    Ameriques: matchs=9 win_rate=55.56% score=5711.2 K/D/A=20.6/15.1/4.9
+    Asie de l'Est: matchs=10 win_rate=50.00% score=5429.7 K/D/A=18.8/17.0/5.0
+    Asie du Sud: matchs=1 win_rate=100.00% score=3862.0 K/D/A=14.0/12.0/5.0
+    Asie du Sud-Est: matchs=3 win_rate=66.67% score=5116.3 K/D/A=18.3/14.7/6.3
+    Europe: matchs=14 win_rate=50.00% score=4933.6 K/D/A=16.4/16.1/5.9
+    Inconnu: matchs=6 win_rate=50.00% score=4993.7 K/D/A=17.8/16.8/4.5
+    Moyen-Orient: matchs=1 win_rate=0.00% score=4960.0 K/D/A=15.0/23.0/8.0
+    Oceanie: matchs=2 win_rate=50.00% score=5743.5 K/D/A=20.5/16.0/7.0
+  Presence region ennemie:
+    Afrique: matchs=5 win_rate=40.00% score=4881.8 K/D/A=15.4/17.0/5.8
+    Ameriques: matchs=16 win_rate=68.75% score=5183.9 K/D/A=18.1/14.2/5.6
+    Asie de l'Est: matchs=23 win_rate=60.87% score=5119.9 K/D/A=17.4/15.3/5.6
+    Asie du Sud: matchs=2 win_rate=100.00% score=5057.0 K/D/A=17.5/13.0/6.5
+    Asie du Sud-Est: matchs=9 win_rate=44.44% score=4977.2 K/D/A=17.1/16.3/5.3
+    Europe: matchs=18 win_rate=50.00% score=5255.6 K/D/A=17.8/15.8/5.7
+    Inconnu: matchs=15 win_rate=73.33% score=4943.1 K/D/A=17.0/14.9/5.6
+    Moyen-Orient: matchs=2 win_rate=50.00% score=6823.5 K/D/A=24.0/16.5/6.0
+    Oceanie: matchs=7 win_rate=71.43% score=5522.6 K/D/A=19.4/15.3/5.1
+
+Ben1ØLaden#Pog | matchs=6 | agents=Jett x2, Reyna x1, Skye x1, Astra x1, Cypher x1
+  Region dominante ennemie:
+    Ameriques: matchs=3 win_rate=33.33% score=5719.0 K/D/A=18.3/15.7/4.3
+    Asie de l'Est: matchs=3 win_rate=0.00% score=4133.3 K/D/A=13.3/15.7/3.7
+    Asie du Sud-Est: matchs=1 win_rate=0.00% score=2037.0 K/D/A=6.0/15.0/2.0
+    Europe: matchs=2 win_rate=50.00% score=5587.0 K/D/A=19.5/17.0/3.0
+    Inconnu: matchs=2 win_rate=0.00% score=4282.5 K/D/A=13.5/16.5/3.5
+    Moyen-Orient: matchs=1 win_rate=0.00% score=2037.0 K/D/A=6.0/15.0/2.0
+  Presence region ennemie:
+    Afrique: matchs=1 win_rate=0.00% score=2664.0 K/D/A=8.0/13.0/2.0
+    Ameriques: matchs=4 win_rate=50.00% score=6573.5 K/D/A=22.0/16.5/4.2
+    Asie de l'Est: matchs=5 win_rate=20.00% score=5144.4 K/D/A=16.4/16.0/4.0
+    Asie du Sud-Est: matchs=3 win_rate=33.33% score=5510.0 K/D/A=17.7/16.3/4.3
+    Europe: matchs=4 win_rate=50.00% score=7090.0 K/D/A=23.5/18.0/4.5
+    Inconnu: matchs=3 win_rate=0.00% score=3743.0 K/D/A=11.7/15.3/3.0
+    Moyen-Orient: matchs=1 win_rate=0.00% score=2037.0 K/D/A=6.0/15.0/2.0
+
+autostopom#al7qp | matchs=6 | agents=Jett x5, Omen x1
+  Region dominante ennemie:
+    Ameriques: matchs=2 win_rate=100.00% score=5843.0 K/D/A=20.5/13.0/5.0
+    Europe: matchs=4 win_rate=50.00% score=5962.8 K/D/A=20.5/15.0/6.2
+  Presence region ennemie:
+    Ameriques: matchs=5 win_rate=80.00% score=5641.4 K/D/A=20.0/12.8/5.8
+    Asie de l'Est: matchs=4 win_rate=75.00% score=5599.0 K/D/A=19.8/12.8/6.0
+    Asie du Sud-Est: matchs=2 win_rate=50.00% score=6702.5 K/D/A=22.5/18.0/5.5
+    Europe: matchs=5 win_rate=60.00% score=5932.4 K/D/A=20.6/14.6/6.0
+    Inconnu: matchs=5 win_rate=60.00% score=5892.4 K/D/A=20.2/14.4/6.0
+    Oceanie: matchs=2 win_rate=50.00% score=6570.5 K/D/A=22.0/17.5/5.5
+
+Gabriel#sau6 | matchs=5 | agents=Jett x1, Neon x1, Raze x1, Yoru x1, Omen x1
+  Region dominante ennemie:
+    Afrique: matchs=1 win_rate=0.00% score=5822.0 K/D/A=21.0/13.0/0.0
+    Ameriques: matchs=3 win_rate=100.00% score=2903.7 K/D/A=11.3/8.3/2.0
+    Asie de l'Est: matchs=1 win_rate=100.00% score=5630.0 K/D/A=22.0/16.0/4.0
+    Asie du Sud-Est: matchs=1 win_rate=0.00% score=5822.0 K/D/A=21.0/13.0/0.0
+    Europe: matchs=3 win_rate=33.33% score=4853.3 K/D/A=18.0/14.7/2.0
+    Inconnu: matchs=1 win_rate=100.00% score=5630.0 K/D/A=22.0/16.0/4.0
+    Oceanie: matchs=1 win_rate=0.00% score=5822.0 K/D/A=21.0/13.0/0.0
+  Presence region ennemie:
+    Afrique: matchs=1 win_rate=0.00% score=5822.0 K/D/A=21.0/13.0/0.0
+    Ameriques: matchs=3 win_rate=100.00% score=2903.7 K/D/A=11.3/8.3/2.0
+    Asie de l'Est: matchs=2 win_rate=50.00% score=4369.0 K/D/A=16.5/15.5/3.0
+    Asie du Sud-Est: matchs=1 win_rate=0.00% score=5822.0 K/D/A=21.0/13.0/0.0
+    Europe: matchs=4 win_rate=50.00% score=3960.0 K/D/A=14.8/12.5/1.5
+    Inconnu: matchs=2 win_rate=100.00% score=3715.5 K/D/A=14.5/9.5/3.0
+    Oceanie: matchs=2 win_rate=0.00% score=4465.0 K/D/A=16.0/14.0/1.0
+
+caca prime#prout | matchs=5 | agents=Miks x1, Veto x1, Breach x1, Fade x1, Cypher x1
+  Region dominante ennemie:
+    Ameriques: matchs=4 win_rate=75.00% score=1334.2 K/D/A=5.0/5.5/5.0
+    Asie de l'Est: matchs=2 win_rate=50.00% score=1821.0 K/D/A=6.5/11.0/8.5
+    Asie du Sud-Est: matchs=1 win_rate=0.00% score=1142.0 K/D/A=4.0/17.0/1.0
+    Europe: matchs=3 win_rate=66.67% score=1383.3 K/D/A=5.0/8.3/6.3
+    Inconnu: matchs=2 win_rate=50.00% score=1821.0 K/D/A=6.5/11.0/8.5
+    Moyen-Orient: matchs=1 win_rate=0.00% score=1142.0 K/D/A=4.0/17.0/1.0
+  Presence region ennemie:
+    Ameriques: matchs=4 win_rate=75.00% score=1334.2 K/D/A=5.0/5.5/5.0
+    Asie de l'Est: matchs=4 win_rate=50.00% score=1492.8 K/D/A=5.5/9.0/4.8
+    Asie du Sud-Est: matchs=2 win_rate=50.00% score=825.0 K/D/A=3.0/10.0/1.5
+    Europe: matchs=5 win_rate=60.00% score=1295.8 K/D/A=4.8/7.8/4.2
+    Inconnu: matchs=3 win_rate=33.33% score=1313.0 K/D/A=4.7/9.0/6.0
+    Moyen-Orient: matchs=1 win_rate=0.00% score=1142.0 K/D/A=4.0/17.0/1.0
