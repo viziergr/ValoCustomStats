@@ -1,1 +1,8 @@
 .env
+json/
+matches_output/
+matches*_test/
+batch_test/
+batch_flat_test/
+__pycache__/
+*.pyc
