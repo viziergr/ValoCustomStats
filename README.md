@@ -20,6 +20,8 @@ Mini site PHP pour tester des appels personnalises a une API de statistiques Val
 - `plot_match_analysis.py` : genere des graphes PNG a partir du rapport ML
 - `analyze_agent_regions.py` : analyse les performances contre les regions d'origine lore des agents ennemis
 - `ml_region_profiles.py` : clusterise les joueurs selon leurs performances contre les regions d'agents ennemis
+- `analyze_agent_genders.py` : analyse les performances contre le genre lore des agents ennemis
+- `ml_gender_profiles.py` : clusterise les joueurs selon leurs performances contre ces genres lore
 - `analyze_kills_by_agent.py` : analyse quels agents sont le plus tues par quels joueurs
 - `analyze_agent_impact.py` : mesure l'impact contre un agent via degats, kills, assists et part des degats d'equipe
 - `view_player_vs_agent.py` : interface simple pour consulter un joueur contre un agent
@@ -163,6 +165,25 @@ Il calcule notamment:
 - les performances globales contre la region dominante de la composition ennemie
 - les performances quand au moins un agent ennemi vient d'une region donnee
 - le detail par joueur
+
+## Analyser le genre lore des agents
+
+Tu peux aussi regarder les performances contre les genres lore des agents ennemis:
+
+```bash
+python3 analyze_agent_genders.py
+python3 ml_gender_profiles.py
+```
+
+Le premier script genere:
+
+- `agent_genders_report.json`
+- `agent_genders_report.txt`
+
+Le second genere:
+
+- `gender_profile_clusters.json`
+- `gender_profile_clusters.txt`
 
 ## Clusteriser les profils regionaux
 

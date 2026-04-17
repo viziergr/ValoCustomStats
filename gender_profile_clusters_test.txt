@@ -1,0 +1,33 @@
+Joueurs clusterises: 14
+
+Plus a l'aise contre Masculin | Cluster 0 (1 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Masculin que contre Inconnu.
+  Meilleur genre: Masculin (50.00%) | Plus difficile: Inconnu (0.00%)
+  Joueurs: Ben1ØLaden#Pog
+    Féminin: win_rate=25.00% score=5764.5
+    Inconnu: win_rate=0.00% score=6528.0
+    Masculin: win_rate=50.00% score=5900.5
+
+Plus a l'aise contre Féminin | Cluster 1 (7 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Féminin que contre Inconnu.
+  Meilleur genre: Féminin (60.58%) | Plus difficile: Inconnu (29.44%)
+  Joueurs: Lagia#0102, demooo#0000, Hallux goûtu#MIAM, Kaisen#9999, Xern0#EUW, Natew#EUW, autostopom#al7qp
+    Féminin: win_rate=60.58% score=4716.3
+    Inconnu: win_rate=29.44% score=4102.7
+    Masculin: win_rate=40.90% score=4630.5
+
+Plus a l'aise contre Inconnu | Cluster 2 (3 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Inconnu que contre Féminin.
+  Meilleur genre: Inconnu (77.38%) | Plus difficile: Féminin (53.69%)
+  Joueurs: Lox#728, myo#mezzo, Gabriel#sau6
+    Féminin: win_rate=53.69% score=3432.8
+    Inconnu: win_rate=77.38% score=2501.2
+    Masculin: win_rate=65.83% score=2263.5
+
+Plus a l'aise contre Féminin | Cluster 3 (3 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Féminin que contre Masculin.
+  Meilleur genre: Féminin (54.44%) | Plus difficile: Masculin (29.79%)
+  Joueurs: Ang3lFall#003, 3ceraptor#EUW, caca prime#prout
+    Féminin: win_rate=54.44% score=2139.5
+    Inconnu: win_rate=33.33% score=2329.8
+    Masculin: win_rate=29.79% score=1825.1
