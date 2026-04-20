@@ -1,7 +1,39 @@
 {
   "min_confidence": 0.6,
-  "event_count": 6,
+  "event_count": 40,
   "events": [
+    {
+      "match_id": "2dd1fd6c-8a6b-411b-85d9-0d2c626429fc",
+      "round_index": 5,
+      "team": "Blue",
+      "giver": "SEIICHI#L0V3U",
+      "receiver": "demooo#0000",
+      "receiver_weapon": "Operator",
+      "receiver_remaining": 2900,
+      "giver_weapon": "Classic",
+      "giver_remaining": 100,
+      "receiver_score": 887,
+      "receiver_kills": 3,
+      "giver_score": 114,
+      "giver_kills": 0,
+      "confidence": 0.9
+    },
+    {
+      "match_id": "2dd1fd6c-8a6b-411b-85d9-0d2c626429fc",
+      "round_index": 5,
+      "team": "Blue",
+      "giver": "SEIICHI#L0V3U",
+      "receiver": "barns200#7462",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 3450,
+      "giver_weapon": "Classic",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 114,
+      "giver_kills": 0,
+      "confidence": 0.9
+    },
     {
       "match_id": "4d064e57-0e8e-48ec-ac3b-98be7682da44",
       "round_index": 3,
@@ -19,6 +51,182 @@
       "confidence": 0.7499999999999999
     },
     {
+      "match_id": "54ccff17-fcd3-449d-a9a9-35a94b770b59",
+      "round_index": 18,
+      "team": "Blue",
+      "giver": "demooo#0000",
+      "receiver": "SEIICHI#L0V3U",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1850,
+      "giver_weapon": "Classic",
+      "giver_remaining": 150,
+      "receiver_score": 25,
+      "receiver_kills": 0,
+      "giver_score": 220,
+      "giver_kills": 1,
+      "confidence": 0.7499999999999999
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 6,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "Koskogo#IDK",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 3850,
+      "giver_weapon": "Classic",
+      "giver_remaining": 150,
+      "receiver_score": 500,
+      "receiver_kills": 2,
+      "giver_score": 380,
+      "giver_kills": 2,
+      "confidence": 0.85
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 6,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "Crisss#DAMNN",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2700,
+      "giver_weapon": "Classic",
+      "giver_remaining": 150,
+      "receiver_score": 80,
+      "receiver_kills": 0,
+      "giver_score": 380,
+      "giver_kills": 2,
+      "confidence": 0.85
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 6,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "YUJIN#M8WIN",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 5750,
+      "giver_weapon": "Classic",
+      "giver_remaining": 150,
+      "receiver_score": 300,
+      "receiver_kills": 1,
+      "giver_score": 380,
+      "giver_kills": 2,
+      "confidence": 0.85
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 9,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "Koskogo#IDK",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 1850,
+      "giver_weapon": "Classic",
+      "giver_remaining": 0,
+      "receiver_score": 340,
+      "receiver_kills": 1,
+      "giver_score": 434,
+      "giver_kills": 2,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 9,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "Loser#efn",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2000,
+      "giver_weapon": "Classic",
+      "giver_remaining": 0,
+      "receiver_score": 139,
+      "receiver_kills": 0,
+      "giver_score": 434,
+      "giver_kills": 2,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 9,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "YUJIN#M8WIN",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1900,
+      "giver_weapon": "Classic",
+      "giver_remaining": 0,
+      "receiver_score": 40,
+      "receiver_kills": 0,
+      "giver_score": 434,
+      "giver_kills": 2,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 12,
+      "team": "Blue",
+      "giver": "TheChuperman#XDDD",
+      "receiver": "Crisss#DAMNN",
+      "receiver_weapon": "Operator",
+      "receiver_remaining": 2250,
+      "giver_weapon": "Classic",
+      "giver_remaining": 300,
+      "receiver_score": 280,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.95
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 16,
+      "team": "Blue",
+      "giver": "YUJIN#M8WIN",
+      "receiver": "TheChuperman#XDDD",
+      "receiver_weapon": "Operator",
+      "receiver_remaining": 6450,
+      "giver_weapon": "Sheriff",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 300,
+      "giver_kills": 1,
+      "confidence": 0.92
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 18,
+      "team": "Blue",
+      "giver": "YUJIN#M8WIN",
+      "receiver": "TheChuperman#XDDD",
+      "receiver_weapon": "Operator",
+      "receiver_remaining": 8100,
+      "giver_weapon": "Sheriff",
+      "giver_remaining": 50,
+      "receiver_score": 240,
+      "receiver_kills": 1,
+      "giver_score": 25,
+      "giver_kills": 0,
+      "confidence": 0.8200000000000001
+    },
+    {
+      "match_id": "746e4177-3bb4-4054-b4e0-93743843f84e",
+      "round_index": 18,
+      "team": "Blue",
+      "giver": "YUJIN#M8WIN",
+      "receiver": "Crisss#DAMNN",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2250,
+      "giver_weapon": "Sheriff",
+      "giver_remaining": 50,
+      "receiver_score": 630,
+      "receiver_kills": 2,
+      "giver_score": 25,
+      "giver_kills": 0,
+      "confidence": 0.8200000000000001
+    },
+    {
       "match_id": "9d2d3746-55e1-49a8-96f4-73f20476ade7",
       "round_index": 23,
       "team": "Blue",
@@ -33,6 +241,342 @@
       "giver_score": 400,
       "giver_kills": 1,
       "confidence": 0.95
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 3,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Honimír Hotový#COJE",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2150,
+      "giver_weapon": "Ghost",
+      "giver_remaining": 100,
+      "receiver_score": 300,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.9
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 4,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Kaisen#9999",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2900,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 4,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "autostopom#al7qp",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2300,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 339,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 5,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Kaisen#9999",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2000,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 392,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 5,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "911 Rizs prof#1111",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 3950,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 397,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 5,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Honimír Hotový#COJE",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2600,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 6,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Kaisen#9999",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 2200,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 25,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 6,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "911 Rizs prof#1111",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 4250,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 78,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 6,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "autostopom#al7qp",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1900,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 201,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 6,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Honimír Hotový#COJE",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 2700,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 299,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 7,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Kaisen#9999",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1900,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 40,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 7,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "911 Rizs prof#1111",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 3750,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 40,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 7,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "autostopom#al7qp",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1800,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 7,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Honimír Hotový#COJE",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 2250,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 300,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 8,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Kaisen#9999",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 1600,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 8,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "911 Rizs prof#1111",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 3250,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 80,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 8,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "autostopom#al7qp",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1500,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 300,
+      "receiver_kills": 1,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 8,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Honimír Hotový#COJE",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 1950,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 9,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "autostopom#al7qp",
+      "receiver_weapon": "Vandal",
+      "receiver_remaining": 1400,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 40,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 9,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "Honimír Hotový#COJE",
+      "receiver_weapon": "Phantom",
+      "receiver_remaining": 1650,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 0,
+      "receiver_kills": 0,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 0.8999999999999999
+    },
+    {
+      "match_id": "c1a3572a-487c-4b04-87e5-6aff9b37166a",
+      "round_index": 10,
+      "team": "Red",
+      "giver": "RDX Mrkev#1219",
+      "receiver": "911 Rizs prof#1111",
+      "receiver_weapon": "Operator",
+      "receiver_remaining": 3100,
+      "giver_weapon": "",
+      "giver_remaining": 100,
+      "receiver_score": 1620,
+      "receiver_kills": 6,
+      "giver_score": 0,
+      "giver_kills": 0,
+      "confidence": 1.0
     },
     {
       "match_id": "c83e690e-f3e3-42be-a693-c5437dc81504",
@@ -101,6 +645,210 @@
   ],
   "players": [
     {
+      "riot_id": "Honimír Hotový#COJE",
+      "probable_received_count": 6,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Phantom",
+          4
+        ],
+        [
+          "Vandal",
+          2
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 149.83333333333334,
+      "avg_kills_when_receiving": 0.5
+    },
+    {
+      "riot_id": "911 Rizs prof#1111",
+      "probable_received_count": 5,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          3
+        ],
+        [
+          "Phantom",
+          1
+        ],
+        [
+          "Operator",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 443.0,
+      "avg_kills_when_receiving": 1.4
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "probable_received_count": 5,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          4
+        ],
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 91.4,
+      "avg_kills_when_receiving": 0.2
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "probable_received_count": 5,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          5
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 176.0,
+      "avg_kills_when_receiving": 0.6
+    },
+    {
+      "riot_id": "Crisss#DAMNN",
+      "probable_received_count": 3,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          2
+        ],
+        [
+          "Operator",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 330.0,
+      "avg_kills_when_receiving": 1.0
+    },
+    {
+      "riot_id": "TheChuperman#XDDD",
+      "probable_received_count": 2,
+      "probable_given_count": 7,
+      "top_received_weapons": [
+        [
+          "Operator",
+          2
+        ]
+      ],
+      "top_given_weapons": [
+        [
+          "Vandal",
+          5
+        ],
+        [
+          "Phantom",
+          1
+        ],
+        [
+          "Operator",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 120.0,
+      "avg_kills_when_receiving": 0.5
+    },
+    {
+      "riot_id": "YUJIN#M8WIN",
+      "probable_received_count": 2,
+      "probable_given_count": 3,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          2
+        ]
+      ],
+      "top_given_weapons": [
+        [
+          "Operator",
+          2
+        ],
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 170.0,
+      "avg_kills_when_receiving": 0.5
+    },
+    {
+      "riot_id": "Koskogo#IDK",
+      "probable_received_count": 2,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ],
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 420.0,
+      "avg_kills_when_receiving": 1.5
+    },
+    {
+      "riot_id": "demooo#0000",
+      "probable_received_count": 1,
+      "probable_given_count": 3,
+      "top_received_weapons": [
+        [
+          "Operator",
+          1
+        ]
+      ],
+      "top_given_weapons": [
+        [
+          "Vandal",
+          2
+        ],
+        [
+          "Phantom",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 887.0,
+      "avg_kills_when_receiving": 3.0
+    },
+    {
+      "riot_id": "SEIICHI#L0V3U",
+      "probable_received_count": 1,
+      "probable_given_count": 2,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [
+        [
+          "Operator",
+          1
+        ],
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 25.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
       "riot_id": "Cosmaudd#1812",
       "probable_received_count": 1,
       "probable_given_count": 0,
@@ -143,6 +891,20 @@
       "avg_kills_when_receiving": 0.0
     },
     {
+      "riot_id": "Loser#efn",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 139.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
       "riot_id": "Lox#728",
       "probable_received_count": 1,
       "probable_given_count": 0,
@@ -171,6 +933,20 @@
       "avg_kills_when_receiving": 0.0
     },
     {
+      "riot_id": "barns200#7462",
+      "probable_received_count": 1,
+      "probable_given_count": 0,
+      "top_received_weapons": [
+        [
+          "Vandal",
+          1
+        ]
+      ],
+      "top_given_weapons": [],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
       "riot_id": "vitej2#czsk",
       "probable_received_count": 1,
       "probable_given_count": 0,
@@ -185,6 +961,28 @@
       "avg_kills_when_receiving": 0.0
     },
     {
+      "riot_id": "RDX Mrkev#1219",
+      "probable_received_count": 0,
+      "probable_given_count": 21,
+      "top_received_weapons": [],
+      "top_given_weapons": [
+        [
+          "Vandal",
+          14
+        ],
+        [
+          "Phantom",
+          6
+        ],
+        [
+          "Operator",
+          1
+        ]
+      ],
+      "avg_score_when_receiving": 0.0,
+      "avg_kills_when_receiving": 0.0
+    },
+    {
       "riot_id": "Ben1ØLaden#Pog",
       "probable_received_count": 0,
       "probable_given_count": 2,
@@ -193,24 +991,6 @@
         [
           "Vandal",
           2
-        ]
-      ],
-      "avg_score_when_receiving": 0.0,
-      "avg_kills_when_receiving": 0.0
-    },
-    {
-      "riot_id": "demooo#0000",
-      "probable_received_count": 0,
-      "probable_given_count": 2,
-      "top_received_weapons": [],
-      "top_given_weapons": [
-        [
-          "Vandal",
-          1
-        ],
-        [
-          "Phantom",
-          1
         ]
       ],
       "avg_score_when_receiving": 0.0,

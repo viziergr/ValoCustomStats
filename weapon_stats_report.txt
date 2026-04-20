@@ -1,0 +1,134 @@
+Analyse des armes
+
+Matchs analyses: 849
+Attention: 'arme la plus achetee' est ici approximee par l'arme la plus souvent equipee au debut du round.
+Les degats par arme sont estimes via les damage_events du round attribues a l'arme equipee a ce moment-la.
+
+Armes les plus equipees
+- Vandal: rounds=47032 kills=38624 degats_estimes=7485463 credits/degat=18.221 degats/1000cr=54.882
+- Phantom: rounds=26329 kills=21702 degats_estimes=4203845 credits/degat=18.163 degats/1000cr=55.057
+- Classic: rounds=10501 kills=2459 degats_estimes=1062510 credits/degat=0.000 degats/1000cr=n/a
+- Sheriff: rounds=10436 kills=4473 degats_estimes=1237279 credits/degat=6.748 degats/1000cr=148.198
+- Ghost: rounds=9622 kills=3800 degats_estimes=1079618 credits/degat=4.456 degats/1000cr=224.406
+- Spectre: rounds=6154 kills=3978 degats_estimes=719746 credits/degat=13.680 degats/1000cr=73.097
+- Operator: rounds=3538 kills=2770 degats_estimes=540800 credits/degat=30.748 degats/1000cr=32.522
+- Judge: rounds=3005 kills=1523 degats_estimes=359471 credits/degat=15.465 degats/1000cr=64.662
+- Guardian: rounds=2958 kills=1973 degats_estimes=448907 credits/degat=14.826 degats/1000cr=67.449
+- Outlaw: rounds=2955 kills=1822 degats_estimes=463967 credits/degat=15.286 degats/1000cr=65.421
+
+Armes avec le plus de kills
+- Vandal: rounds=47032 kills=38624 degats_estimes=7485463 credits/degat=18.221 degats/1000cr=54.882
+- Phantom: rounds=26329 kills=21702 degats_estimes=4203845 credits/degat=18.163 degats/1000cr=55.057
+- Sheriff: rounds=10436 kills=4473 degats_estimes=1237279 credits/degat=6.748 degats/1000cr=148.198
+- Spectre: rounds=6154 kills=3978 degats_estimes=719746 credits/degat=13.680 degats/1000cr=73.097
+- Ghost: rounds=9622 kills=3800 degats_estimes=1079618 credits/degat=4.456 degats/1000cr=224.406
+- Operator: rounds=3538 kills=2770 degats_estimes=540800 credits/degat=30.748 degats/1000cr=32.522
+- Unknown: rounds=1595 kills=2624 degats_estimes=205359 credits/degat=0.000 degats/1000cr=n/a
+- Classic: rounds=10501 kills=2459 degats_estimes=1062510 credits/degat=0.000 degats/1000cr=n/a
+- Guardian: rounds=2958 kills=1973 degats_estimes=448907 credits/degat=14.826 degats/1000cr=67.449
+- Outlaw: rounds=2955 kills=1822 degats_estimes=463967 credits/degat=15.286 degats/1000cr=65.421
+
+Armes avec le plus de degats estimes
+- Vandal: rounds=47032 kills=38624 degats_estimes=7485463 credits/degat=18.221 degats/1000cr=54.882
+- Phantom: rounds=26329 kills=21702 degats_estimes=4203845 credits/degat=18.163 degats/1000cr=55.057
+- Sheriff: rounds=10436 kills=4473 degats_estimes=1237279 credits/degat=6.748 degats/1000cr=148.198
+- Ghost: rounds=9622 kills=3800 degats_estimes=1079618 credits/degat=4.456 degats/1000cr=224.406
+- Classic: rounds=10501 kills=2459 degats_estimes=1062510 credits/degat=0.000 degats/1000cr=n/a
+- Spectre: rounds=6154 kills=3978 degats_estimes=719746 credits/degat=13.680 degats/1000cr=73.097
+- Operator: rounds=3538 kills=2770 degats_estimes=540800 credits/degat=30.748 degats/1000cr=32.522
+- Outlaw: rounds=2955 kills=1822 degats_estimes=463967 credits/degat=15.286 degats/1000cr=65.421
+- Guardian: rounds=2958 kills=1973 degats_estimes=448907 credits/degat=14.826 degats/1000cr=67.449
+- Judge: rounds=3005 kills=1523 degats_estimes=359471 credits/degat=15.465 degats/1000cr=64.662
+
+Armes les moins efficaces
+- Operator: rounds=3538 kills=2770 degats_estimes=540800 credits/degat=30.748 degats/1000cr=32.522
+- Odin: rounds=1411 kills=825 degats_estimes=172632 credits/degat=26.155 degats/1000cr=38.234
+- Vandal: rounds=47032 kills=38624 degats_estimes=7485463 credits/degat=18.221 degats/1000cr=54.882
+- Phantom: rounds=26329 kills=21702 degats_estimes=4203845 credits/degat=18.163 degats/1000cr=55.057
+- Judge: rounds=3005 kills=1523 degats_estimes=359471 credits/degat=15.465 degats/1000cr=64.662
+- Outlaw: rounds=2955 kills=1822 degats_estimes=463967 credits/degat=15.286 degats/1000cr=65.421
+- Bulldog: rounds=2507 kills=1681 degats_estimes=340456 credits/degat=15.095 degats/1000cr=66.245
+- Guardian: rounds=2958 kills=1973 degats_estimes=448907 credits/degat=14.826 degats/1000cr=67.449
+- Spectre: rounds=6154 kills=3978 degats_estimes=719746 credits/degat=13.680 degats/1000cr=73.097
+- Ares: rounds=515 kills=298 degats_estimes=64726 credits/degat=12.731 degats/1000cr=78.551
+
+Armes les plus efficaces
+- Bandit: rounds=1866 kills=733 degats_estimes=211856 credits/degat=0.000 degats/1000cr=n/a
+- Classic: rounds=10501 kills=2459 degats_estimes=1062510 credits/degat=0.000 degats/1000cr=n/a
+- Unknown: rounds=1595 kills=2624 degats_estimes=205359 credits/degat=0.000 degats/1000cr=n/a
+- Shorty: rounds=726 kills=271 degats_estimes=94312 credits/degat=1.155 degats/1000cr=866.042
+- Ghost: rounds=9622 kills=3800 degats_estimes=1079618 credits/degat=4.456 degats/1000cr=224.406
+- Frenzy: rounds=658 kills=222 degats_estimes=64164 credits/degat=4.615 degats/1000cr=216.697
+- Sheriff: rounds=10436 kills=4473 degats_estimes=1237279 credits/degat=6.748 degats/1000cr=148.198
+- Bucky: rounds=2647 kills=1224 degats_estimes=318164 credits/degat=7.072 degats/1000cr=141.409
+- Marshal: rounds=1799 kills=700 degats_estimes=229623 credits/degat=7.443 degats/1000cr=134.357
+- Stinger: rounds=1028 kills=514 degats_estimes=118442 credits/degat=9.547 degats/1000cr=104.742
+
+Detail complet
+- Vandal: prix=2900 rounds=47032 kills=38624 degats_estimes=7485463 damage/round=159.16 kills/round=0.821 credits/degat=18.221
+- Phantom: prix=2900 rounds=26329 kills=21702 degats_estimes=4203845 damage/round=159.67 kills/round=0.824 credits/degat=18.163
+- Classic: prix=0 rounds=10501 kills=2459 degats_estimes=1062510 damage/round=101.18 kills/round=0.234 credits/degat=0.000
+- Sheriff: prix=800 rounds=10436 kills=4473 degats_estimes=1237279 damage/round=118.56 kills/round=0.429 credits/degat=6.748
+- Ghost: prix=500 rounds=9622 kills=3800 degats_estimes=1079618 damage/round=112.20 kills/round=0.395 credits/degat=4.456
+- Spectre: prix=1600 rounds=6154 kills=3978 degats_estimes=719746 damage/round=116.96 kills/round=0.646 credits/degat=13.680
+- Operator: prix=4700 rounds=3538 kills=2770 degats_estimes=540800 damage/round=152.85 kills/round=0.783 credits/degat=30.748
+- Judge: prix=1850 rounds=3005 kills=1523 degats_estimes=359471 damage/round=119.62 kills/round=0.507 credits/degat=15.465
+- Guardian: prix=2250 rounds=2958 kills=1973 degats_estimes=448907 damage/round=151.76 kills/round=0.667 credits/degat=14.826
+- Outlaw: prix=2400 rounds=2955 kills=1822 degats_estimes=463967 damage/round=157.01 kills/round=0.617 credits/degat=15.286
+- Bucky: prix=850 rounds=2647 kills=1224 degats_estimes=318164 damage/round=120.20 kills/round=0.462 credits/degat=7.072
+- Bulldog: prix=2050 rounds=2507 kills=1681 degats_estimes=340456 damage/round=135.80 kills/round=0.671 credits/degat=15.095
+- Bandit: prix=0 rounds=1866 kills=733 degats_estimes=211856 damage/round=113.53 kills/round=0.393 credits/degat=0.000
+- Marshal: prix=950 rounds=1799 kills=700 degats_estimes=229623 damage/round=127.64 kills/round=0.389 credits/degat=7.443
+- Unknown: prix=0 rounds=1595 kills=2624 degats_estimes=205359 damage/round=128.75 kills/round=1.645 credits/degat=0.000
+- Odin: prix=3200 rounds=1411 kills=825 degats_estimes=172632 damage/round=122.35 kills/round=0.585 credits/degat=26.155
+- Stinger: prix=1100 rounds=1028 kills=514 degats_estimes=118442 damage/round=115.22 kills/round=0.500 credits/degat=9.547
+- Shorty: prix=150 rounds=726 kills=271 degats_estimes=94312 damage/round=129.91 kills/round=0.373 credits/degat=1.155
+- Frenzy: prix=450 rounds=658 kills=222 degats_estimes=64164 damage/round=97.51 kills/round=0.337 credits/degat=4.615
+- Ares: prix=1600 rounds=515 kills=298 degats_estimes=64726 damage/round=125.68 kills/round=0.579 credits/degat=12.731
+- Annihilation: prix=0 rounds=0 kills=130 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Armageddon: prix=0 rounds=0 kills=42 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Astral Form / Cosmic Divide: prix=0 rounds=0 kills=6 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Blade Storm: prix=0 rounds=0 kills=1037 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Chokehold: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Convergent Paths: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Cove: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Curveball: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- DIMENSIONAL DRIFT: prix=0 rounds=0 kills=8 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Dark Cover: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Dizzy: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Empress: prix=0 rounds=0 kills=5 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Evolution: prix=0 rounds=0 kills=8 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- From the Shadows: prix=0 rounds=0 kills=6 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- GravNet: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Guided Salvo: prix=0 rounds=0 kills=114 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Healing Orb: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Hot Hands: prix=0 rounds=0 kills=72 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Hunter's Fury: prix=0 rounds=0 kills=89 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Incendiary: prix=0 rounds=0 kills=11 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Kill Contract: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Lockdown: prix=0 rounds=0 kills=6 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- NULL/cmd: prix=0 rounds=0 kills=5 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Neural Theft: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Not Dead Yet: prix=0 rounds=0 kills=117 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Orbital Strike: prix=0 rounds=0 kills=65 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Overdrive: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Paint Shells: prix=0 rounds=0 kills=131 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Reckoning: prix=0 rounds=0 kills=6 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Refract: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Relay Bolt: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Rendezvous: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Resurrection: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Rolling Thunder: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Run it Back: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Ruse: prix=0 rounds=0 kills=6 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Seekers: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Shock Bolt: prix=0 rounds=0 kills=46 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Showstopper: prix=0 rounds=0 kills=344 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Special Delivery: prix=0 rounds=0 kills=32 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Steel Garden: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- TURRET: prix=0 rounds=0 kills=4 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Tailwind: prix=0 rounds=0 kills=3 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Thrash: prix=0 rounds=0 kills=5 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Tour De Force: prix=0 rounds=0 kills=5 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- Trailblazer: prix=0 rounds=0 kills=15 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a
+- ZERO/point: prix=0 rounds=0 kills=2 degats_estimes=0 damage/round=0.00 kills/round=0.000 credits/degat=n/a

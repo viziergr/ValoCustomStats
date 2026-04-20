@@ -1,161 +1,184 @@
 Impact contre agent
 Filtres: min_matches=10, min_rounds_against=100
 
-demooo#0000 | matchs=331
-  meilleur damage/round: Yoru | damage/round=51.55 | K+A/round=0.303
-  meilleure part des degats equipe: Vyse | share=37.25%
-  Yoru: rounds=476 damage/round=51.55 kills/round=0.267 assists/round=0.036 K+A/round=0.303 share=36.15%
-  Astra: rounds=207 damage/round=49.62 kills/round=0.266 assists/round=0.048 K+A/round=0.314 share=33.65%
-  Vyse: rounds=507 damage/round=48.78 kills/round=0.270 assists/round=0.039 K+A/round=0.310 share=37.25%
-  Phoenix: rounds=1355 damage/round=46.88 kills/round=0.226 assists/round=0.063 K+A/round=0.289 share=29.19%
-  Tejo: rounds=549 damage/round=46.14 kills/round=0.244 assists/round=0.044 K+A/round=0.288 share=33.64%
-  Reyna: rounds=1568 damage/round=44.41 kills/round=0.231 assists/round=0.051 K+A/round=0.282 share=29.80%
-  Raze: rounds=920 damage/round=43.43 kills/round=0.252 assists/round=0.072 K+A/round=0.324 share=32.00%
-  Harbor: rounds=507 damage/round=43.39 kills/round=0.260 assists/round=0.051 K+A/round=0.312 share=34.40%
-  Killjoy: rounds=649 damage/round=42.24 kills/round=0.250 assists/round=0.039 K+A/round=0.288 share=36.36%
-  Sage: rounds=1789 damage/round=41.16 kills/round=0.226 assists/round=0.045 K+A/round=0.271 share=31.18%
+demooo#0000 | matchs=425
+  meilleur damage/round: Yoru | damage/round=48.56 | K+A/round=0.295
+  meilleure part des degats equipe: Vyse | share=37.16%
+  Yoru: rounds=610 damage/round=48.56 kills/round=0.251 assists/round=0.044 K+A/round=0.295 share=33.96%
+  Vyse: rounds=586 damage/round=48.55 kills/round=0.266 assists/round=0.038 K+A/round=0.304 share=37.16%
+  Phoenix: rounds=1701 damage/round=45.61 kills/round=0.220 assists/round=0.064 K+A/round=0.285 share=27.58%
+  Harbor: rounds=686 damage/round=45.32 kills/round=0.265 assists/round=0.044 K+A/round=0.309 share=34.15%
+  Reyna: rounds=1934 damage/round=44.42 kills/round=0.227 assists/round=0.051 K+A/round=0.278 share=29.62%
+  Tejo: rounds=827 damage/round=44.36 kills/round=0.241 assists/round=0.040 K+A/round=0.281 share=33.02%
+  Astra: rounds=277 damage/round=43.64 kills/round=0.242 assists/round=0.043 K+A/round=0.285 share=29.93%
+  Killjoy: rounds=827 damage/round=42.54 kills/round=0.245 assists/round=0.044 K+A/round=0.289 share=36.25%
+  Sage: rounds=2172 damage/round=40.95 kills/round=0.227 assists/round=0.045 K+A/round=0.271 share=30.82%
+  Raze: rounds=1201 damage/round=39.53 kills/round=0.223 assists/round=0.072 K+A/round=0.295 share=30.24%
 
-Lagia#0102 | matchs=302
-  meilleur damage/round: Reyna | damage/round=36.32 | K+A/round=0.264
-  meilleure part des degats equipe: Tejo | share=26.86%
-  Reyna: rounds=1590 damage/round=36.32 kills/round=0.197 assists/round=0.066 K+A/round=0.264 share=23.66%
-  Tejo: rounds=882 damage/round=34.72 kills/round=0.194 assists/round=0.063 K+A/round=0.257 share=26.86%
-  Iso: rounds=817 damage/round=32.20 kills/round=0.177 assists/round=0.078 K+A/round=0.256 share=22.70%
-  Veto: rounds=234 damage/round=31.35 kills/round=0.192 assists/round=0.115 K+A/round=0.308 share=23.10%
-  Deadlock: rounds=893 damage/round=31.03 kills/round=0.171 assists/round=0.058 K+A/round=0.230 share=23.16%
-  Breach: rounds=463 damage/round=29.99 kills/round=0.160 assists/round=0.086 K+A/round=0.246 share=21.56%
-  Phoenix: rounds=1691 damage/round=29.26 kills/round=0.130 assists/round=0.113 K+A/round=0.242 share=18.40%
-  Miks: rounds=1770 damage/round=29.19 kills/round=0.180 assists/round=0.089 K+A/round=0.269 share=20.04%
-  Vyse: rounds=382 damage/round=28.41 kills/round=0.168 assists/round=0.105 K+A/round=0.272 share=19.05%
-  Omen: rounds=1007 damage/round=27.21 kills/round=0.132 assists/round=0.060 K+A/round=0.192 share=20.35%
+Lagia#0102 | matchs=384
+  meilleur damage/round: Reyna | damage/round=35.45 | K+A/round=0.258
+  meilleure part des degats equipe: Tejo | share=24.82%
+  Reyna: rounds=1890 damage/round=35.45 kills/round=0.192 assists/round=0.066 K+A/round=0.258 share=23.22%
+  Iso: rounds=973 damage/round=32.75 kills/round=0.177 assists/round=0.079 K+A/round=0.256 share=23.00%
+  Tejo: rounds=1213 damage/round=31.96 kills/round=0.181 assists/round=0.062 K+A/round=0.243 share=24.82%
+  Veto: rounds=260 damage/round=31.35 kills/round=0.192 assists/round=0.115 K+A/round=0.308 share=23.10%
+  Breach: rounds=739 damage/round=30.14 kills/round=0.158 assists/round=0.073 K+A/round=0.231 share=22.02%
+  Miks: rounds=2008 damage/round=29.23 kills/round=0.189 assists/round=0.085 K+A/round=0.273 share=20.42%
+  Phoenix: rounds=2068 damage/round=28.96 kills/round=0.128 assists/round=0.110 K+A/round=0.238 share=17.83%
+  Vyse: rounds=445 damage/round=28.74 kills/round=0.169 assists/round=0.101 K+A/round=0.270 share=19.33%
+  Deadlock: rounds=1442 damage/round=28.61 kills/round=0.161 assists/round=0.049 K+A/round=0.209 share=20.62%
+  Gekko: rounds=770 damage/round=27.77 kills/round=0.156 assists/round=0.078 K+A/round=0.234 share=21.00%
 
-Hallux goûtu#MIAM | matchs=275
-  meilleur damage/round: Astra | damage/round=34.15 | K+A/round=0.200
-  meilleure part des degats equipe: Astra | share=31.13%
-  Astra: rounds=160 damage/round=34.15 kills/round=0.200 assists/round=0.000 K+A/round=0.200 share=31.13%
-  Phoenix: rounds=1095 damage/round=33.59 kills/round=0.183 assists/round=0.037 K+A/round=0.220 share=20.72%
-  Brimstone: rounds=604 damage/round=32.98 kills/round=0.194 assists/round=0.041 K+A/round=0.235 share=23.65%
-  Neon: rounds=1931 damage/round=30.89 kills/round=0.159 assists/round=0.044 K+A/round=0.202 share=21.17%
-  Yoru: rounds=144 damage/round=30.42 kills/round=0.167 assists/round=0.083 K+A/round=0.250 share=20.24%
-  Reyna: rounds=1655 damage/round=28.55 kills/round=0.131 assists/round=0.056 K+A/round=0.187 share=18.74%
-  Skye: rounds=1272 damage/round=26.85 kills/round=0.164 assists/round=0.035 K+A/round=0.199 share=18.59%
-  Clove: rounds=1651 damage/round=26.26 kills/round=0.125 assists/round=0.059 K+A/round=0.184 share=16.93%
-  Omen: rounds=1403 damage/round=26.21 kills/round=0.122 assists/round=0.041 K+A/round=0.163 share=20.92%
-  Raze: rounds=768 damage/round=25.85 kills/round=0.132 assists/round=0.081 K+A/round=0.212 share=17.97%
+Hallux goûtu#MIAM | matchs=379
+  meilleur damage/round: Astra | damage/round=37.42 | K+A/round=0.226
+  meilleure part des degats equipe: Astra | share=29.39%
+  Astra: rounds=186 damage/round=37.42 kills/round=0.210 assists/round=0.016 K+A/round=0.226 share=29.39%
+  Brimstone: rounds=713 damage/round=33.42 kills/round=0.195 assists/round=0.043 K+A/round=0.238 share=23.45%
+  Phoenix: rounds=1531 damage/round=32.91 kills/round=0.167 assists/round=0.041 K+A/round=0.208 share=20.50%
+  Yoru: rounds=211 damage/round=30.45 kills/round=0.175 assists/round=0.081 K+A/round=0.256 share=20.43%
+  Reyna: rounds=2085 damage/round=28.80 kills/round=0.132 assists/round=0.057 K+A/round=0.188 share=18.93%
+  Neon: rounds=2923 damage/round=28.29 kills/round=0.145 assists/round=0.041 K+A/round=0.186 share=19.50%
+  KAY/O: rounds=881 damage/round=28.27 kills/round=0.124 assists/round=0.068 K+A/round=0.192 share=17.23%
+  Skye: rounds=1869 damage/round=26.72 kills/round=0.156 assists/round=0.032 K+A/round=0.188 share=19.61%
+  Raze: rounds=957 damage/round=26.42 kills/round=0.136 assists/round=0.076 K+A/round=0.212 share=18.30%
+  Clove: rounds=2213 damage/round=25.24 kills/round=0.126 assists/round=0.057 K+A/round=0.183 share=16.43%
 
-Kaisen#9999 | matchs=274
-  meilleur damage/round: Clove | damage/round=38.03 | K+A/round=0.273
-  meilleure part des degats equipe: Clove | share=26.32%
-  Clove: rounds=1233 damage/round=38.03 kills/round=0.198 assists/round=0.075 K+A/round=0.273 share=26.32%
-  Neon: rounds=1366 damage/round=34.38 kills/round=0.190 assists/round=0.069 K+A/round=0.258 share=23.37%
-  Jett: rounds=2489 damage/round=33.35 kills/round=0.191 assists/round=0.061 K+A/round=0.252 share=23.05%
-  Sage: rounds=1499 damage/round=32.23 kills/round=0.177 assists/round=0.056 K+A/round=0.233 share=24.71%
-  Miks: rounds=1799 damage/round=32.13 kills/round=0.173 assists/round=0.077 K+A/round=0.250 share=21.85%
-  Gekko: rounds=855 damage/round=31.99 kills/round=0.191 assists/round=0.056 K+A/round=0.247 share=24.27%
-  Veto: rounds=291 damage/round=31.29 kills/round=0.165 assists/round=0.103 K+A/round=0.268 share=22.58%
-  Phoenix: rounds=1883 damage/round=29.86 kills/round=0.139 assists/round=0.078 K+A/round=0.217 share=18.34%
-  Cypher: rounds=979 damage/round=29.03 kills/round=0.197 assists/round=0.048 K+A/round=0.245 share=22.77%
-  Yoru: rounds=386 damage/round=28.93 kills/round=0.106 assists/round=0.093 K+A/round=0.199 share=21.02%
+Kaisen#9999 | matchs=360
+  meilleur damage/round: Clove | damage/round=39.43 | K+A/round=0.278
+  meilleure part des degats equipe: Clove | share=26.75%
+  Clove: rounds=1652 damage/round=39.43 kills/round=0.205 assists/round=0.073 K+A/round=0.278 share=26.75%
+  Jett: rounds=3297 damage/round=33.56 kills/round=0.198 assists/round=0.064 K+A/round=0.262 share=22.90%
+  Neon: rounds=1849 damage/round=33.10 kills/round=0.184 assists/round=0.070 K+A/round=0.254 share=22.76%
+  Sage: rounds=1819 damage/round=32.49 kills/round=0.178 assists/round=0.058 K+A/round=0.236 share=24.81%
+  Phoenix: rounds=2352 damage/round=32.46 kills/round=0.153 assists/round=0.076 K+A/round=0.229 share=19.48%
+  Miks: rounds=2085 damage/round=32.29 kills/round=0.173 assists/round=0.076 K+A/round=0.249 share=21.99%
+  Gekko: rounds=1102 damage/round=31.67 kills/round=0.189 assists/round=0.055 K+A/round=0.244 share=23.71%
+  Veto: rounds=336 damage/round=30.69 kills/round=0.161 assists/round=0.101 K+A/round=0.262 share=22.08%
+  Yoru: rounds=488 damage/round=30.68 kills/round=0.109 assists/round=0.090 K+A/round=0.199 share=22.36%
+  Fade: rounds=960 damage/round=29.86 kills/round=0.171 assists/round=0.071 K+A/round=0.242 share=20.87%
 
-Ang3lFall#003 | matchs=259
-  meilleur damage/round: Breach | damage/round=22.36 | K+A/round=0.154
-  meilleure part des degats equipe: Viper | share=18.87%
-  Breach: rounds=636 damage/round=22.36 kills/round=0.124 assists/round=0.030 K+A/round=0.154 share=16.83%
-  Raze: rounds=769 damage/round=22.09 kills/round=0.126 assists/round=0.038 K+A/round=0.164 share=15.42%
-  Jett: rounds=2274 damage/round=22.01 kills/round=0.124 assists/round=0.057 K+A/round=0.181 share=15.17%
-  Viper: rounds=384 damage/round=20.94 kills/round=0.115 assists/round=0.010 K+A/round=0.125 share=18.87%
-  Harbor: rounds=413 damage/round=20.87 kills/round=0.092 assists/round=0.061 K+A/round=0.153 share=17.44%
-  Deadlock: rounds=690 damage/round=20.24 kills/round=0.110 assists/round=0.070 K+A/round=0.180 share=14.54%
-  Neon: rounds=1334 damage/round=19.99 kills/round=0.110 assists/round=0.064 K+A/round=0.175 share=13.50%
-  Phoenix: rounds=1226 damage/round=18.58 kills/round=0.070 assists/round=0.092 K+A/round=0.162 share=11.59%
-  Waylay: rounds=618 damage/round=17.89 kills/round=0.091 assists/round=0.057 K+A/round=0.147 share=12.71%
-  Gekko: rounds=880 damage/round=16.57 kills/round=0.102 assists/round=0.049 K+A/round=0.151 share=14.08%
+Lox#728 | matchs=344
+  meilleur damage/round: Clove | damage/round=47.56 | K+A/round=0.321
+  meilleure part des degats equipe: Vyse | share=35.59%
+  Clove: rounds=1281 damage/round=47.56 kills/round=0.265 assists/round=0.056 K+A/round=0.321 share=31.87%
+  Vyse: rounds=372 damage/round=44.31 kills/round=0.228 assists/round=0.030 K+A/round=0.258 share=35.59%
+  KAY/O: rounds=1234 damage/round=42.99 kills/round=0.224 assists/round=0.059 K+A/round=0.284 share=28.92%
+  Raze: rounds=942 damage/round=41.63 kills/round=0.242 assists/round=0.056 K+A/round=0.298 share=28.99%
+  Omen: rounds=1772 damage/round=41.26 kills/round=0.224 assists/round=0.052 K+A/round=0.277 share=30.27%
+  Sova: rounds=776 damage/round=39.54 kills/round=0.177 assists/round=0.082 K+A/round=0.259 share=31.05%
+  Cypher: rounds=839 damage/round=39.43 kills/round=0.193 assists/round=0.062 K+A/round=0.255 share=30.31%
+  Skye: rounds=1733 damage/round=38.30 kills/round=0.215 assists/round=0.062 K+A/round=0.277 share=28.21%
+  Miks: rounds=1189 damage/round=38.23 kills/round=0.207 assists/round=0.034 K+A/round=0.241 share=28.56%
+  Deadlock: rounds=840 damage/round=37.71 kills/round=0.219 assists/round=0.055 K+A/round=0.274 share=30.18%
 
-Lox#728 | matchs=225
-  meilleur damage/round: Clove | damage/round=50.59 | K+A/round=0.343
-  meilleure part des degats equipe: Vyse | share=37.55%
-  Clove: rounds=810 damage/round=50.59 kills/round=0.294 assists/round=0.049 K+A/round=0.343 share=33.00%
-  Vyse: rounds=270 damage/round=46.58 kills/round=0.241 assists/round=0.026 K+A/round=0.267 share=37.55%
-  Cypher: rounds=491 damage/round=46.39 kills/round=0.232 assists/round=0.063 K+A/round=0.295 share=35.58%
-  KAY/O: rounds=907 damage/round=43.62 kills/round=0.218 assists/round=0.066 K+A/round=0.284 share=29.62%
-  Raze: rounds=750 damage/round=42.33 kills/round=0.243 assists/round=0.057 K+A/round=0.300 share=28.97%
-  Skye: rounds=1185 damage/round=40.71 kills/round=0.231 assists/round=0.052 K+A/round=0.284 share=28.25%
-  Sova: rounds=595 damage/round=40.32 kills/round=0.176 assists/round=0.077 K+A/round=0.254 share=31.92%
-  Deadlock: rounds=648 damage/round=38.61 kills/round=0.227 assists/round=0.056 K+A/round=0.282 share=30.94%
-  Miks: rounds=1010 damage/round=37.75 kills/round=0.203 assists/round=0.036 K+A/round=0.239 share=28.19%
-  Phoenix: rounds=719 damage/round=36.73 kills/round=0.182 assists/round=0.047 K+A/round=0.229 share=23.69%
+Ang3lFall#003 | matchs=328
+  meilleur damage/round: Breach | damage/round=22.93 | K+A/round=0.156
+  meilleure part des degats equipe: Viper | share=18.10%
+  Breach: rounds=782 damage/round=22.93 kills/round=0.123 assists/round=0.033 K+A/round=0.156 share=17.34%
+  Raze: rounds=862 damage/round=21.83 kills/round=0.123 assists/round=0.038 K+A/round=0.161 share=15.28%
+  Harbor: rounds=456 damage/round=20.79 kills/round=0.090 assists/round=0.061 K+A/round=0.151 share=17.12%
+  Jett: rounds=2827 damage/round=20.70 kills/round=0.114 assists/round=0.052 K+A/round=0.166 share=14.35%
+  Viper: rounds=462 damage/round=20.06 kills/round=0.110 assists/round=0.011 K+A/round=0.121 share=18.10%
+  Neon: rounds=2154 damage/round=20.02 kills/round=0.110 assists/round=0.049 K+A/round=0.160 share=13.66%
+  Deadlock: rounds=780 damage/round=19.92 kills/round=0.109 assists/round=0.071 K+A/round=0.179 share=14.30%
+  Phoenix: rounds=1555 damage/round=19.75 kills/round=0.080 assists/round=0.080 K+A/round=0.161 share=12.49%
+  Waylay: rounds=656 damage/round=18.00 kills/round=0.091 assists/round=0.055 K+A/round=0.146 share=12.84%
+  Gekko: rounds=1015 damage/round=16.75 kills/round=0.101 assists/round=0.048 K+A/round=0.150 share=14.23%
 
-3ceraptor#EUW | matchs=192
-  meilleur damage/round: Brimstone | damage/round=32.91 | K+A/round=0.211
-  meilleure part des degats equipe: Brimstone | share=21.87%
-  Brimstone: rounds=218 damage/round=32.91 kills/round=0.110 assists/round=0.101 K+A/round=0.211 share=21.87%
-  Phoenix: rounds=905 damage/round=30.89 kills/round=0.151 assists/round=0.040 K+A/round=0.191 share=18.90%
-  Reyna: rounds=1280 damage/round=30.84 kills/round=0.150 assists/round=0.056 K+A/round=0.206 share=20.44%
-  Fade: rounds=384 damage/round=30.79 kills/round=0.169 assists/round=0.062 K+A/round=0.232 share=20.62%
-  Clove: rounds=1313 damage/round=29.25 kills/round=0.139 assists/round=0.075 K+A/round=0.215 share=19.33%
-  Miks: rounds=456 damage/round=28.14 kills/round=0.149 assists/round=0.077 K+A/round=0.226 share=17.52%
-  Cypher: rounds=672 damage/round=26.18 kills/round=0.152 assists/round=0.042 K+A/round=0.193 share=21.81%
-  Sage: rounds=1296 damage/round=23.77 kills/round=0.136 assists/round=0.059 K+A/round=0.194 share=18.88%
-  Tejo: rounds=452 damage/round=23.46 kills/round=0.162 assists/round=0.033 K+A/round=0.195 share=15.47%
-  Waylay: rounds=404 damage/round=23.04 kills/round=0.099 assists/round=0.069 K+A/round=0.168 share=17.60%
+3ceraptor#EUW | matchs=264
+  meilleur damage/round: Phoenix | damage/round=31.46 | K+A/round=0.204
+  meilleure part des degats equipe: Cypher | share=21.53%
+  Phoenix: rounds=1252 damage/round=31.46 kills/round=0.144 assists/round=0.060 K+A/round=0.204 share=18.52%
+  Fade: rounds=468 damage/round=31.04 kills/round=0.171 assists/round=0.064 K+A/round=0.235 share=20.46%
+  Reyna: rounds=1575 damage/round=30.01 kills/round=0.146 assists/round=0.053 K+A/round=0.199 share=19.86%
+  Clove: rounds=1647 damage/round=29.12 kills/round=0.136 assists/round=0.081 K+A/round=0.217 share=19.16%
+  Miks: rounds=544 damage/round=27.39 kills/round=0.143 assists/round=0.077 K+A/round=0.221 share=16.90%
+  Brimstone: rounds=441 damage/round=26.73 kills/round=0.104 assists/round=0.059 K+A/round=0.163 share=19.56%
+  Cypher: rounds=808 damage/round=25.86 kills/round=0.150 assists/round=0.042 K+A/round=0.192 share=21.53%
+  Deadlock: rounds=1020 damage/round=22.94 kills/round=0.100 assists/round=0.062 K+A/round=0.162 share=17.48%
+  Veto: rounds=260 damage/round=22.85 kills/round=0.115 assists/round=0.115 K+A/round=0.231 share=16.84%
+  Killjoy: rounds=272 damage/round=22.82 kills/round=0.147 assists/round=0.099 K+A/round=0.246 share=16.68%
 
-Natew#EUW | matchs=167
-  meilleur damage/round: Harbor | damage/round=58.53 | K+A/round=0.390
-  meilleure part des degats equipe: Harbor | share=39.25%
-  Harbor: rounds=349 damage/round=58.53 kills/round=0.269 assists/round=0.120 K+A/round=0.390 share=39.25%
-  Fade: rounds=369 damage/round=51.95 kills/round=0.274 assists/round=0.062 K+A/round=0.336 share=36.87%
-  Yoru: rounds=385 damage/round=47.76 kills/round=0.244 assists/round=0.047 K+A/round=0.291 share=33.20%
-  Miks: rounds=912 damage/round=40.26 kills/round=0.184 assists/round=0.080 K+A/round=0.264 share=26.72%
-  Gekko: rounds=396 damage/round=39.31 kills/round=0.189 assists/round=0.058 K+A/round=0.247 share=29.87%
-  Brimstone: rounds=670 damage/round=38.85 kills/round=0.184 assists/round=0.064 K+A/round=0.248 share=28.17%
-  Waylay: rounds=450 damage/round=38.06 kills/round=0.202 assists/round=0.073 K+A/round=0.276 share=26.50%
-  Tejo: rounds=417 damage/round=37.23 kills/round=0.228 assists/round=0.012 K+A/round=0.240 share=28.70%
-  Skye: rounds=1061 damage/round=35.23 kills/round=0.189 assists/round=0.033 K+A/round=0.221 share=23.18%
-  Clove: rounds=561 damage/round=34.80 kills/round=0.166 assists/round=0.039 K+A/round=0.205 share=25.22%
+Natew#EUW | matchs=224
+  meilleur damage/round: Harbor | damage/round=53.90 | K+A/round=0.360
+  meilleure part des degats equipe: Harbor | share=35.66%
+  Harbor: rounds=505 damage/round=53.90 kills/round=0.248 assists/round=0.113 K+A/round=0.360 share=35.66%
+  Fade: rounds=410 damage/round=49.91 kills/round=0.263 assists/round=0.061 K+A/round=0.324 share=35.55%
+  Yoru: rounds=467 damage/round=46.32 kills/round=0.242 assists/round=0.041 K+A/round=0.283 share=32.42%
+  Miks: rounds=950 damage/round=41.08 kills/round=0.186 assists/round=0.082 K+A/round=0.268 share=27.25%
+  Waylay: rounds=471 damage/round=38.36 kills/round=0.204 assists/round=0.074 K+A/round=0.278 share=26.56%
+  Gekko: rounds=533 damage/round=38.06 kills/round=0.178 assists/round=0.073 K+A/round=0.251 share=28.13%
+  Brimstone: rounds=876 damage/round=36.70 kills/round=0.177 assists/round=0.051 K+A/round=0.228 share=27.36%
+  Neon: rounds=1231 damage/round=35.83 kills/round=0.183 assists/round=0.040 K+A/round=0.223 share=24.74%
+  Skye: rounds=1127 damage/round=35.52 kills/round=0.190 assists/round=0.033 K+A/round=0.223 share=23.31%
+  Phoenix: rounds=1172 damage/round=35.38 kills/round=0.144 assists/round=0.078 K+A/round=0.223 share=21.72%
 
-Xern0#EUW | matchs=154
-  meilleur damage/round: Iso | damage/round=31.91 | K+A/round=0.211
-  meilleure part des degats equipe: Jett | share=20.78%
-  Iso: rounds=365 damage/round=31.91 kills/round=0.181 assists/round=0.030 K+A/round=0.211 share=20.68%
-  KAY/O: rounds=264 damage/round=31.69 kills/round=0.174 assists/round=0.068 K+A/round=0.242 share=20.12%
-  Reyna: rounds=1028 damage/round=30.68 kills/round=0.139 assists/round=0.095 K+A/round=0.234 share=20.33%
-  Jett: rounds=1554 damage/round=29.45 kills/round=0.198 assists/round=0.032 K+A/round=0.229 share=20.78%
-  Neon: rounds=1090 damage/round=27.91 kills/round=0.128 assists/round=0.058 K+A/round=0.185 share=18.62%
-  Miks: rounds=798 damage/round=25.95 kills/round=0.114 assists/round=0.030 K+A/round=0.144 share=18.32%
+Xern0#EUW | matchs=179
+  meilleur damage/round: Iso | damage/round=31.71 | K+A/round=0.213
+  meilleure part des degats equipe: Jett | share=20.77%
+  Iso: rounds=389 damage/round=31.71 kills/round=0.185 assists/round=0.028 K+A/round=0.213 share=20.76%
+  KAY/O: rounds=329 damage/round=30.86 kills/round=0.173 assists/round=0.067 K+A/round=0.240 share=19.71%
+  Reyna: rounds=1182 damage/round=30.07 kills/round=0.140 assists/round=0.092 K+A/round=0.232 share=19.99%
+  Jett: rounds=1801 damage/round=29.50 kills/round=0.197 assists/round=0.034 K+A/round=0.231 share=20.77%
+  Neon: rounds=1314 damage/round=27.53 kills/round=0.129 assists/round=0.058 K+A/round=0.187 share=18.42%
   Tejo: rounds=121 damage/round=25.56 kills/round=0.124 assists/round=0.058 K+A/round=0.182 share=20.25%
-  Skye: rounds=843 damage/round=24.59 kills/round=0.155 assists/round=0.051 K+A/round=0.206 share=17.15%
-  Omen: rounds=982 damage/round=23.46 kills/round=0.131 assists/round=0.051 K+A/round=0.182 share=19.43%
-  Raze: rounds=472 damage/round=22.99 kills/round=0.119 assists/round=0.095 K+A/round=0.214 share=16.13%
+  Miks: rounds=908 damage/round=25.43 kills/round=0.112 assists/round=0.032 K+A/round=0.144 share=18.16%
+  Skye: rounds=911 damage/round=24.61 kills/round=0.161 assists/round=0.053 K+A/round=0.214 share=17.16%
+  Omen: rounds=1164 damage/round=23.39 kills/round=0.130 assists/round=0.052 K+A/round=0.181 share=19.33%
+  Chamber: rounds=1187 damage/round=22.87 kills/round=0.127 assists/round=0.058 K+A/round=0.185 share=17.73%
 
-myo#mezzo | matchs=40
+myo#mezzo | matchs=170
+  meilleur damage/round: Raze | damage/round=44.35 | K+A/round=0.315
+  meilleure part des degats equipe: Harbor | share=35.17%
+  Raze: rounds=162 damage/round=44.35 kills/round=0.241 assists/round=0.074 K+A/round=0.315 share=31.24%
+  KAY/O: rounds=161 damage/round=42.16 kills/round=0.273 assists/round=0.062 K+A/round=0.335 share=32.97%
+  Killjoy: rounds=167 damage/round=41.12 kills/round=0.198 assists/round=0.084 K+A/round=0.281 share=28.29%
+  Sage: rounds=444 damage/round=39.82 kills/round=0.234 assists/round=0.032 K+A/round=0.266 share=29.59%
+  Veto: rounds=156 damage/round=38.66 kills/round=0.250 assists/round=0.071 K+A/round=0.321 share=28.69%
+  Sova: rounds=172 damage/round=38.54 kills/round=0.192 assists/round=0.076 K+A/round=0.267 share=26.87%
+  Harbor: rounds=110 damage/round=38.40 kills/round=0.282 assists/round=0.036 K+A/round=0.318 share=35.17%
+  Gekko: rounds=183 damage/round=37.81 kills/round=0.224 assists/round=0.055 K+A/round=0.279 share=28.32%
+  Vyse: rounds=105 damage/round=37.53 kills/round=0.229 assists/round=0.000 K+A/round=0.229 share=30.00%
+  Viper: rounds=162 damage/round=36.99 kills/round=0.210 assists/round=0.068 K+A/round=0.278 share=28.80%
 
-autostopom#al7qp | matchs=38
-  meilleur damage/round: KAY/O | damage/round=56.00 | K+A/round=0.348
-  meilleure part des degats equipe: KAY/O | share=40.12%
-  KAY/O: rounds=184 damage/round=56.00 kills/round=0.304 assists/round=0.043 K+A/round=0.348 share=40.12%
-  Killjoy: rounds=130 damage/round=42.65 kills/round=0.200 assists/round=0.000 K+A/round=0.200 share=30.72%
-  Neon: rounds=382 damage/round=40.12 kills/round=0.204 assists/round=0.099 K+A/round=0.304 share=26.76%
-  Chamber: rounds=414 damage/round=37.43 kills/round=0.200 assists/round=0.051 K+A/round=0.251 share=29.91%
-  Brimstone: rounds=184 damage/round=36.96 kills/round=0.217 assists/round=0.043 K+A/round=0.261 share=28.29%
-  Jett: rounds=347 damage/round=34.08 kills/round=0.210 assists/round=0.009 K+A/round=0.219 share=24.37%
-  Reyna: rounds=228 damage/round=31.07 kills/round=0.175 assists/round=0.035 K+A/round=0.211 share=18.65%
-  Phoenix: rounds=291 damage/round=30.78 kills/round=0.165 assists/round=0.062 K+A/round=0.227 share=18.47%
-  Sova: rounds=285 damage/round=30.54 kills/round=0.175 assists/round=0.000 K+A/round=0.175 share=23.06%
-  Skye: rounds=148 damage/round=30.42 kills/round=0.122 assists/round=0.095 K+A/round=0.216 share=22.50%
+autostopom#al7qp | matchs=72
+  meilleur damage/round: Cypher | damage/round=46.22 | K+A/round=0.290
+  meilleure part des degats equipe: Cypher | share=38.19%
+  Cypher: rounds=207 damage/round=46.22 kills/round=0.237 assists/round=0.053 K+A/round=0.290 share=38.19%
+  KAY/O: rounds=364 damage/round=44.13 kills/round=0.253 assists/round=0.022 K+A/round=0.275 share=29.17%
+  Chamber: rounds=622 damage/round=38.16 kills/round=0.198 assists/round=0.048 K+A/round=0.246 share=28.82%
+  Omen: rounds=595 damage/round=37.13 kills/round=0.222 assists/round=0.000 K+A/round=0.222 share=26.25%
+  Brimstone: rounds=204 damage/round=35.42 kills/round=0.206 assists/round=0.039 K+A/round=0.245 share=26.34%
+  Reyna: rounds=288 damage/round=34.87 kills/round=0.191 assists/round=0.035 K+A/round=0.226 share=21.27%
+  Clove: rounds=348 damage/round=34.35 kills/round=0.187 assists/round=0.032 K+A/round=0.218 share=23.73%
+  Neon: rounds=978 damage/round=32.48 kills/round=0.160 assists/round=0.078 K+A/round=0.237 share=22.46%
+  Sova: rounds=318 damage/round=31.46 kills/round=0.182 assists/round=0.003 K+A/round=0.186 share=23.39%
+  Jett: rounds=545 damage/round=31.06 kills/round=0.189 assists/round=0.024 K+A/round=0.213 share=22.48%
 
-Gabriel#sau6 | matchs=37
+Gabriel#sau6 | matchs=66
   meilleur damage/round: Reyna | damage/round=53.60 | K+A/round=0.322
-  meilleure part des degats equipe: Skye | share=48.31%
+  meilleure part des degats equipe: Jett | share=40.84%
   Reyna: rounds=121 damage/round=53.60 kills/round=0.264 assists/round=0.058 K+A/round=0.322 share=33.89%
-  Skye: rounds=262 damage/round=53.31 kills/round=0.313 assists/round=0.000 K+A/round=0.313 share=48.31%
-  Neon: rounds=160 damage/round=44.95 kills/round=0.250 assists/round=0.000 K+A/round=0.250 share=34.30%
-  Chamber: rounds=160 damage/round=44.90 kills/round=0.250 assists/round=0.000 K+A/round=0.250 share=40.04%
-  Raze: rounds=176 damage/round=40.86 kills/round=0.182 assists/round=0.136 K+A/round=0.318 share=26.18%
-  KAY/O: rounds=176 damage/round=40.14 kills/round=0.318 assists/round=0.000 K+A/round=0.318 share=24.71%
-  Phoenix: rounds=102 damage/round=36.94 kills/round=0.176 assists/round=0.059 K+A/round=0.235 share=25.62%
-  Clove: rounds=278 damage/round=35.82 kills/round=0.201 assists/round=0.000 K+A/round=0.201 share=23.44%
-  Sage: rounds=176 damage/round=33.86 kills/round=0.182 assists/round=0.045 K+A/round=0.227 share=25.67%
-  Jett: rounds=102 damage/round=32.53 kills/round=0.176 assists/round=0.000 K+A/round=0.176 share=25.93%
+  Jett: rounds=282 damage/round=52.94 kills/round=0.255 assists/round=0.032 K+A/round=0.287 share=40.84%
+  Neon: rounds=720 damage/round=50.83 kills/round=0.300 assists/round=0.025 K+A/round=0.325 share=36.66%
+  Cypher: rounds=171 damage/round=43.00 kills/round=0.211 assists/round=0.053 K+A/round=0.263 share=34.59%
+  Chamber: rounds=360 damage/round=42.05 kills/round=0.250 assists/round=0.000 K+A/round=0.250 share=32.50%
+  Raze: rounds=198 damage/round=40.86 kills/round=0.182 assists/round=0.136 K+A/round=0.318 share=26.18%
+  KAY/O: rounds=378 damage/round=37.05 kills/round=0.238 assists/round=0.000 K+A/round=0.238 share=22.75%
+  Sage: rounds=198 damage/round=33.86 kills/round=0.182 assists/round=0.045 K+A/round=0.227 share=25.67%
+  Clove: rounds=489 damage/round=33.74 kills/round=0.184 assists/round=0.000 K+A/round=0.184 share=22.75%
+  Astra: rounds=180 damage/round=31.15 kills/round=0.150 assists/round=0.000 K+A/round=0.150 share=28.40%
+
+THE DOMINANT ONE#ONTOP | matchs=55
+  meilleur damage/round: Waylay | damage/round=35.73 | K+A/round=0.214
+  meilleure part des degats equipe: Sage | share=25.51%
+  Waylay: rounds=103 damage/round=35.73 kills/round=0.204 assists/round=0.010 K+A/round=0.214 share=24.97%
+  Clove: rounds=128 damage/round=35.35 kills/round=0.211 assists/round=0.039 K+A/round=0.250 share=25.27%
+  Sage: rounds=209 damage/round=34.89 kills/round=0.182 assists/round=0.053 K+A/round=0.234 share=25.51%
+  Jett: rounds=268 damage/round=34.05 kills/round=0.220 assists/round=0.019 K+A/round=0.239 share=23.20%
+  Neon: rounds=108 damage/round=33.56 kills/round=0.185 assists/round=0.037 K+A/round=0.222 share=23.16%
+  Chamber: rounds=146 damage/round=30.36 kills/round=0.151 assists/round=0.075 K+A/round=0.226 share=23.51%
+  Reyna: rounds=201 damage/round=29.93 kills/round=0.174 assists/round=0.065 K+A/round=0.239 share=21.13%
 
 Hedarabe#GMK | matchs=32
   meilleur damage/round: Clove | damage/round=36.00 | K+A/round=0.253
@@ -171,33 +194,41 @@ Hedarabe#GMK | matchs=32
   Skye: rounds=253 damage/round=22.00 kills/round=0.130 assists/round=0.099 K+A/round=0.229 share=16.79%
   Breach: rounds=129 damage/round=21.28 kills/round=0.116 assists/round=0.070 K+A/round=0.186 share=16.36%
 
-Ben1ØLaden#Pog | matchs=26
+Ben1ØLaden#Pog | matchs=29
   meilleur damage/round: Phoenix | damage/round=73.43 | K+A/round=0.391
   meilleure part des degats equipe: Omen | share=52.16%
-  Phoenix: rounds=138 damage/round=73.43 kills/round=0.348 assists/round=0.043 K+A/round=0.391 share=51.95%
-  Sage: rounds=185 damage/round=53.96 kills/round=0.265 assists/round=0.038 K+A/round=0.303 share=51.15%
-  Neon: rounds=185 damage/round=53.82 kills/round=0.270 assists/round=0.043 K+A/round=0.314 share=33.95%
-  Clove: rounds=306 damage/round=52.67 kills/round=0.330 assists/round=0.088 K+A/round=0.418 share=33.44%
-  Raze: rounds=204 damage/round=50.55 kills/round=0.353 assists/round=0.000 K+A/round=0.353 share=37.62%
-  Gekko: rounds=280 damage/round=41.38 kills/round=0.150 assists/round=0.075 K+A/round=0.225 share=43.48%
-  Reyna: rounds=286 damage/round=35.36 kills/round=0.168 assists/round=0.045 K+A/round=0.213 share=24.05%
-  Chamber: rounds=138 damage/round=35.35 kills/round=0.217 assists/round=0.000 K+A/round=0.217 share=29.51%
-  Omen: rounds=112 damage/round=30.94 kills/round=0.188 assists/round=0.000 K+A/round=0.188 share=52.16%
-  Brimstone: rounds=138 damage/round=27.39 kills/round=0.174 assists/round=0.000 K+A/round=0.174 share=15.36%
+  Phoenix: rounds=161 damage/round=73.43 kills/round=0.348 assists/round=0.043 K+A/round=0.391 share=51.95%
+  Sage: rounds=209 damage/round=54.58 kills/round=0.268 assists/round=0.038 K+A/round=0.306 share=51.91%
+  Neon: rounds=209 damage/round=54.29 kills/round=0.273 assists/round=0.043 K+A/round=0.316 share=34.21%
+  Clove: rounds=353 damage/round=52.84 kills/round=0.331 assists/round=0.088 K+A/round=0.419 share=33.52%
+  Raze: rounds=228 damage/round=51.39 kills/round=0.360 assists/round=0.000 K+A/round=0.360 share=38.09%
+  Gekko: rounds=320 damage/round=41.38 kills/round=0.150 assists/round=0.075 K+A/round=0.225 share=43.48%
+  Reyna: rounds=325 damage/round=35.75 kills/round=0.169 assists/round=0.046 K+A/round=0.215 share=24.27%
+  Chamber: rounds=161 damage/round=35.35 kills/round=0.217 assists/round=0.000 K+A/round=0.217 share=29.51%
+  Omen: rounds=128 damage/round=30.94 kills/round=0.188 assists/round=0.000 K+A/round=0.188 share=52.16%
+  Brimstone: rounds=161 damage/round=27.39 kills/round=0.174 assists/round=0.000 K+A/round=0.174 share=15.36%
 
-BladeO#KCORP | matchs=18
+Tamokime#PISS | matchs=25
+  meilleur damage/round: Sage | damage/round=35.41 | K+A/round=0.225
+  meilleure part des degats equipe: Sage | share=24.97%
+  Sage: rounds=138 damage/round=35.41 kills/round=0.181 assists/round=0.043 K+A/round=0.225 share=24.97%
+  Jett: rounds=117 damage/round=23.78 kills/round=0.120 assists/round=0.017 K+A/round=0.137 share=16.44%
+
+BladeO#KCORP | matchs=20
   meilleur damage/round: Jett | damage/round=43.42 | K+A/round=0.308
   meilleure part des degats equipe: Omen | share=29.25%
-  Jett: rounds=234 damage/round=43.42 kills/round=0.192 assists/round=0.115 K+A/round=0.308 share=29.13%
-  Omen: rounds=171 damage/round=39.11 kills/round=0.158 assists/round=0.053 K+A/round=0.211 share=29.25%
-  Veto: rounds=234 damage/round=31.15 kills/round=0.154 assists/round=0.077 K+A/round=0.231 share=22.96%
-  Phoenix: rounds=234 damage/round=30.65 kills/round=0.192 assists/round=0.115 K+A/round=0.308 share=18.01%
-  Neon: rounds=234 damage/round=27.46 kills/round=0.192 assists/round=0.038 K+A/round=0.231 share=18.12%
-  Vyse: rounds=234 damage/round=22.35 kills/round=0.115 assists/round=0.077 K+A/round=0.192 share=14.40%
-  Deadlock: rounds=171 damage/round=21.05 kills/round=0.105 assists/round=0.000 K+A/round=0.105 share=17.78%
-  Sova: rounds=171 damage/round=20.53 kills/round=0.158 assists/round=0.105 K+A/round=0.263 share=14.93%
-  Raze: rounds=171 damage/round=18.21 kills/round=0.053 assists/round=0.053 K+A/round=0.105 share=19.53%
-  KAY/O: rounds=171 damage/round=0.00 kills/round=0.000 assists/round=0.000 K+A/round=0.000 share=0.00%
+  Jett: rounds=260 damage/round=43.42 kills/round=0.192 assists/round=0.115 K+A/round=0.308 share=29.13%
+  Omen: rounds=190 damage/round=39.11 kills/round=0.158 assists/round=0.053 K+A/round=0.211 share=29.25%
+  Veto: rounds=260 damage/round=31.15 kills/round=0.154 assists/round=0.077 K+A/round=0.231 share=22.96%
+  Phoenix: rounds=260 damage/round=30.65 kills/round=0.192 assists/round=0.115 K+A/round=0.308 share=18.01%
+  Neon: rounds=260 damage/round=27.46 kills/round=0.192 assists/round=0.038 K+A/round=0.231 share=18.12%
+  Vyse: rounds=260 damage/round=22.35 kills/round=0.115 assists/round=0.077 K+A/round=0.192 share=14.40%
+  Deadlock: rounds=190 damage/round=21.05 kills/round=0.105 assists/round=0.000 K+A/round=0.105 share=17.78%
+  Sova: rounds=190 damage/round=20.53 kills/round=0.158 assists/round=0.105 K+A/round=0.263 share=14.93%
+  Raze: rounds=190 damage/round=18.21 kills/round=0.053 assists/round=0.053 K+A/round=0.105 share=19.53%
+  KAY/O: rounds=190 damage/round=0.00 kills/round=0.000 assists/round=0.000 K+A/round=0.000 share=0.00%
+
+Ghibleee#1312 | matchs=16
 
 SEIICHI#L0V3U | matchs=13
   meilleur damage/round: Chamber | damage/round=44.01 | K+A/round=0.284
@@ -208,8 +239,145 @@ SEIICHI#L0V3U | matchs=13
   Neon: rounds=121 damage/round=28.38 kills/round=0.157 assists/round=0.058 K+A/round=0.215 share=19.35%
   Reyna: rounds=119 damage/round=28.04 kills/round=0.126 assists/round=0.059 K+A/round=0.185 share=19.25%
 
+Jesus Christ#1707 | matchs=11
+
+BabyRelaxo#wurst | matchs=10
+  meilleur damage/round: Skye | damage/round=26.10 | K+A/round=0.300
+  meilleure part des degats equipe: Skye | share=15.59%
+  Skye: rounds=200 damage/round=26.10 kills/round=0.150 assists/round=0.150 K+A/round=0.300 share=15.59%
+  Tejo: rounds=200 damage/round=17.35 kills/round=0.100 assists/round=0.000 K+A/round=0.100 share=13.37%
+  Raze: rounds=200 damage/round=15.05 kills/round=0.100 assists/round=0.000 K+A/round=0.100 share=9.02%
+  Omen: rounds=200 damage/round=2.00 kills/round=0.000 assists/round=0.050 K+A/round=0.050 share=1.30%
+  Deadlock: rounds=200 damage/round=0.25 kills/round=0.000 assists/round=0.000 K+A/round=0.000 share=0.16%
+
+BeMyDaddy#4297 | matchs=10
+  meilleur damage/round: KAY/O | damage/round=41.67 | K+A/round=0.286
+  meilleure part des degats equipe: KAY/O | share=32.11%
+  KAY/O: rounds=210 damage/round=41.67 kills/round=0.286 assists/round=0.000 K+A/round=0.286 share=32.11%
+  Omen: rounds=210 damage/round=25.14 kills/round=0.143 assists/round=0.000 K+A/round=0.143 share=21.53%
+  Clove: rounds=210 damage/round=21.81 kills/round=0.048 assists/round=0.048 K+A/round=0.095 share=17.63%
+  Raze: rounds=210 damage/round=19.14 kills/round=0.048 assists/round=0.000 K+A/round=0.048 share=13.64%
+  Cypher: rounds=210 damage/round=12.86 kills/round=0.095 assists/round=0.000 K+A/round=0.095 share=14.51%
+
+Chino Moreno#Pony | matchs=10
+  meilleur damage/round: Raze | damage/round=52.25 | K+A/round=0.350
+  meilleure part des degats equipe: Raze | share=31.32%
+  Raze: rounds=200 damage/round=52.25 kills/round=0.200 assists/round=0.150 K+A/round=0.350 share=31.32%
+  Omen: rounds=200 damage/round=41.10 kills/round=0.200 assists/round=0.050 K+A/round=0.250 share=26.74%
+  Deadlock: rounds=200 damage/round=36.75 kills/round=0.150 assists/round=0.150 K+A/round=0.300 share=22.98%
+  Skye: rounds=200 damage/round=25.25 kills/round=0.100 assists/round=0.100 K+A/round=0.200 share=15.08%
+  Tejo: rounds=200 damage/round=20.40 kills/round=0.150 assists/round=0.100 K+A/round=0.250 share=15.72%
+
+Gold Demon#7845 | matchs=10
+  meilleur damage/round: Deadlock | damage/round=31.05 | K+A/round=0.250
+  meilleure part des degats equipe: Deadlock | share=19.41%
+  Deadlock: rounds=200 damage/round=31.05 kills/round=0.200 assists/round=0.050 K+A/round=0.250 share=19.41%
+  Raze: rounds=200 damage/round=25.00 kills/round=0.200 assists/round=0.000 K+A/round=0.200 share=14.99%
+  Omen: rounds=200 damage/round=25.00 kills/round=0.150 assists/round=0.000 K+A/round=0.150 share=16.27%
+  Skye: rounds=200 damage/round=20.25 kills/round=0.050 assists/round=0.100 K+A/round=0.150 share=12.10%
+  Tejo: rounds=200 damage/round=10.35 kills/round=0.100 assists/round=0.050 K+A/round=0.150 share=7.98%
+
+Gottlos#1111 | matchs=10
+  meilleur damage/round: Omen | damage/round=59.20 | K+A/round=0.400
+  meilleure part des degats equipe: Tejo | share=43.66%
+  Omen: rounds=200 damage/round=59.20 kills/round=0.350 assists/round=0.050 K+A/round=0.400 share=38.52%
+  Tejo: rounds=200 damage/round=56.65 kills/round=0.350 assists/round=0.150 K+A/round=0.500 share=43.66%
+  Skye: rounds=200 damage/round=49.75 kills/round=0.350 assists/round=0.000 K+A/round=0.350 share=29.72%
+  Deadlock: rounds=200 damage/round=40.85 kills/round=0.250 assists/round=0.100 K+A/round=0.350 share=25.54%
+  Raze: rounds=200 damage/round=31.60 kills/round=0.150 assists/round=0.050 K+A/round=0.200 share=18.94%
+
+Haybabam#EUW | matchs=10
+  meilleur damage/round: Omen | damage/round=23.14 | K+A/round=0.286
+  meilleure part des degats equipe: Omen | share=19.82%
+  Omen: rounds=210 damage/round=23.14 kills/round=0.143 assists/round=0.143 K+A/round=0.286 share=19.82%
+  Clove: rounds=210 damage/round=22.10 kills/round=0.048 assists/round=0.143 K+A/round=0.190 share=17.86%
+  KAY/O: rounds=210 damage/round=20.67 kills/round=0.095 assists/round=0.095 K+A/round=0.190 share=15.93%
+  Raze: rounds=210 damage/round=16.86 kills/round=0.143 assists/round=0.095 K+A/round=0.238 share=12.01%
+  Cypher: rounds=210 damage/round=12.29 kills/round=0.048 assists/round=0.190 K+A/round=0.238 share=13.86%
+
+HodeoFachkraft#8697 | matchs=10
+  meilleur damage/round: Deadlock | damage/round=51.05 | K+A/round=0.300
+  meilleure part des degats equipe: Deadlock | share=31.92%
+  Deadlock: rounds=200 damage/round=51.05 kills/round=0.250 assists/round=0.050 K+A/round=0.300 share=31.92%
+  Skye: rounds=200 damage/round=46.05 kills/round=0.200 assists/round=0.050 K+A/round=0.250 share=27.51%
+  Raze: rounds=200 damage/round=42.90 kills/round=0.250 assists/round=0.050 K+A/round=0.300 share=25.72%
+  Omen: rounds=200 damage/round=26.40 kills/round=0.100 assists/round=0.100 K+A/round=0.200 share=17.18%
+  Tejo: rounds=200 damage/round=25.00 kills/round=0.150 assists/round=0.150 K+A/round=0.300 share=19.27%
+
 Knut#crepe | matchs=10
   meilleur damage/round: Skye | damage/round=29.12 | K+A/round=0.288
   meilleure part des degats equipe: Skye | share=21.90%
   Skye: rounds=111 damage/round=29.12 kills/round=0.162 assists/round=0.126 K+A/round=0.288 share=21.90%
   Jett: rounds=214 damage/round=21.06 kills/round=0.107 assists/round=0.047 K+A/round=0.154 share=14.46%
+
+LBC Blue#LBC | matchs=10
+  meilleur damage/round: Omen | damage/round=37.35 | K+A/round=0.235
+  meilleure part des degats equipe: Omen | share=29.43%
+  Omen: rounds=170 damage/round=37.35 kills/round=0.118 assists/round=0.118 K+A/round=0.235 share=29.43%
+  Tejo: rounds=170 damage/round=25.18 kills/round=0.176 assists/round=0.000 K+A/round=0.176 share=19.63%
+  Killjoy: rounds=170 damage/round=25.00 kills/round=0.118 assists/round=0.000 K+A/round=0.118 share=24.99%
+  Raze: rounds=170 damage/round=20.06 kills/round=0.059 assists/round=0.059 K+A/round=0.118 share=14.87%
+  Skye: rounds=170 damage/round=15.29 kills/round=0.059 assists/round=0.000 K+A/round=0.059 share=11.87%
+
+LBC Icarus#Jura1 | matchs=10
+  meilleur damage/round: Raze | damage/round=37.71 | K+A/round=0.294
+  meilleure part des degats equipe: Raze | share=27.95%
+  Raze: rounds=170 damage/round=37.71 kills/round=0.235 assists/round=0.059 K+A/round=0.294 share=27.95%
+  Skye: rounds=170 damage/round=34.18 kills/round=0.176 assists/round=0.118 K+A/round=0.294 share=26.53%
+  Killjoy: rounds=170 damage/round=23.35 kills/round=0.118 assists/round=0.000 K+A/round=0.118 share=23.34%
+  Omen: rounds=170 damage/round=17.06 kills/round=0.059 assists/round=0.118 K+A/round=0.176 share=13.44%
+  Tejo: rounds=170 damage/round=15.00 kills/round=0.059 assists/round=0.118 K+A/round=0.176 share=11.70%
+
+LBC Shadow#0606 | matchs=10
+  meilleur damage/round: Tejo | damage/round=16.82 | K+A/round=0.118
+  meilleure part des degats equipe: Tejo | share=13.12%
+  Tejo: rounds=170 damage/round=16.82 kills/round=0.059 assists/round=0.059 K+A/round=0.118 share=13.12%
+  Raze: rounds=170 damage/round=14.53 kills/round=0.059 assists/round=0.059 K+A/round=0.118 share=10.77%
+  Omen: rounds=170 damage/round=5.41 kills/round=0.000 assists/round=0.118 K+A/round=0.118 share=4.26%
+  Skye: rounds=170 damage/round=3.71 kills/round=0.000 assists/round=0.118 K+A/round=0.118 share=2.88%
+  Killjoy: rounds=170 damage/round=0.00 kills/round=0.000 assists/round=0.000 K+A/round=0.000 share=0.00%
+
+Pvnda#EUW | matchs=10
+  meilleur damage/round: Raze | damage/round=26.00 | K+A/round=0.190
+  meilleure part des degats equipe: Cypher | share=23.80%
+  Raze: rounds=210 damage/round=26.00 kills/round=0.095 assists/round=0.095 K+A/round=0.190 share=18.53%
+  Cypher: rounds=210 damage/round=21.10 kills/round=0.143 assists/round=0.048 K+A/round=0.190 share=23.80%
+  Clove: rounds=210 damage/round=16.71 kills/round=0.143 assists/round=0.095 K+A/round=0.238 share=13.51%
+  KAY/O: rounds=210 damage/round=16.38 kills/round=0.095 assists/round=0.095 K+A/round=0.190 share=12.62%
+  Omen: rounds=210 damage/round=13.29 kills/round=0.048 assists/round=0.048 K+A/round=0.095 share=11.38%
+
+SaviorHawk#EUW | matchs=10
+  meilleur damage/round: KAY/O | damage/round=35.33 | K+A/round=0.190
+  meilleure part des degats equipe: Cypher | share=27.30%
+  KAY/O: rounds=210 damage/round=35.33 kills/round=0.190 assists/round=0.000 K+A/round=0.190 share=27.23%
+  Raze: rounds=210 damage/round=34.81 kills/round=0.143 assists/round=0.048 K+A/round=0.190 share=24.80%
+  Omen: rounds=210 damage/round=29.95 kills/round=0.190 assists/round=0.000 K+A/round=0.190 share=25.65%
+  Cypher: rounds=210 damage/round=24.19 kills/round=0.095 assists/round=0.048 K+A/round=0.143 share=27.30%
+  Clove: rounds=210 damage/round=16.67 kills/round=0.095 assists/round=0.143 K+A/round=0.238 share=13.47%
+
+SiruX#2407 | matchs=10
+  meilleur damage/round: Clove | damage/round=46.43 | K+A/round=0.333
+  meilleure part des degats equipe: Clove | share=37.53%
+  Clove: rounds=210 damage/round=46.43 kills/round=0.333 assists/round=0.000 K+A/round=0.333 share=37.53%
+  Raze: rounds=210 damage/round=43.52 kills/round=0.190 assists/round=0.095 K+A/round=0.286 share=31.01%
+  Omen: rounds=210 damage/round=25.24 kills/round=0.143 assists/round=0.000 K+A/round=0.143 share=21.62%
+  Cypher: rounds=210 damage/round=18.19 kills/round=0.095 assists/round=0.000 K+A/round=0.095 share=20.53%
+  KAY/O: rounds=210 damage/round=15.71 kills/round=0.000 assists/round=0.143 K+A/round=0.143 share=12.11%
+
+t0ni#7600x | matchs=10
+  meilleur damage/round: Skye | damage/round=70.24 | K+A/round=0.412
+  meilleure part des degats equipe: Skye | share=54.52%
+  Skye: rounds=170 damage/round=70.24 kills/round=0.412 assists/round=0.000 K+A/round=0.412 share=54.52%
+  Raze: rounds=170 damage/round=55.53 kills/round=0.235 assists/round=0.059 K+A/round=0.294 share=41.17%
+  Tejo: rounds=170 damage/round=46.41 kills/round=0.294 assists/round=0.059 K+A/round=0.353 share=36.19%
+  Killjoy: rounds=170 damage/round=41.65 kills/round=0.176 assists/round=0.000 K+A/round=0.176 share=41.62%
+  Omen: rounds=170 damage/round=40.65 kills/round=0.235 assists/round=0.000 K+A/round=0.235 share=32.02%
+
+xelanix#tip | matchs=10
+  meilleur damage/round: Omen | damage/round=26.47 | K+A/round=0.294
+  meilleure part des degats equipe: Omen | share=20.85%
+  Omen: rounds=170 damage/round=26.47 kills/round=0.235 assists/round=0.059 K+A/round=0.294 share=20.85%
+  Tejo: rounds=170 damage/round=24.82 kills/round=0.059 assists/round=0.118 K+A/round=0.176 share=19.36%
+  Killjoy: rounds=170 damage/round=10.06 kills/round=0.000 assists/round=0.059 K+A/round=0.059 share=10.05%
+  Raze: rounds=170 damage/round=7.06 kills/round=0.059 assists/round=0.000 K+A/round=0.059 share=5.23%
+  Skye: rounds=170 damage/round=5.41 kills/round=0.000 assists/round=0.000 K+A/round=0.000 share=4.20%

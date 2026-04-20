@@ -1,0 +1,472 @@
+{
+  "match_count": 196,
+  "min_matches": 10,
+  "players": [
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 141,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 145,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 13,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "BladeO#KCORP",
+      "match_count": 20,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 71,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 149,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 101,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 145,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Lox#728",
+      "match_count": 124,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 144,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "RougailSaucisse#ABG",
+      "match_count": 55,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 99,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 37,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 141,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    }
+  ],
+  "top_outgoing": [
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 141,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 145,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 13,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "BladeO#KCORP",
+      "match_count": 20,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 71,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 149,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 101,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 145,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Lox#728",
+      "match_count": 124,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 144,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "RougailSaucisse#ABG",
+      "match_count": 55,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 99,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 37,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 141,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    }
+  ],
+  "top_incoming": [
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 141,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 145,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 13,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "BladeO#KCORP",
+      "match_count": 20,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 71,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 149,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 101,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 145,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Lox#728",
+      "match_count": 124,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 144,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "RougailSaucisse#ABG",
+      "match_count": 55,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 99,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 37,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    },
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 141,
+      "friendly_fire_incoming_total": 0.0,
+      "friendly_fire_outgoing_total": 0.0,
+      "friendly_fire_incoming_per_match": 0.0,
+      "friendly_fire_outgoing_per_match": 0.0,
+      "net_friendly_fire": 0.0,
+      "afk_rounds_total": 0.0,
+      "spawn_rounds_total": 0.0
+    }
+  ]
+}

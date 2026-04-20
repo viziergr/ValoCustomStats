@@ -1,0 +1,23 @@
+Joueurs analyses: 14
+
+Clusters des zones de tir
+
+Precision tete | Cluster 0 (6 joueurs)
+  Profils qui convertissent une part elevee de leurs impacts en headshots, avec peu de tirs bas.
+  head=27.62% body=68.15% leg=4.23% matchs=67.7 impacts=3568.2
+  joueurs: demooo#0000, Lox#728, Gabriel#sau6, autostopom#al7qp, BladeO#KCORP, Ben1ØLaden#Pog
+
+Profil jambes | Cluster 1 (2 joueurs)
+  Profils qui touchent plus souvent bas que la moyenne, avec une precision verticale moins propre.
+  head=12.62% body=71.76% leg=15.62% matchs=145.0 impacts=6487.0
+  joueurs: Ang3lFall#003, Lagia#0102
+
+Centre de masse | Cluster 2 (4 joueurs)
+  Profils tres centres sur le bodyshot, souvent plus stables mais moins explosifs sur la tete.
+  head=13.09% body=76.39% leg=10.52% matchs=123.2 impacts=6098.0
+  joueurs: Hallux goûtu#MIAM, Natew#EUW, Kaisen#9999, Xern0#EUW
+
+Profil equilibre | Cluster 3 (2 joueurs)
+  Profils intermediaires, sans specialisation extreme entre tete, corps et jambes.
+  head=15.49% body=72.50% leg=12.00% matchs=98.0 impacts=5329.0
+  joueurs: 3ceraptor#EUW, RougailSaucisse#ABG

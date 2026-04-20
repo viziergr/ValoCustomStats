@@ -1,8 +1,42 @@
 Dons / receptions probables d'armes
 Seuil de confiance: 0.6
-Evenements probables: 6
+Evenements probables: 40
 
 Joueurs
+
+Honimír Hotový#COJE | recoit_probable=6 | donne_probable=0 | score_moyen_quand_recoit=149.8 | kills_moyennes_quand_recoit=0.50
+  armes recues probables: Phantom x4, Vandal x2
+
+911 Rizs prof#1111 | recoit_probable=5 | donne_probable=0 | score_moyen_quand_recoit=443.0 | kills_moyennes_quand_recoit=1.40
+  armes recues probables: Vandal x3, Phantom x1, Operator x1
+
+Kaisen#9999 | recoit_probable=5 | donne_probable=0 | score_moyen_quand_recoit=91.4 | kills_moyennes_quand_recoit=0.20
+  armes recues probables: Vandal x4, Phantom x1
+
+autostopom#al7qp | recoit_probable=5 | donne_probable=0 | score_moyen_quand_recoit=176.0 | kills_moyennes_quand_recoit=0.60
+  armes recues probables: Vandal x5
+
+Crisss#DAMNN | recoit_probable=3 | donne_probable=0 | score_moyen_quand_recoit=330.0 | kills_moyennes_quand_recoit=1.00
+  armes recues probables: Vandal x2, Operator x1
+
+TheChuperman#XDDD | recoit_probable=2 | donne_probable=7 | score_moyen_quand_recoit=120.0 | kills_moyennes_quand_recoit=0.50
+  armes recues probables: Operator x2
+  armes donnees probables: Vandal x5, Phantom x1, Operator x1
+
+YUJIN#M8WIN | recoit_probable=2 | donne_probable=3 | score_moyen_quand_recoit=170.0 | kills_moyennes_quand_recoit=0.50
+  armes recues probables: Vandal x2
+  armes donnees probables: Operator x2, Vandal x1
+
+Koskogo#IDK | recoit_probable=2 | donne_probable=0 | score_moyen_quand_recoit=420.0 | kills_moyennes_quand_recoit=1.50
+  armes recues probables: Vandal x1, Phantom x1
+
+demooo#0000 | recoit_probable=1 | donne_probable=3 | score_moyen_quand_recoit=887.0 | kills_moyennes_quand_recoit=3.00
+  armes recues probables: Operator x1
+  armes donnees probables: Vandal x2, Phantom x1
+
+SEIICHI#L0V3U | recoit_probable=1 | donne_probable=2 | score_moyen_quand_recoit=25.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Vandal x1
+  armes donnees probables: Operator x1, Vandal x1
 
 Cosmaudd#1812 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
   armes recues probables: Vandal x1
@@ -13,20 +47,26 @@ Crac#teo | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=315.0
 Lagia#0102 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=39.0 | kills_moyennes_quand_recoit=0.00
   armes recues probables: Phantom x1
 
+Loser#efn | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=139.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Vandal x1
+
 Lox#728 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
   armes recues probables: Vandal x1
 
 Natew#EUW | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=77.0 | kills_moyennes_quand_recoit=0.00
   armes recues probables: Vandal x1
 
+barns200#7462 | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes recues probables: Vandal x1
+
 vitej2#czsk | recoit_probable=1 | donne_probable=0 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
   armes recues probables: Phantom x1
 
+RDX Mrkev#1219 | recoit_probable=0 | donne_probable=21 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
+  armes donnees probables: Vandal x14, Phantom x6, Operator x1
+
 Ben1ØLaden#Pog | recoit_probable=0 | donne_probable=2 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
   armes donnees probables: Vandal x2
-
-demooo#0000 | recoit_probable=0 | donne_probable=2 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
-  armes donnees probables: Vandal x1, Phantom x1
 
 YoLooo13400#play | recoit_probable=0 | donne_probable=1 | score_moyen_quand_recoit=0.0 | kills_moyennes_quand_recoit=0.00
   armes donnees probables: Vandal x1
@@ -36,8 +76,42 @@ teooooo170#1876 | recoit_probable=0 | donne_probable=1 | score_moyen_quand_recoi
 
 Exemples d'evenements
 
+match=2dd1fd6c-8a6b-411b-85d9-0d2c626429fc round=5 team=Blue | SEIICHI#L0V3U -> demooo#0000 | arme=Operator | confiance=0.90
+match=2dd1fd6c-8a6b-411b-85d9-0d2c626429fc round=5 team=Blue | SEIICHI#L0V3U -> barns200#7462 | arme=Vandal | confiance=0.90
 match=4d064e57-0e8e-48ec-ac3b-98be7682da44 round=3 team=Red | YoLooo13400#play -> Cosmaudd#1812 | arme=Vandal | confiance=0.75
+match=54ccff17-fcd3-449d-a9a9-35a94b770b59 round=18 team=Blue | demooo#0000 -> SEIICHI#L0V3U | arme=Vandal | confiance=0.75
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=6 team=Blue | TheChuperman#XDDD -> Koskogo#IDK | arme=Vandal | confiance=0.85
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=6 team=Blue | TheChuperman#XDDD -> Crisss#DAMNN | arme=Vandal | confiance=0.85
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=6 team=Blue | TheChuperman#XDDD -> YUJIN#M8WIN | arme=Vandal | confiance=0.85
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=9 team=Blue | TheChuperman#XDDD -> Koskogo#IDK | arme=Phantom | confiance=0.90
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=9 team=Blue | TheChuperman#XDDD -> Loser#efn | arme=Vandal | confiance=1.00
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=9 team=Blue | TheChuperman#XDDD -> YUJIN#M8WIN | arme=Vandal | confiance=0.90
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=12 team=Blue | TheChuperman#XDDD -> Crisss#DAMNN | arme=Operator | confiance=0.95
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=16 team=Blue | YUJIN#M8WIN -> TheChuperman#XDDD | arme=Operator | confiance=0.92
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=18 team=Blue | YUJIN#M8WIN -> TheChuperman#XDDD | arme=Operator | confiance=0.82
+match=746e4177-3bb4-4054-b4e0-93743843f84e round=18 team=Blue | YUJIN#M8WIN -> Crisss#DAMNN | arme=Vandal | confiance=0.82
 match=9d2d3746-55e1-49a8-96f4-73f20476ade7 round=23 team=Blue | demooo#0000 -> Lox#728 | arme=Vandal | confiance=0.95
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=3 team=Red | RDX Mrkev#1219 -> Honimír Hotový#COJE | arme=Vandal | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=4 team=Red | RDX Mrkev#1219 -> Kaisen#9999 | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=4 team=Red | RDX Mrkev#1219 -> autostopom#al7qp | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=5 team=Red | RDX Mrkev#1219 -> Kaisen#9999 | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=5 team=Red | RDX Mrkev#1219 -> 911 Rizs prof#1111 | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=5 team=Red | RDX Mrkev#1219 -> Honimír Hotový#COJE | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=6 team=Red | RDX Mrkev#1219 -> Kaisen#9999 | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=6 team=Red | RDX Mrkev#1219 -> 911 Rizs prof#1111 | arme=Phantom | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=6 team=Red | RDX Mrkev#1219 -> autostopom#al7qp | arme=Vandal | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=6 team=Red | RDX Mrkev#1219 -> Honimír Hotový#COJE | arme=Phantom | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=7 team=Red | RDX Mrkev#1219 -> Kaisen#9999 | arme=Vandal | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=7 team=Red | RDX Mrkev#1219 -> 911 Rizs prof#1111 | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=7 team=Red | RDX Mrkev#1219 -> autostopom#al7qp | arme=Vandal | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=7 team=Red | RDX Mrkev#1219 -> Honimír Hotový#COJE | arme=Phantom | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=8 team=Red | RDX Mrkev#1219 -> Kaisen#9999 | arme=Phantom | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=8 team=Red | RDX Mrkev#1219 -> 911 Rizs prof#1111 | arme=Vandal | confiance=1.00
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=8 team=Red | RDX Mrkev#1219 -> autostopom#al7qp | arme=Vandal | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=8 team=Red | RDX Mrkev#1219 -> Honimír Hotový#COJE | arme=Phantom | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=9 team=Red | RDX Mrkev#1219 -> autostopom#al7qp | arme=Vandal | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=9 team=Red | RDX Mrkev#1219 -> Honimír Hotový#COJE | arme=Phantom | confiance=0.90
+match=c1a3572a-487c-4b04-87e5-6aff9b37166a round=10 team=Red | RDX Mrkev#1219 -> 911 Rizs prof#1111 | arme=Operator | confiance=1.00
 match=c83e690e-f3e3-42be-a693-c5437dc81504 round=10 team=Red | teooooo170#1876 -> vitej2#czsk | arme=Phantom | confiance=0.90
 match=cd053683-f0d5-4dc1-8fb0-85d38b67fd7d round=20 team=Red | demooo#0000 -> Lagia#0102 | arme=Phantom | confiance=0.85
 match=de2435a1-e636-4288-b48c-687e1b7e6da9 round=23 team=Red | Ben1ØLaden#Pog -> Natew#EUW | arme=Vandal | confiance=0.90

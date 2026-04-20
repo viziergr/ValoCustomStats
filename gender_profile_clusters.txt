@@ -1,0 +1,33 @@
+Joueurs clusterises: 24
+
+Plus a l'aise contre Masculin | Cluster 0 (1 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Masculin que contre Inconnu.
+  Meilleur genre: Masculin (50.00%) | Plus difficile: Inconnu (0.00%)
+  Joueurs: Ben1ØLaden#Pog
+    Féminin: win_rate=25.00% score=5764.5
+    Inconnu: win_rate=0.00% score=6528.0
+    Masculin: win_rate=50.00% score=5900.5
+
+Plus a l'aise contre Féminin | Cluster 1 (12 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Féminin que contre Inconnu.
+  Meilleur genre: Féminin (57.43%) | Plus difficile: Inconnu (43.01%)
+  Joueurs: Lox#728, Hallux goûtu#MIAM, Lagia#0102, Ang3lFall#003, 3ceraptor#EUW, Xern0#EUW, Hedarabe#GMK, autostopom#al7qp, SEIICHI#L0V3U, Knut#crepe, Gabriel#sau6, barns200#7462
+    Féminin: win_rate=57.43% score=4021.1
+    Inconnu: win_rate=43.01% score=2517.1
+    Masculin: win_rate=55.83% score=3799.9
+
+Plus a l'aise contre Féminin | Cluster 2 (3 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Féminin que contre Inconnu.
+  Meilleur genre: Féminin (56.88%) | Plus difficile: Inconnu (26.67%)
+  Joueurs: demooo#0000, Kaisen#9999, Natew#EUW
+    Féminin: win_rate=56.88% score=4944.4
+    Inconnu: win_rate=26.67% score=5296.3
+    Masculin: win_rate=50.93% score=4737.6
+
+Plus a l'aise contre Inconnu | Cluster 3 (8 joueurs)
+  Ce groupe performe mieux contre les compositions a dominante Inconnu que contre Masculin.
+  Meilleur genre: Inconnu (55.95%) | Plus difficile: Masculin (31.72%)
+  Joueurs: myo#mezzo, THE DOMINANT ONE#ONTOP, Tamokime#PISS, Ghibleee#1312, Jesus Christ#1707, ZERO SUIT Samus#naked, caca prime#prout, kurczakboy#simp
+    Féminin: win_rate=47.39% score=1625.3
+    Inconnu: win_rate=55.95% score=1816.7
+    Masculin: win_rate=31.72% score=1446.1

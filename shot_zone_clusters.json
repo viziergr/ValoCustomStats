@@ -1,0 +1,255 @@
+{
+  "player_count": 14,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "label": "Precision tete",
+      "description": "Profils qui convertissent une part elevee de leurs impacts en headshots, avec peu de tirs bas.",
+      "size": 6,
+      "avg_head_rate": 0.2761858755843592,
+      "avg_body_rate": 0.6814777147713182,
+      "avg_leg_rate": 0.042336409644322594,
+      "avg_match_count": 67.66666666666667,
+      "avg_total_shots": 3568.1666666666665,
+      "players": [
+        "demooo#0000",
+        "Lox#728",
+        "Gabriel#sau6",
+        "autostopom#al7qp",
+        "BladeO#KCORP",
+        "Ben1ØLaden#Pog"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "label": "Profil jambes",
+      "description": "Profils qui touchent plus souvent bas que la moyenne, avec une precision verticale moins propre.",
+      "size": 2,
+      "avg_head_rate": 0.12615832534134358,
+      "avg_body_rate": 0.7176032716867058,
+      "avg_leg_rate": 0.15623840297195063,
+      "avg_match_count": 145.0,
+      "avg_total_shots": 6487.0,
+      "players": [
+        "Ang3lFall#003",
+        "Lagia#0102"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "label": "Centre de masse",
+      "description": "Profils tres centres sur le bodyshot, souvent plus stables mais moins explosifs sur la tete.",
+      "size": 4,
+      "avg_head_rate": 0.13085378625374935,
+      "avg_body_rate": 0.7639360876154088,
+      "avg_leg_rate": 0.10521012613084187,
+      "avg_match_count": 123.25,
+      "avg_total_shots": 6098.0,
+      "players": [
+        "Hallux goûtu#MIAM",
+        "Natew#EUW",
+        "Kaisen#9999",
+        "Xern0#EUW"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "label": "Profil equilibre",
+      "description": "Profils intermediaires, sans specialisation extreme entre tete, corps et jambes.",
+      "size": 2,
+      "avg_head_rate": 0.15491973976225945,
+      "avg_body_rate": 0.7250378119964734,
+      "avg_leg_rate": 0.12004244824126714,
+      "avg_match_count": 98.0,
+      "avg_total_shots": 5329.0,
+      "players": [
+        "3ceraptor#EUW",
+        "RougailSaucisse#ABG"
+      ]
+    }
+  ],
+  "players": [
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 149,
+      "head_rate": 0.10141347605324551,
+      "body_rate": 0.7750789076437491,
+      "leg_rate": 0.12350761630300536,
+      "headshots": 739,
+      "bodyshots": 5648,
+      "legshots": 900,
+      "total_shots": 7287,
+      "cluster_id": 2,
+      "cluster_label": "Centre de masse"
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 145,
+      "head_rate": 0.1239425536100728,
+      "body_rate": 0.7137517214243557,
+      "leg_rate": 0.16230572496557152,
+      "headshots": 630,
+      "bodyshots": 3628,
+      "legshots": 825,
+      "total_shots": 5083,
+      "cluster_id": 1,
+      "cluster_label": "Profil jambes"
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 145,
+      "head_rate": 0.12837409707261438,
+      "body_rate": 0.7214548219490559,
+      "leg_rate": 0.15017108097832974,
+      "headshots": 1013,
+      "bodyshots": 5693,
+      "legshots": 1185,
+      "total_shots": 7891,
+      "cluster_id": 1,
+      "cluster_label": "Profil jambes"
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 144,
+      "head_rate": 0.15950920245398773,
+      "body_rate": 0.7596319018404908,
+      "leg_rate": 0.08085889570552147,
+      "headshots": 1300,
+      "bodyshots": 6191,
+      "legshots": 659,
+      "total_shots": 8150,
+      "cluster_id": 2,
+      "cluster_label": "Centre de masse"
+    },
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 141,
+      "head_rate": 0.1472972972972973,
+      "body_rate": 0.7172297297297298,
+      "leg_rate": 0.13547297297297298,
+      "headshots": 1308,
+      "bodyshots": 6369,
+      "legshots": 1203,
+      "total_shots": 8880,
+      "cluster_id": 3,
+      "cluster_label": "Profil equilibre"
+    },
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 141,
+      "head_rate": 0.20580678314491263,
+      "body_rate": 0.7412641315519013,
+      "leg_rate": 0.052929085303186026,
+      "headshots": 1602,
+      "bodyshots": 5770,
+      "legshots": 412,
+      "total_shots": 7784,
+      "cluster_id": 0,
+      "cluster_label": "Precision tete"
+    },
+    {
+      "riot_id": "Lox#728",
+      "match_count": 124,
+      "head_rate": 0.26179729175215427,
+      "body_rate": 0.6915606620161401,
+      "leg_rate": 0.04664204623170565,
+      "headshots": 1914,
+      "bodyshots": 5056,
+      "legshots": 341,
+      "total_shots": 7311,
+      "cluster_id": 0,
+      "cluster_label": "Precision tete"
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 101,
+      "head_rate": 0.1281207664021676,
+      "body_rate": 0.7573059802593382,
+      "leg_rate": 0.11457325333849429,
+      "headshots": 662,
+      "bodyshots": 3913,
+      "legshots": 592,
+      "total_shots": 5167,
+      "cluster_id": 2,
+      "cluster_label": "Centre de masse"
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 99,
+      "head_rate": 0.13437170010559663,
+      "body_rate": 0.763727560718057,
+      "leg_rate": 0.10190073917634636,
+      "headshots": 509,
+      "bodyshots": 2893,
+      "legshots": 386,
+      "total_shots": 3788,
+      "cluster_id": 2,
+      "cluster_label": "Centre de masse"
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 71,
+      "head_rate": 0.3562322946175637,
+      "body_rate": 0.5825070821529745,
+      "leg_rate": 0.061260623229461755,
+      "headshots": 1006,
+      "bodyshots": 1645,
+      "legshots": 173,
+      "total_shots": 2824,
+      "cluster_id": 0,
+      "cluster_label": "Precision tete"
+    },
+    {
+      "riot_id": "RougailSaucisse#ABG",
+      "match_count": 55,
+      "head_rate": 0.1625421822272216,
+      "body_rate": 0.7328458942632171,
+      "leg_rate": 0.1046119235095613,
+      "headshots": 289,
+      "bodyshots": 1303,
+      "legshots": 186,
+      "total_shots": 1778,
+      "cluster_id": 3,
+      "cluster_label": "Profil equilibre"
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 37,
+      "head_rate": 0.25961538461538464,
+      "body_rate": 0.7055288461538461,
+      "leg_rate": 0.03485576923076923,
+      "headshots": 432,
+      "bodyshots": 1174,
+      "legshots": 58,
+      "total_shots": 1664,
+      "cluster_id": 0,
+      "cluster_label": "Precision tete"
+    },
+    {
+      "riot_id": "BladeO#KCORP",
+      "match_count": 20,
+      "head_rate": 0.30434782608695654,
+      "body_rate": 0.6847826086956522,
+      "leg_rate": 0.010869565217391304,
+      "headshots": 280,
+      "bodyshots": 630,
+      "legshots": 10,
+      "total_shots": 920,
+      "cluster_id": 0,
+      "cluster_label": "Precision tete"
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 13,
+      "head_rate": 0.2693156732891832,
+      "body_rate": 0.6832229580573952,
+      "leg_rate": 0.04746136865342163,
+      "headshots": 244,
+      "bodyshots": 619,
+      "legshots": 43,
+      "total_shots": 906,
+      "cluster_id": 0,
+      "cluster_label": "Precision tete"
+    }
+  ]
+}

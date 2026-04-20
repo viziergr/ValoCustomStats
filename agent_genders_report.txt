@@ -2,76 +2,120 @@ Analyse des performances contre le genre lore des agents ennemis
 
 Global - genre dominant ennemi
 
-Féminin: matchs=759 win_rate=52.70% score=3491.4 K/D/A=12.1/12.0/4.3
-Inconnu: matchs=89 win_rate=48.31% score=3278.4 K/D/A=11.3/11.7/4.0
-Masculin: matchs=694 win_rate=47.69% score=3254.6 K/D/A=11.3/11.4/4.1
+Féminin: matchs=2614 win_rate=50.88% score=2868.9 K/D/A=9.9/9.9/3.4
+Inconnu: matchs=273 win_rate=40.29% score=2734.7 K/D/A=9.4/10.0/3.2
+Masculin: matchs=1571 win_rate=46.53% score=3175.0 K/D/A=11.0/11.1/3.8
 
 Joueurs
 
-Lox#728 | matchs=83 | agents=Jett x15, Breach x11, Skye x9, Sova x8, Neon x5
-  Féminin: matchs=58 win_rate=56.90% score=4174.4 K/D/A=14.4/11.7/4.0
+demooo#0000 | matchs=121 | agents=Jett x58, Chamber x15, Miks x15, Waylay x5, Iso x5
+  Féminin: matchs=85 win_rate=56.47% score=5591.0 K/D/A=19.3/14.7/5.5
+  Inconnu: matchs=10 win_rate=40.00% score=5567.0 K/D/A=19.6/15.1/3.0
+  Masculin: matchs=54 win_rate=44.44% score=5452.0 K/D/A=18.8/14.6/4.9
+
+myo#mezzo | matchs=120 | agents=Jett x15, Sage x14, Miks x13, Waylay x11, Veto x8
+  Féminin: matchs=88 win_rate=47.73% score=1951.6 K/D/A=6.9/5.8/2.3
+  Inconnu: matchs=7 win_rate=57.14% score=2129.3 K/D/A=8.0/5.4/1.9
+  Masculin: matchs=50 win_rate=50.00% score=1990.4 K/D/A=7.1/5.8/2.2
+
+Lox#728 | matchs=96 | agents=Jett x16, Breach x11, Sova x10, Skye x9, Gekko x9
+  Féminin: matchs=65 win_rate=53.85% score=4063.7 K/D/A=14.1/11.4/4.0
   Inconnu: matchs=7 win_rate=57.14% score=2910.6 K/D/A=9.4/10.3/3.1
-  Masculin: matchs=40 win_rate=47.50% score=3109.3 K/D/A=10.6/10.5/3.4
+  Masculin: matchs=48 win_rate=50.00% score=3068.1 K/D/A=10.5/10.2/3.4
 
-Lagia#0102 | matchs=59 | agents=Omen x53, Reyna x2, Neon x1, Viper x1, Sage x1
-  Féminin: matchs=39 win_rate=58.97% score=4062.9 K/D/A=13.8/14.6/7.4
-  Inconnu: matchs=6 win_rate=33.33% score=3423.0 K/D/A=12.2/14.8/5.2
-  Masculin: matchs=30 win_rate=46.67% score=4153.6 K/D/A=14.1/14.3/6.2
+Hallux goûtu#MIAM | matchs=78 | agents=Cypher x41, Deadlock x10, Killjoy x6, Breach x4, Gekko x4
+  Féminin: matchs=48 win_rate=54.17% score=3504.2 K/D/A=11.9/13.4/4.6
+  Inconnu: matchs=6 win_rate=16.67% score=2588.5 K/D/A=8.3/13.0/2.8
+  Masculin: matchs=44 win_rate=38.64% score=3715.6 K/D/A=12.4/13.7/4.3
 
-demooo#0000 | matchs=58 | agents=Jett x33, Miks x7, Iso x5, Chamber x4, Raze x2
-  Féminin: matchs=37 win_rate=59.46% score=6324.5 K/D/A=22.2/13.7/4.9
-  Inconnu: matchs=6 win_rate=33.33% score=6000.0 K/D/A=21.2/15.8/3.5
-  Masculin: matchs=28 win_rate=39.29% score=5981.5 K/D/A=20.6/15.3/4.5
-
-Hallux goûtu#MIAM | matchs=53 | agents=Cypher x36, Deadlock x8, Killjoy x3, Gekko x3, Brimstone x1
-  Féminin: matchs=33 win_rate=57.58% score=3622.9 K/D/A=12.5/13.6/4.8
-  Inconnu: matchs=5 win_rate=20.00% score=2888.8 K/D/A=9.4/14.0/3.4
-  Masculin: matchs=26 win_rate=38.46% score=3655.3 K/D/A=12.4/13.5/4.4
-
-Ang3lFall#003 | matchs=48 | agents=Tejo x16, KAY/O x8, Fade x6, Deadlock x5, Sova x4
-  Féminin: matchs=30 win_rate=53.33% score=2301.3 K/D/A=8.0/14.3/4.9
-  Inconnu: matchs=3 win_rate=33.33% score=1386.0 K/D/A=3.7/14.3/4.3
-  Masculin: matchs=26 win_rate=42.31% score=2112.8 K/D/A=6.8/15.0/5.3
-
-Kaisen#9999 | matchs=47 | agents=Skye x36, Clove x5, Reyna x2, Breach x1, Phoenix x1
-  Féminin: matchs=28 win_rate=53.57% score=4429.2 K/D/A=15.0/15.6/7.3
+Kaisen#9999 | matchs=70 | agents=Skye x50, Clove x6, Reyna x3, Jett x2, Miks x2
+  Féminin: matchs=41 win_rate=51.22% score=4380.2 K/D/A=15.0/15.3/6.9
   Inconnu: matchs=5 win_rate=40.00% score=5516.8 K/D/A=19.0/16.2/6.2
-  Masculin: matchs=28 win_rate=42.86% score=4529.9 K/D/A=15.5/15.0/6.2
+  Masculin: matchs=44 win_rate=50.00% score=4341.6 K/D/A=14.9/14.6/6.4
 
-myo#mezzo | matchs=40 | agents=Skye x3, Waylay x3, Chamber x3, Fade x3, Veto x2
-  Féminin: matchs=24 win_rate=54.17% score=2033.9 K/D/A=7.5/5.5/2.1
-  Inconnu: matchs=4 win_rate=75.00% score=2792.0 K/D/A=10.8/5.2/2.0
-  Masculin: matchs=24 win_rate=50.00% score=2140.9 K/D/A=8.0/5.8/2.0
+Lagia#0102 | matchs=69 | agents=Omen x63, Reyna x2, Neon x1, Viper x1, Sage x1
+  Féminin: matchs=42 win_rate=59.52% score=4065.7 K/D/A=13.8/14.5/7.0
+  Inconnu: matchs=7 win_rate=28.57% score=3242.1 K/D/A=11.3/14.1/4.4
+  Masculin: matchs=37 win_rate=51.35% score=4117.1 K/D/A=14.0/14.1/6.1
 
-3ceraptor#EUW | matchs=34 | agents=Sage x20, Neon x6, Killjoy x3, Reyna x2, Sova x1
-  Féminin: matchs=24 win_rate=50.00% score=2821.5 K/D/A=9.4/14.8/5.3
+Ang3lFall#003 | matchs=57 | agents=Tejo x19, KAY/O x8, Fade x7, Sova x5, Deadlock x5
+  Féminin: matchs=37 win_rate=51.35% score=2280.3 K/D/A=7.8/14.5/4.9
+  Inconnu: matchs=4 win_rate=25.00% score=1483.0 K/D/A=4.0/13.2/3.2
+  Masculin: matchs=31 win_rate=38.71% score=2124.2 K/D/A=6.8/15.1/4.9
+
+THE DOMINANT ONE#ONTOP | matchs=55 | agents=Jett x20, Sage x7, Miks x5, Waylay x5, Raze x3
+  Féminin: matchs=48 win_rate=52.08% score=1920.7 K/D/A=6.9/5.4/1.8
+  Inconnu: matchs=6 win_rate=33.33% score=2504.0 K/D/A=8.7/6.2/1.5
+  Masculin: matchs=16 win_rate=43.75% score=1778.8 K/D/A=6.1/6.3/2.1
+
+3ceraptor#EUW | matchs=43 | agents=Sage x24, Neon x9, Killjoy x3, Reyna x2, Gekko x1
+  Féminin: matchs=28 win_rate=53.57% score=2988.3 K/D/A=10.0/15.0/5.7
   Inconnu: matchs=3 win_rate=33.33% score=3273.7 K/D/A=10.0/15.7/5.0
-  Masculin: matchs=17 win_rate=47.06% score=3065.4 K/D/A=10.5/15.1/5.0
+  Masculin: matchs=24 win_rate=50.00% score=3000.8 K/D/A=10.2/14.9/5.1
 
-Xern0#EUW | matchs=28 | agents=Omen x6, Phoenix x5, Brimstone x4, Miks x3, Yoru x3
-  Féminin: matchs=18 win_rate=61.11% score=3538.7 K/D/A=12.1/15.2/5.9
-  Inconnu: matchs=2 win_rate=50.00% score=1982.5 K/D/A=6.0/15.0/2.5
-  Masculin: matchs=14 win_rate=35.71% score=3424.1 K/D/A=11.7/14.9/5.5
-
-Natew#EUW | matchs=25 | agents=Raze x16, Chamber x2, Sage x2, Gekko x1, Omen x1
-  Féminin: matchs=18 win_rate=66.67% score=5113.1 K/D/A=17.6/15.3/5.4
+Natew#EUW | matchs=41 | agents=Raze x17, Clove x3, Cypher x3, Yoru x2, Gekko x2
+  Féminin: matchs=27 win_rate=62.96% score=4862.1 K/D/A=16.8/15.0/5.5
   Inconnu: matchs=1 win_rate=0.00% score=4805.0 K/D/A=17.0/20.0/3.0
-  Masculin: matchs=12 win_rate=50.00% score=4744.1 K/D/A=15.9/15.1/6.2
+  Masculin: matchs=24 win_rate=58.33% score=4419.2 K/D/A=15.3/13.0/4.9
+
+Xern0#EUW | matchs=35 | agents=Omen x7, Phoenix x5, Brimstone x4, Miks x3, Gekko x3
+  Féminin: matchs=22 win_rate=54.55% score=3940.3 K/D/A=13.4/16.3/5.7
+  Inconnu: matchs=2 win_rate=50.00% score=1982.5 K/D/A=6.0/15.0/2.5
+  Masculin: matchs=18 win_rate=33.33% score=4167.3 K/D/A=13.9/16.3/5.6
+
+Hedarabe#GMK | matchs=32 | agents=Sova x10, Miks x5, Vyse x4, Veto x3, Sage x3
+  Féminin: matchs=28 win_rate=57.14% score=4133.1 K/D/A=14.2/14.5/7.5
+  Inconnu: matchs=3 win_rate=33.33% score=2855.7 K/D/A=9.3/14.0/5.0
+  Masculin: matchs=8 win_rate=37.50% score=3756.6 K/D/A=12.8/15.4/7.0
+
+Tamokime#PISS | matchs=25 | agents=Raze x8, Clove x6, Sage x5, Sova x2, Omen x1
+  Féminin: matchs=22 win_rate=54.55% score=2014.0 K/D/A=7.0/5.7/1.5
+  Inconnu: matchs=3 win_rate=33.33% score=1678.7 K/D/A=4.3/7.0/5.0
+  Masculin: matchs=5 win_rate=60.00% score=1934.0 K/D/A=6.2/6.8/2.4
+
+autostopom#al7qp | matchs=19 | agents=Jett x14, Omen x2, Cypher x1, Breach x1, Chamber x1
+  Féminin: matchs=15 win_rate=60.00% score=5404.1 K/D/A=18.7/14.9/4.3
+  Masculin: matchs=11 win_rate=45.45% score=5290.1 K/D/A=18.0/15.3/4.1
+
+Ghibleee#1312 | matchs=16 | agents=Fade x3, Sova x2, Raze x2, Iso x2, Harbor x1
+  Féminin: matchs=13 win_rate=23.08% score=1760.2 K/D/A=5.5/6.9/2.8
+  Masculin: matchs=4 win_rate=25.00% score=1406.0 K/D/A=4.5/5.8/2.2
+
+SEIICHI#L0V3U | matchs=13 | agents=Chamber x5, Clove x2, Jett x2, Omen x1, Skye x1
+  Féminin: matchs=12 win_rate=58.33% score=5308.1 K/D/A=18.2/15.6/5.7
+  Masculin: matchs=2 win_rate=50.00% score=4722.5 K/D/A=16.5/17.0/6.5
+
+Jesus Christ#1707 | matchs=11 | agents=Iso x10, Sage x1
+  Féminin: matchs=10 win_rate=50.00% score=1484.0 K/D/A=5.0/5.7/1.6
+  Inconnu: matchs=1 win_rate=100.00% score=955.0 K/D/A=3.0/5.0/1.0
+  Masculin: matchs=4 win_rate=50.00% score=1631.0 K/D/A=5.5/6.0/1.2
+
+Knut#crepe | matchs=10 | agents=Omen x2, Waylay x1, Jett x1, Phoenix x1, Breach x1
+  Féminin: matchs=10 win_rate=70.00% score=4615.6 K/D/A=16.2/15.9/7.0
+  Masculin: matchs=1 win_rate=100.00% score=4615.0 K/D/A=18.0/18.0/4.0
+
+Gabriel#sau6 | matchs=8 | agents=Raze x2, Phoenix x1, Jett x1, Neon x1, Yoru x1
+  Féminin: matchs=6 win_rate=50.00% score=4679.0 K/D/A=17.0/12.2/1.8
+  Inconnu: matchs=1 win_rate=100.00% score=1801.0 K/D/A=7.0/3.0/2.0
+  Masculin: matchs=4 win_rate=75.00% score=3381.8 K/D/A=12.5/8.5/1.8
+
+ZERO SUIT Samus#naked | matchs=7 | agents=Iso x2, Waylay x1, Vyse x1, Jett x1, Neon x1
+  Féminin: matchs=6 win_rate=66.67% score=1818.3 K/D/A=6.5/6.2/1.3
+  Masculin: matchs=4 win_rate=25.00% score=1654.2 K/D/A=6.0/7.2/1.0
 
 Ben1ØLaden#Pog | matchs=6 | agents=Jett x2, Reyna x1, Skye x1, Astra x1, Cypher x1
   Féminin: matchs=4 win_rate=25.00% score=5764.5 K/D/A=18.5/16.8/4.5
   Inconnu: matchs=1 win_rate=0.00% score=6528.0 K/D/A=21.0/18.0/5.0
   Masculin: matchs=2 win_rate=50.00% score=5900.5 K/D/A=20.5/16.0/3.0
 
-autostopom#al7qp | matchs=6 | agents=Jett x5, Omen x1
-  Féminin: matchs=6 win_rate=66.67% score=5922.8 K/D/A=20.5/14.3/5.8
-  Masculin: matchs=3 win_rate=33.33% score=5925.3 K/D/A=20.0/15.3/6.7
-
-Gabriel#sau6 | matchs=5 | agents=Jett x1, Neon x1, Raze x1, Yoru x1, Omen x1
-  Féminin: matchs=4 win_rate=50.00% score=4090.2 K/D/A=15.2/11.8/2.0
-  Inconnu: matchs=1 win_rate=100.00% score=1801.0 K/D/A=7.0/3.0/2.0
-  Masculin: matchs=2 win_rate=100.00% score=1540.5 K/D/A=6.0/4.5/1.0
+barns200#7462 | matchs=6 | agents=Gekko x5, Sage x1
+  Féminin: matchs=6 win_rate=66.67% score=3271.2 K/D/A=11.3/14.8/6.2
+  Masculin: matchs=1 win_rate=100.00% score=3640.0 K/D/A=13.0/12.0/10.0
 
 caca prime#prout | matchs=5 | agents=Miks x1, Veto x1, Breach x1, Fade x1, Cypher x1
   Féminin: matchs=5 win_rate=60.00% score=1295.8 K/D/A=4.8/7.8/4.2
   Masculin: matchs=1 win_rate=0.00% score=297.0 K/D/A=1.0/5.0/1.0
+
+kurczakboy#simp | matchs=5 | agents=Iso x5
+  Féminin: matchs=4 win_rate=25.00% score=757.8 K/D/A=2.8/5.5/1.0
+  Masculin: matchs=2 win_rate=0.00% score=877.5 K/D/A=3.0/6.5/0.5

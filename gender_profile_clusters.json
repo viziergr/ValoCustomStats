@@ -1,0 +1,2651 @@
+{
+  "player_count": 24,
+  "clusters": [
+    {
+      "cluster_id": 0,
+      "size": 1,
+      "players": [
+        "Ben1ØLaden#Pog"
+      ],
+      "gender_means": {
+        "Féminin": {
+          "avg_win_rate": 0.25,
+          "avg_score": 5764.5
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.0,
+          "avg_score": 6528.0
+        },
+        "Masculin": {
+          "avg_win_rate": 0.5,
+          "avg_score": 5900.5
+        }
+      },
+      "best_gender": "Masculin",
+      "worst_gender": "Inconnu",
+      "best_win_rate": 0.5,
+      "worst_win_rate": 0.0,
+      "label": "Plus a l'aise contre Masculin",
+      "description": "Ce groupe performe mieux contre les compositions a dominante Masculin que contre Inconnu."
+    },
+    {
+      "cluster_id": 1,
+      "size": 12,
+      "players": [
+        "Lox#728",
+        "Hallux goûtu#MIAM",
+        "Lagia#0102",
+        "Ang3lFall#003",
+        "3ceraptor#EUW",
+        "Xern0#EUW",
+        "Hedarabe#GMK",
+        "autostopom#al7qp",
+        "SEIICHI#L0V3U",
+        "Knut#crepe",
+        "Gabriel#sau6",
+        "barns200#7462"
+      ],
+      "gender_means": {
+        "Féminin": {
+          "avg_win_rate": 0.574289768039768,
+          "avg_score": 4021.1255791880794
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.4300595238095238,
+          "avg_score": 2517.1309523809523
+        },
+        "Masculin": {
+          "avg_win_rate": 0.5583210593291238,
+          "avg_score": 3799.9157104318388
+        }
+      },
+      "best_gender": "Féminin",
+      "worst_gender": "Inconnu",
+      "best_win_rate": 0.574289768039768,
+      "worst_win_rate": 0.4300595238095238,
+      "label": "Plus a l'aise contre Féminin",
+      "description": "Ce groupe performe mieux contre les compositions a dominante Féminin que contre Inconnu."
+    },
+    {
+      "cluster_id": 2,
+      "size": 3,
+      "players": [
+        "demooo#0000",
+        "Kaisen#9999",
+        "Natew#EUW"
+      ],
+      "gender_means": {
+        "Féminin": {
+          "avg_win_rate": 0.5688435446445967,
+          "avg_score": 4944.4306215349725
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.26666666666666666,
+          "avg_score": 5296.266666666666
+        },
+        "Masculin": {
+          "avg_win_rate": 0.5092592592592592,
+          "avg_score": 4737.588664421998
+        }
+      },
+      "best_gender": "Féminin",
+      "worst_gender": "Inconnu",
+      "best_win_rate": 0.5688435446445967,
+      "worst_win_rate": 0.26666666666666666,
+      "label": "Plus a l'aise contre Féminin",
+      "description": "Ce groupe performe mieux contre les compositions a dominante Féminin que contre Inconnu."
+    },
+    {
+      "cluster_id": 3,
+      "size": 8,
+      "players": [
+        "myo#mezzo",
+        "THE DOMINANT ONE#ONTOP",
+        "Tamokime#PISS",
+        "Ghibleee#1312",
+        "Jesus Christ#1707",
+        "ZERO SUIT Samus#naked",
+        "caca prime#prout",
+        "kurczakboy#simp"
+      ],
+      "gender_means": {
+        "Féminin": {
+          "avg_win_rate": 0.4738745629370629,
+          "avg_score": 1625.306020541958
+        },
+        "Inconnu": {
+          "avg_win_rate": 0.5595238095238095,
+          "avg_score": 1816.7380952380952
+        },
+        "Masculin": {
+          "avg_win_rate": 0.3171875,
+          "avg_score": 1446.1178125000001
+        }
+      },
+      "best_gender": "Inconnu",
+      "worst_gender": "Masculin",
+      "best_win_rate": 0.5595238095238095,
+      "worst_win_rate": 0.3171875,
+      "label": "Plus a l'aise contre Inconnu",
+      "description": "Ce groupe performe mieux contre les compositions a dominante Inconnu que contre Masculin."
+    }
+  ],
+  "players": [
+    {
+      "riot_id": "demooo#0000",
+      "match_count": 121,
+      "favorite_agents": [
+        [
+          "Jett",
+          58
+        ],
+        [
+          "Chamber",
+          15
+        ],
+        [
+          "Miks",
+          15
+        ],
+        [
+          "Waylay",
+          5
+        ],
+        [
+          "Iso",
+          5
+        ],
+        [
+          "Raze",
+          3
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Phoenix",
+          2
+        ],
+        [
+          "Vyse",
+          2
+        ],
+        [
+          "Brimstone",
+          2
+        ],
+        [
+          "Breach",
+          2
+        ],
+        [
+          "Skye",
+          2
+        ],
+        [
+          "Yoru",
+          1
+        ],
+        [
+          "Sage",
+          1
+        ],
+        [
+          "Astra",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Deadlock",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 85,
+          "win_rate": 0.5647058823529412,
+          "avg_score": 5591.047058823529,
+          "avg_kills": 19.341176470588234,
+          "avg_deaths": 14.741176470588234,
+          "avg_assists": 5.458823529411765
+        },
+        "Inconnu": {
+          "match_count": 10,
+          "win_rate": 0.4,
+          "avg_score": 5567.0,
+          "avg_kills": 19.6,
+          "avg_deaths": 15.1,
+          "avg_assists": 3.0
+        },
+        "Masculin": {
+          "match_count": 54,
+          "win_rate": 0.4444444444444444,
+          "avg_score": 5451.962962962963,
+          "avg_kills": 18.833333333333332,
+          "avg_deaths": 14.61111111111111,
+          "avg_assists": 4.851851851851852
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 115,
+          "win_rate": 0.5217391304347826,
+          "avg_score": 5505.217391304348,
+          "avg_kills": 19.017391304347825,
+          "avg_deaths": 14.756521739130434,
+          "avg_assists": 5.28695652173913
+        },
+        "Inconnu": {
+          "match_count": 59,
+          "win_rate": 0.559322033898305,
+          "avg_score": 5757.118644067797,
+          "avg_kills": 19.89830508474576,
+          "avg_deaths": 14.661016949152541,
+          "avg_assists": 5.491525423728813
+        },
+        "Masculin": {
+          "match_count": 108,
+          "win_rate": 0.5185185185185185,
+          "avg_score": 5597.092592592592,
+          "avg_kills": 19.416666666666668,
+          "avg_deaths": 14.796296296296296,
+          "avg_assists": 4.935185185185185
+        },
+        "Non-binaire": {
+          "match_count": 31,
+          "win_rate": 0.5161290322580645,
+          "avg_score": 5456.419354838709,
+          "avg_kills": 18.774193548387096,
+          "avg_deaths": 15.483870967741936,
+          "avg_assists": 5.709677419354839
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "myo#mezzo",
+      "match_count": 120,
+      "favorite_agents": [
+        [
+          "Jett",
+          15
+        ],
+        [
+          "Sage",
+          14
+        ],
+        [
+          "Miks",
+          13
+        ],
+        [
+          "Waylay",
+          11
+        ],
+        [
+          "Veto",
+          8
+        ],
+        [
+          "Reyna",
+          7
+        ],
+        [
+          "Iso",
+          6
+        ],
+        [
+          "Raze",
+          5
+        ],
+        [
+          "Neon",
+          4
+        ],
+        [
+          "Vyse",
+          4
+        ],
+        [
+          "Fade",
+          4
+        ],
+        [
+          "Clove",
+          4
+        ],
+        [
+          "Skye",
+          3
+        ],
+        [
+          "Killjoy",
+          3
+        ],
+        [
+          "Gekko",
+          3
+        ],
+        [
+          "Chamber",
+          3
+        ],
+        [
+          "Phoenix",
+          2
+        ],
+        [
+          "Breach",
+          2
+        ],
+        [
+          "Deadlock",
+          2
+        ],
+        [
+          "Yoru",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Omen",
+          1
+        ],
+        [
+          "Brimstone",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Harbor",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 88,
+          "win_rate": 0.4772727272727273,
+          "avg_score": 1951.6363636363637,
+          "avg_kills": 6.931818181818182,
+          "avg_deaths": 5.7727272727272725,
+          "avg_assists": 2.272727272727273
+        },
+        "Inconnu": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 2129.285714285714,
+          "avg_kills": 8.0,
+          "avg_deaths": 5.428571428571429,
+          "avg_assists": 1.8571428571428572
+        },
+        "Masculin": {
+          "match_count": 50,
+          "win_rate": 0.5,
+          "avg_score": 1990.38,
+          "avg_kills": 7.14,
+          "avg_deaths": 5.82,
+          "avg_assists": 2.16
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 120,
+          "win_rate": 0.5,
+          "avg_score": 2006.2666666666667,
+          "avg_kills": 7.175,
+          "avg_deaths": 5.758333333333334,
+          "avg_assists": 2.2083333333333335
+        },
+        "Inconnu": {
+          "match_count": 66,
+          "win_rate": 0.4393939393939394,
+          "avg_score": 1975.878787878788,
+          "avg_kills": 7.015151515151516,
+          "avg_deaths": 5.757575757575758,
+          "avg_assists": 2.1363636363636362
+        },
+        "Masculin": {
+          "match_count": 107,
+          "win_rate": 0.5233644859813084,
+          "avg_score": 1984.392523364486,
+          "avg_kills": 7.140186915887851,
+          "avg_deaths": 5.663551401869159,
+          "avg_assists": 2.2710280373831777
+        },
+        "Non-binaire": {
+          "match_count": 31,
+          "win_rate": 0.41935483870967744,
+          "avg_score": 1979.516129032258,
+          "avg_kills": 6.935483870967742,
+          "avg_deaths": 6.032258064516129,
+          "avg_assists": 2.2580645161290325
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "Lox#728",
+      "match_count": 96,
+      "favorite_agents": [
+        [
+          "Jett",
+          16
+        ],
+        [
+          "Breach",
+          11
+        ],
+        [
+          "Sova",
+          10
+        ],
+        [
+          "Skye",
+          9
+        ],
+        [
+          "Gekko",
+          9
+        ],
+        [
+          "Neon",
+          5
+        ],
+        [
+          "Omen",
+          4
+        ],
+        [
+          "Reyna",
+          4
+        ],
+        [
+          "Harbor",
+          3
+        ],
+        [
+          "Sage",
+          2
+        ],
+        [
+          "Deadlock",
+          2
+        ],
+        [
+          "Brimstone",
+          2
+        ],
+        [
+          "Astra",
+          2
+        ],
+        [
+          "Yoru",
+          2
+        ],
+        [
+          "Killjoy",
+          2
+        ],
+        [
+          "Chamber",
+          2
+        ],
+        [
+          "Raze",
+          2
+        ],
+        [
+          "Phoenix",
+          2
+        ],
+        [
+          "Clove",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "Waylay",
+          1
+        ],
+        [
+          "Viper",
+          1
+        ],
+        [
+          "Veto",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 65,
+          "win_rate": 0.5384615384615384,
+          "avg_score": 4063.6923076923076,
+          "avg_kills": 14.107692307692307,
+          "avg_deaths": 11.415384615384616,
+          "avg_assists": 4.0
+        },
+        "Inconnu": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 2910.5714285714284,
+          "avg_kills": 9.428571428571429,
+          "avg_deaths": 10.285714285714286,
+          "avg_assists": 3.142857142857143
+        },
+        "Masculin": {
+          "match_count": 48,
+          "win_rate": 0.5,
+          "avg_score": 3068.125,
+          "avg_kills": 10.458333333333334,
+          "avg_deaths": 10.208333333333334,
+          "avg_assists": 3.4375
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 96,
+          "win_rate": 0.53125,
+          "avg_score": 3566.9479166666665,
+          "avg_kills": 12.291666666666666,
+          "avg_deaths": 10.864583333333334,
+          "avg_assists": 3.8125
+        },
+        "Inconnu": {
+          "match_count": 52,
+          "win_rate": 0.5769230769230769,
+          "avg_score": 3612.423076923077,
+          "avg_kills": 12.442307692307692,
+          "avg_deaths": 10.711538461538462,
+          "avg_assists": 3.8076923076923075
+        },
+        "Masculin": {
+          "match_count": 89,
+          "win_rate": 0.5280898876404494,
+          "avg_score": 3481.0337078651687,
+          "avg_kills": 11.96629213483146,
+          "avg_deaths": 10.92134831460674,
+          "avg_assists": 3.853932584269663
+        },
+        "Non-binaire": {
+          "match_count": 20,
+          "win_rate": 0.35,
+          "avg_score": 3416.95,
+          "avg_kills": 11.8,
+          "avg_deaths": 11.75,
+          "avg_assists": 3.6
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Hallux goûtu#MIAM",
+      "match_count": 78,
+      "favorite_agents": [
+        [
+          "Cypher",
+          41
+        ],
+        [
+          "Deadlock",
+          10
+        ],
+        [
+          "Killjoy",
+          6
+        ],
+        [
+          "Breach",
+          4
+        ],
+        [
+          "Gekko",
+          4
+        ],
+        [
+          "Brimstone",
+          2
+        ],
+        [
+          "Veto",
+          2
+        ],
+        [
+          "Chamber",
+          2
+        ],
+        [
+          "Jett",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Raze",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ],
+        [
+          "Viper",
+          1
+        ],
+        [
+          "Harbor",
+          1
+        ],
+        [
+          "Phoenix",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 48,
+          "win_rate": 0.5416666666666666,
+          "avg_score": 3504.1666666666665,
+          "avg_kills": 11.854166666666666,
+          "avg_deaths": 13.416666666666666,
+          "avg_assists": 4.583333333333333
+        },
+        "Inconnu": {
+          "match_count": 6,
+          "win_rate": 0.16666666666666666,
+          "avg_score": 2588.5,
+          "avg_kills": 8.333333333333334,
+          "avg_deaths": 13.0,
+          "avg_assists": 2.8333333333333335
+        },
+        "Masculin": {
+          "match_count": 44,
+          "win_rate": 0.38636363636363635,
+          "avg_score": 3715.568181818182,
+          "avg_kills": 12.363636363636363,
+          "avg_deaths": 13.704545454545455,
+          "avg_assists": 4.318181818181818
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 75,
+          "win_rate": 0.48,
+          "avg_score": 3631.5066666666667,
+          "avg_kills": 12.173333333333334,
+          "avg_deaths": 13.626666666666667,
+          "avg_assists": 4.48
+        },
+        "Inconnu": {
+          "match_count": 37,
+          "win_rate": 0.6216216216216216,
+          "avg_score": 3820.162162162162,
+          "avg_kills": 13.054054054054054,
+          "avg_deaths": 12.783783783783784,
+          "avg_assists": 4.324324324324325
+        },
+        "Masculin": {
+          "match_count": 73,
+          "win_rate": 0.4520547945205479,
+          "avg_score": 3659.27397260274,
+          "avg_kills": 12.26027397260274,
+          "avg_deaths": 13.616438356164384,
+          "avg_assists": 4.383561643835616
+        },
+        "Non-binaire": {
+          "match_count": 19,
+          "win_rate": 0.42105263157894735,
+          "avg_score": 3786.0526315789475,
+          "avg_kills": 12.736842105263158,
+          "avg_deaths": 14.68421052631579,
+          "avg_assists": 5.2631578947368425
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Kaisen#9999",
+      "match_count": 70,
+      "favorite_agents": [
+        [
+          "Skye",
+          50
+        ],
+        [
+          "Clove",
+          6
+        ],
+        [
+          "Reyna",
+          3
+        ],
+        [
+          "Jett",
+          2
+        ],
+        [
+          "Miks",
+          2
+        ],
+        [
+          "Breach",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Phoenix",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 41,
+          "win_rate": 0.5121951219512195,
+          "avg_score": 4380.170731707317,
+          "avg_kills": 14.975609756097562,
+          "avg_deaths": 15.317073170731707,
+          "avg_assists": 6.878048780487805
+        },
+        "Inconnu": {
+          "match_count": 5,
+          "win_rate": 0.4,
+          "avg_score": 5516.8,
+          "avg_kills": 19.0,
+          "avg_deaths": 16.2,
+          "avg_assists": 6.2
+        },
+        "Masculin": {
+          "match_count": 44,
+          "win_rate": 0.5,
+          "avg_score": 4341.636363636364,
+          "avg_kills": 14.863636363636363,
+          "avg_deaths": 14.613636363636363,
+          "avg_assists": 6.363636363636363
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 65,
+          "win_rate": 0.5230769230769231,
+          "avg_score": 4406.107692307693,
+          "avg_kills": 15.169230769230769,
+          "avg_deaths": 14.96923076923077,
+          "avg_assists": 6.769230769230769
+        },
+        "Inconnu": {
+          "match_count": 37,
+          "win_rate": 0.5135135135135135,
+          "avg_score": 4572.054054054054,
+          "avg_kills": 15.513513513513514,
+          "avg_deaths": 15.027027027027026,
+          "avg_assists": 6.72972972972973
+        },
+        "Masculin": {
+          "match_count": 67,
+          "win_rate": 0.5223880597014925,
+          "avg_score": 4395.089552238806,
+          "avg_kills": 15.134328358208956,
+          "avg_deaths": 14.970149253731343,
+          "avg_assists": 6.746268656716418
+        },
+        "Non-binaire": {
+          "match_count": 19,
+          "win_rate": 0.3684210526315789,
+          "avg_score": 4406.421052631579,
+          "avg_kills": 15.210526315789474,
+          "avg_deaths": 15.31578947368421,
+          "avg_assists": 7.0
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "Lagia#0102",
+      "match_count": 69,
+      "favorite_agents": [
+        [
+          "Omen",
+          63
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Neon",
+          1
+        ],
+        [
+          "Viper",
+          1
+        ],
+        [
+          "Sage",
+          1
+        ],
+        [
+          "Brimstone",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 42,
+          "win_rate": 0.5952380952380952,
+          "avg_score": 4065.714285714286,
+          "avg_kills": 13.833333333333334,
+          "avg_deaths": 14.452380952380953,
+          "avg_assists": 7.023809523809524
+        },
+        "Inconnu": {
+          "match_count": 7,
+          "win_rate": 0.2857142857142857,
+          "avg_score": 3242.1428571428573,
+          "avg_kills": 11.285714285714286,
+          "avg_deaths": 14.142857142857142,
+          "avg_assists": 4.428571428571429
+        },
+        "Masculin": {
+          "match_count": 37,
+          "win_rate": 0.5135135135135135,
+          "avg_score": 4117.108108108108,
+          "avg_kills": 14.027027027027026,
+          "avg_deaths": 14.054054054054054,
+          "avg_assists": 6.081081081081081
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 64,
+          "win_rate": 0.578125,
+          "avg_score": 4090.9375,
+          "avg_kills": 14.0,
+          "avg_deaths": 14.203125,
+          "avg_assists": 6.625
+        },
+        "Inconnu": {
+          "match_count": 37,
+          "win_rate": 0.5675675675675675,
+          "avg_score": 4023.675675675676,
+          "avg_kills": 13.91891891891892,
+          "avg_deaths": 14.08108108108108,
+          "avg_assists": 6.513513513513513
+        },
+        "Masculin": {
+          "match_count": 62,
+          "win_rate": 0.5483870967741935,
+          "avg_score": 4152.790322580645,
+          "avg_kills": 14.129032258064516,
+          "avg_deaths": 14.709677419354838,
+          "avg_assists": 6.758064516129032
+        },
+        "Non-binaire": {
+          "match_count": 15,
+          "win_rate": 0.4666666666666667,
+          "avg_score": 4686.466666666666,
+          "avg_kills": 16.133333333333333,
+          "avg_deaths": 16.266666666666666,
+          "avg_assists": 6.533333333333333
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Ang3lFall#003",
+      "match_count": 57,
+      "favorite_agents": [
+        [
+          "Tejo",
+          19
+        ],
+        [
+          "KAY/O",
+          8
+        ],
+        [
+          "Fade",
+          7
+        ],
+        [
+          "Sova",
+          5
+        ],
+        [
+          "Deadlock",
+          5
+        ],
+        [
+          "Breach",
+          3
+        ],
+        [
+          "Sage",
+          2
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Brimstone",
+          2
+        ],
+        [
+          "Clove",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Killjoy",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 37,
+          "win_rate": 0.5135135135135135,
+          "avg_score": 2280.2702702702704,
+          "avg_kills": 7.783783783783784,
+          "avg_deaths": 14.54054054054054,
+          "avg_assists": 4.918918918918919
+        },
+        "Inconnu": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 1483.0,
+          "avg_kills": 4.0,
+          "avg_deaths": 13.25,
+          "avg_assists": 3.25
+        },
+        "Masculin": {
+          "match_count": 31,
+          "win_rate": 0.3870967741935484,
+          "avg_score": 2124.1935483870966,
+          "avg_kills": 6.838709677419355,
+          "avg_deaths": 15.129032258064516,
+          "avg_assists": 4.935483870967742
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 53,
+          "win_rate": 0.49056603773584906,
+          "avg_score": 2233.622641509434,
+          "avg_kills": 7.490566037735849,
+          "avg_deaths": 14.60377358490566,
+          "avg_assists": 4.943396226415095
+        },
+        "Inconnu": {
+          "match_count": 30,
+          "win_rate": 0.5666666666666667,
+          "avg_score": 2097.0666666666666,
+          "avg_kills": 6.833333333333333,
+          "avg_deaths": 14.166666666666666,
+          "avg_assists": 5.066666666666666
+        },
+        "Masculin": {
+          "match_count": 54,
+          "win_rate": 0.46296296296296297,
+          "avg_score": 2237.0,
+          "avg_kills": 7.5,
+          "avg_deaths": 14.74074074074074,
+          "avg_assists": 4.777777777777778
+        },
+        "Non-binaire": {
+          "match_count": 15,
+          "win_rate": 0.4666666666666667,
+          "avg_score": 2481.4666666666667,
+          "avg_kills": 8.066666666666666,
+          "avg_deaths": 16.4,
+          "avg_assists": 5.933333333333334
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "THE DOMINANT ONE#ONTOP",
+      "match_count": 55,
+      "favorite_agents": [
+        [
+          "Jett",
+          20
+        ],
+        [
+          "Sage",
+          7
+        ],
+        [
+          "Miks",
+          5
+        ],
+        [
+          "Waylay",
+          5
+        ],
+        [
+          "Raze",
+          3
+        ],
+        [
+          "Reyna",
+          3
+        ],
+        [
+          "Veto",
+          3
+        ],
+        [
+          "Neon",
+          3
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Deadlock",
+          1
+        ],
+        [
+          "Iso",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 48,
+          "win_rate": 0.5208333333333334,
+          "avg_score": 1920.7291666666667,
+          "avg_kills": 6.895833333333333,
+          "avg_deaths": 5.416666666666667,
+          "avg_assists": 1.8333333333333333
+        },
+        "Inconnu": {
+          "match_count": 6,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 2504.0,
+          "avg_kills": 8.666666666666666,
+          "avg_deaths": 6.166666666666667,
+          "avg_assists": 1.5
+        },
+        "Masculin": {
+          "match_count": 16,
+          "win_rate": 0.4375,
+          "avg_score": 1778.8125,
+          "avg_kills": 6.125,
+          "avg_deaths": 6.3125,
+          "avg_assists": 2.125
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 53,
+          "win_rate": 0.5094339622641509,
+          "avg_score": 1934.7169811320755,
+          "avg_kills": 6.9245283018867925,
+          "avg_deaths": 5.490566037735849,
+          "avg_assists": 1.7735849056603774
+        },
+        "Inconnu": {
+          "match_count": 27,
+          "win_rate": 0.4444444444444444,
+          "avg_score": 1991.962962962963,
+          "avg_kills": 7.148148148148148,
+          "avg_deaths": 5.703703703703703,
+          "avg_assists": 1.6666666666666667
+        },
+        "Masculin": {
+          "match_count": 49,
+          "win_rate": 0.5306122448979592,
+          "avg_score": 1951.5714285714287,
+          "avg_kills": 6.918367346938775,
+          "avg_deaths": 5.489795918367347,
+          "avg_assists": 1.7959183673469388
+        },
+        "Non-binaire": {
+          "match_count": 17,
+          "win_rate": 0.47058823529411764,
+          "avg_score": 1870.0,
+          "avg_kills": 6.588235294117647,
+          "avg_deaths": 5.764705882352941,
+          "avg_assists": 1.7647058823529411
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "3ceraptor#EUW",
+      "match_count": 43,
+      "favorite_agents": [
+        [
+          "Sage",
+          24
+        ],
+        [
+          "Neon",
+          9
+        ],
+        [
+          "Killjoy",
+          3
+        ],
+        [
+          "Reyna",
+          2
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Viper",
+          1
+        ],
+        [
+          "Sova",
+          1
+        ],
+        [
+          "Brimstone",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 28,
+          "win_rate": 0.5357142857142857,
+          "avg_score": 2988.3214285714284,
+          "avg_kills": 10.0,
+          "avg_deaths": 15.035714285714286,
+          "avg_assists": 5.678571428571429
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 3273.6666666666665,
+          "avg_kills": 10.0,
+          "avg_deaths": 15.666666666666666,
+          "avg_assists": 5.0
+        },
+        "Masculin": {
+          "match_count": 24,
+          "win_rate": 0.5,
+          "avg_score": 3000.75,
+          "avg_kills": 10.208333333333334,
+          "avg_deaths": 14.875,
+          "avg_assists": 5.083333333333333
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 42,
+          "win_rate": 0.5,
+          "avg_score": 2996.404761904762,
+          "avg_kills": 10.047619047619047,
+          "avg_deaths": 14.666666666666666,
+          "avg_assists": 5.5
+        },
+        "Inconnu": {
+          "match_count": 18,
+          "win_rate": 0.5555555555555556,
+          "avg_score": 3048.777777777778,
+          "avg_kills": 10.222222222222221,
+          "avg_deaths": 14.88888888888889,
+          "avg_assists": 5.833333333333333
+        },
+        "Masculin": {
+          "match_count": 40,
+          "win_rate": 0.5,
+          "avg_score": 2990.5,
+          "avg_kills": 10.0,
+          "avg_deaths": 14.875,
+          "avg_assists": 5.3
+        },
+        "Non-binaire": {
+          "match_count": 13,
+          "win_rate": 0.5384615384615384,
+          "avg_score": 3400.4615384615386,
+          "avg_kills": 11.153846153846153,
+          "avg_deaths": 16.384615384615383,
+          "avg_assists": 6.076923076923077
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Natew#EUW",
+      "match_count": 41,
+      "favorite_agents": [
+        [
+          "Raze",
+          17
+        ],
+        [
+          "Clove",
+          3
+        ],
+        [
+          "Cypher",
+          3
+        ],
+        [
+          "Yoru",
+          2
+        ],
+        [
+          "Gekko",
+          2
+        ],
+        [
+          "Vyse",
+          2
+        ],
+        [
+          "Chamber",
+          2
+        ],
+        [
+          "Phoenix",
+          2
+        ],
+        [
+          "Sage",
+          2
+        ],
+        [
+          "Jett",
+          2
+        ],
+        [
+          "Omen",
+          2
+        ],
+        [
+          "Killjoy",
+          1
+        ],
+        [
+          "Veto",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 27,
+          "win_rate": 0.6296296296296297,
+          "avg_score": 4862.074074074074,
+          "avg_kills": 16.814814814814813,
+          "avg_deaths": 15.037037037037036,
+          "avg_assists": 5.481481481481482
+        },
+        "Inconnu": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 4805.0,
+          "avg_kills": 17.0,
+          "avg_deaths": 20.0,
+          "avg_assists": 3.0
+        },
+        "Masculin": {
+          "match_count": 24,
+          "win_rate": 0.5833333333333334,
+          "avg_score": 4419.166666666667,
+          "avg_kills": 15.291666666666666,
+          "avg_deaths": 13.041666666666666,
+          "avg_assists": 4.916666666666667
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 40,
+          "win_rate": 0.625,
+          "avg_score": 4842.95,
+          "avg_kills": 16.775,
+          "avg_deaths": 14.2,
+          "avg_assists": 5.275
+        },
+        "Inconnu": {
+          "match_count": 22,
+          "win_rate": 0.6363636363636364,
+          "avg_score": 5000.5,
+          "avg_kills": 16.954545454545453,
+          "avg_deaths": 15.090909090909092,
+          "avg_assists": 5.863636363636363
+        },
+        "Masculin": {
+          "match_count": 40,
+          "win_rate": 0.6,
+          "avg_score": 4823.5,
+          "avg_kills": 16.725,
+          "avg_deaths": 14.3,
+          "avg_assists": 5.2
+        },
+        "Non-binaire": {
+          "match_count": 8,
+          "win_rate": 0.375,
+          "avg_score": 4639.625,
+          "avg_kills": 15.5,
+          "avg_deaths": 14.625,
+          "avg_assists": 5.125
+        }
+      },
+      "cluster_id": 2
+    },
+    {
+      "riot_id": "Xern0#EUW",
+      "match_count": 35,
+      "favorite_agents": [
+        [
+          "Omen",
+          7
+        ],
+        [
+          "Phoenix",
+          5
+        ],
+        [
+          "Brimstone",
+          4
+        ],
+        [
+          "Miks",
+          3
+        ],
+        [
+          "Gekko",
+          3
+        ],
+        [
+          "Viper",
+          3
+        ],
+        [
+          "Yoru",
+          3
+        ],
+        [
+          "Fade",
+          2
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Clove",
+          1
+        ],
+        [
+          "Jett",
+          1
+        ],
+        [
+          "Iso",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 22,
+          "win_rate": 0.5454545454545454,
+          "avg_score": 3940.318181818182,
+          "avg_kills": 13.363636363636363,
+          "avg_deaths": 16.318181818181817,
+          "avg_assists": 5.7272727272727275
+        },
+        "Inconnu": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 1982.5,
+          "avg_kills": 6.0,
+          "avg_deaths": 15.0,
+          "avg_assists": 2.5
+        },
+        "Masculin": {
+          "match_count": 18,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 4167.277777777777,
+          "avg_kills": 13.88888888888889,
+          "avg_deaths": 16.333333333333332,
+          "avg_assists": 5.611111111111111
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 35,
+          "win_rate": 0.45714285714285713,
+          "avg_score": 4162.628571428571,
+          "avg_kills": 13.942857142857143,
+          "avg_deaths": 16.62857142857143,
+          "avg_assists": 5.628571428571429
+        },
+        "Inconnu": {
+          "match_count": 16,
+          "win_rate": 0.5,
+          "avg_score": 4908.375,
+          "avg_kills": 16.25,
+          "avg_deaths": 17.9375,
+          "avg_assists": 4.9375
+        },
+        "Masculin": {
+          "match_count": 35,
+          "win_rate": 0.45714285714285713,
+          "avg_score": 4162.628571428571,
+          "avg_kills": 13.942857142857143,
+          "avg_deaths": 16.62857142857143,
+          "avg_assists": 5.628571428571429
+        },
+        "Non-binaire": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 3094.8333333333335,
+          "avg_kills": 9.833333333333334,
+          "avg_deaths": 15.166666666666666,
+          "avg_assists": 9.666666666666666
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Hedarabe#GMK",
+      "match_count": 32,
+      "favorite_agents": [
+        [
+          "Sova",
+          10
+        ],
+        [
+          "Miks",
+          5
+        ],
+        [
+          "Vyse",
+          4
+        ],
+        [
+          "Veto",
+          3
+        ],
+        [
+          "Sage",
+          3
+        ],
+        [
+          "KAY/O",
+          2
+        ],
+        [
+          "Omen",
+          1
+        ],
+        [
+          "Astra",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Waylay",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 28,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 4133.107142857143,
+          "avg_kills": 14.25,
+          "avg_deaths": 14.464285714285714,
+          "avg_assists": 7.464285714285714
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 2855.6666666666665,
+          "avg_kills": 9.333333333333334,
+          "avg_deaths": 14.0,
+          "avg_assists": 5.0
+        },
+        "Masculin": {
+          "match_count": 8,
+          "win_rate": 0.375,
+          "avg_score": 3756.625,
+          "avg_kills": 12.75,
+          "avg_deaths": 15.375,
+          "avg_assists": 7.0
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 31,
+          "win_rate": 0.5483870967741935,
+          "avg_score": 4046.451612903226,
+          "avg_kills": 13.935483870967742,
+          "avg_deaths": 14.451612903225806,
+          "avg_assists": 7.225806451612903
+        },
+        "Inconnu": {
+          "match_count": 19,
+          "win_rate": 0.5263157894736842,
+          "avg_score": 4129.736842105263,
+          "avg_kills": 14.157894736842104,
+          "avg_deaths": 15.105263157894736,
+          "avg_assists": 6.7368421052631575
+        },
+        "Masculin": {
+          "match_count": 27,
+          "win_rate": 0.5185185185185185,
+          "avg_score": 3801.814814814815,
+          "avg_kills": 12.814814814814815,
+          "avg_deaths": 14.592592592592593,
+          "avg_assists": 7.444444444444445
+        },
+        "Non-binaire": {
+          "match_count": 9,
+          "win_rate": 0.5555555555555556,
+          "avg_score": 4359.888888888889,
+          "avg_kills": 15.11111111111111,
+          "avg_deaths": 13.88888888888889,
+          "avg_assists": 5.888888888888889
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Tamokime#PISS",
+      "match_count": 25,
+      "favorite_agents": [
+        [
+          "Raze",
+          8
+        ],
+        [
+          "Clove",
+          6
+        ],
+        [
+          "Sage",
+          5
+        ],
+        [
+          "Sova",
+          2
+        ],
+        [
+          "Omen",
+          1
+        ],
+        [
+          "Killjoy",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ],
+        [
+          "Iso",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 22,
+          "win_rate": 0.5454545454545454,
+          "avg_score": 2014.0454545454545,
+          "avg_kills": 6.954545454545454,
+          "avg_deaths": 5.7272727272727275,
+          "avg_assists": 1.5454545454545454
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 1678.6666666666667,
+          "avg_kills": 4.333333333333333,
+          "avg_deaths": 7.0,
+          "avg_assists": 5.0
+        },
+        "Masculin": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 1934.0,
+          "avg_kills": 6.2,
+          "avg_deaths": 6.8,
+          "avg_assists": 2.4
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 24,
+          "win_rate": 0.5416666666666666,
+          "avg_score": 1984.0416666666667,
+          "avg_kills": 6.75,
+          "avg_deaths": 5.791666666666667,
+          "avg_assists": 1.8333333333333333
+        },
+        "Inconnu": {
+          "match_count": 12,
+          "win_rate": 0.4166666666666667,
+          "avg_score": 1842.9166666666667,
+          "avg_kills": 6.166666666666667,
+          "avg_deaths": 6.083333333333333,
+          "avg_assists": 2.0833333333333335
+        },
+        "Masculin": {
+          "match_count": 21,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 2041.2857142857142,
+          "avg_kills": 6.904761904761905,
+          "avg_deaths": 5.523809523809524,
+          "avg_assists": 1.8571428571428572
+        },
+        "Non-binaire": {
+          "match_count": 6,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 1960.8333333333333,
+          "avg_kills": 6.5,
+          "avg_deaths": 5.666666666666667,
+          "avg_assists": 3.5
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "autostopom#al7qp",
+      "match_count": 19,
+      "favorite_agents": [
+        [
+          "Jett",
+          14
+        ],
+        [
+          "Omen",
+          2
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Breach",
+          1
+        ],
+        [
+          "Chamber",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 15,
+          "win_rate": 0.6,
+          "avg_score": 5404.066666666667,
+          "avg_kills": 18.733333333333334,
+          "avg_deaths": 14.933333333333334,
+          "avg_assists": 4.266666666666667
+        },
+        "Masculin": {
+          "match_count": 11,
+          "win_rate": 0.45454545454545453,
+          "avg_score": 5290.090909090909,
+          "avg_kills": 18.0,
+          "avg_deaths": 15.272727272727273,
+          "avg_assists": 4.090909090909091
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 19,
+          "win_rate": 0.5789473684210527,
+          "avg_score": 5267.105263157895,
+          "avg_kills": 18.210526315789473,
+          "avg_deaths": 14.789473684210526,
+          "avg_assists": 4.0
+        },
+        "Inconnu": {
+          "match_count": 11,
+          "win_rate": 0.45454545454545453,
+          "avg_score": 5463.0,
+          "avg_kills": 18.727272727272727,
+          "avg_deaths": 15.0,
+          "avg_assists": 4.0
+        },
+        "Masculin": {
+          "match_count": 19,
+          "win_rate": 0.5789473684210527,
+          "avg_score": 5267.105263157895,
+          "avg_kills": 18.210526315789473,
+          "avg_deaths": 14.789473684210526,
+          "avg_assists": 4.0
+        },
+        "Non-binaire": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 5327.166666666667,
+          "avg_kills": 18.833333333333332,
+          "avg_deaths": 15.5,
+          "avg_assists": 2.3333333333333335
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Ghibleee#1312",
+      "match_count": 16,
+      "favorite_agents": [
+        [
+          "Fade",
+          3
+        ],
+        [
+          "Sova",
+          2
+        ],
+        [
+          "Raze",
+          2
+        ],
+        [
+          "Iso",
+          2
+        ],
+        [
+          "Harbor",
+          1
+        ],
+        [
+          "Tejo",
+          1
+        ],
+        [
+          "Waylay",
+          1
+        ],
+        [
+          "Yoru",
+          1
+        ],
+        [
+          "Jett",
+          1
+        ],
+        [
+          "KAY/O",
+          1
+        ],
+        [
+          "Gekko",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 13,
+          "win_rate": 0.23076923076923078,
+          "avg_score": 1760.1538461538462,
+          "avg_kills": 5.461538461538462,
+          "avg_deaths": 6.923076923076923,
+          "avg_assists": 2.769230769230769
+        },
+        "Masculin": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 1406.0,
+          "avg_kills": 4.5,
+          "avg_deaths": 5.75,
+          "avg_assists": 2.25
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 16,
+          "win_rate": 0.25,
+          "avg_score": 1689.3125,
+          "avg_kills": 5.3125,
+          "avg_deaths": 6.625,
+          "avg_assists": 2.5
+        },
+        "Inconnu": {
+          "match_count": 8,
+          "win_rate": 0.25,
+          "avg_score": 1488.375,
+          "avg_kills": 4.5,
+          "avg_deaths": 6.25,
+          "avg_assists": 2.625
+        },
+        "Masculin": {
+          "match_count": 14,
+          "win_rate": 0.2857142857142857,
+          "avg_score": 1675.7857142857142,
+          "avg_kills": 5.142857142857143,
+          "avg_deaths": 6.571428571428571,
+          "avg_assists": 2.7142857142857144
+        },
+        "Non-binaire": {
+          "match_count": 8,
+          "win_rate": 0.25,
+          "avg_score": 1571.125,
+          "avg_kills": 5.0,
+          "avg_deaths": 6.625,
+          "avg_assists": 2.125
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "SEIICHI#L0V3U",
+      "match_count": 13,
+      "favorite_agents": [
+        [
+          "Chamber",
+          5
+        ],
+        [
+          "Clove",
+          2
+        ],
+        [
+          "Jett",
+          2
+        ],
+        [
+          "Omen",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Miks",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 12,
+          "win_rate": 0.5833333333333334,
+          "avg_score": 5308.083333333333,
+          "avg_kills": 18.25,
+          "avg_deaths": 15.583333333333334,
+          "avg_assists": 5.666666666666667
+        },
+        "Masculin": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 4722.5,
+          "avg_kills": 16.5,
+          "avg_deaths": 17.0,
+          "avg_assists": 6.5
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 13,
+          "win_rate": 0.5384615384615384,
+          "avg_score": 5168.692307692308,
+          "avg_kills": 17.76923076923077,
+          "avg_deaths": 15.846153846153847,
+          "avg_assists": 5.923076923076923
+        },
+        "Inconnu": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 5096.5,
+          "avg_kills": 17.333333333333332,
+          "avg_deaths": 16.5,
+          "avg_assists": 5.666666666666667
+        },
+        "Masculin": {
+          "match_count": 12,
+          "win_rate": 0.5833333333333334,
+          "avg_score": 5260.583333333333,
+          "avg_kills": 18.083333333333332,
+          "avg_deaths": 16.0,
+          "avg_assists": 6.166666666666667
+        },
+        "Non-binaire": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 4706.0,
+          "avg_kills": 15.25,
+          "avg_deaths": 15.0,
+          "avg_assists": 9.0
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Jesus Christ#1707",
+      "match_count": 11,
+      "favorite_agents": [
+        [
+          "Iso",
+          10
+        ],
+        [
+          "Sage",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 10,
+          "win_rate": 0.5,
+          "avg_score": 1484.0,
+          "avg_kills": 5.0,
+          "avg_deaths": 5.7,
+          "avg_assists": 1.6
+        },
+        "Inconnu": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 955.0,
+          "avg_kills": 3.0,
+          "avg_deaths": 5.0,
+          "avg_assists": 1.0
+        },
+        "Masculin": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 1631.0,
+          "avg_kills": 5.5,
+          "avg_deaths": 6.0,
+          "avg_assists": 1.25
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 11,
+          "win_rate": 0.5454545454545454,
+          "avg_score": 1421.0,
+          "avg_kills": 4.818181818181818,
+          "avg_deaths": 5.7272727272727275,
+          "avg_assists": 1.5454545454545454
+        },
+        "Inconnu": {
+          "match_count": 9,
+          "win_rate": 0.5555555555555556,
+          "avg_score": 1400.2222222222222,
+          "avg_kills": 4.666666666666667,
+          "avg_deaths": 5.777777777777778,
+          "avg_assists": 1.6666666666666667
+        },
+        "Masculin": {
+          "match_count": 8,
+          "win_rate": 0.5,
+          "avg_score": 1376.875,
+          "avg_kills": 4.75,
+          "avg_deaths": 5.75,
+          "avg_assists": 1.5
+        },
+        "Non-binaire": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 1026.0,
+          "avg_kills": 3.5,
+          "avg_deaths": 6.5,
+          "avg_assists": 1.0
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "Knut#crepe",
+      "match_count": 10,
+      "favorite_agents": [
+        [
+          "Omen",
+          2
+        ],
+        [
+          "Waylay",
+          1
+        ],
+        [
+          "Jett",
+          1
+        ],
+        [
+          "Phoenix",
+          1
+        ],
+        [
+          "Breach",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Chamber",
+          1
+        ],
+        [
+          "Reyna",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 10,
+          "win_rate": 0.7,
+          "avg_score": 4615.6,
+          "avg_kills": 16.2,
+          "avg_deaths": 15.9,
+          "avg_assists": 7.0
+        },
+        "Masculin": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 4615.0,
+          "avg_kills": 18.0,
+          "avg_deaths": 18.0,
+          "avg_assists": 4.0
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 10,
+          "win_rate": 0.7,
+          "avg_score": 4615.6,
+          "avg_kills": 16.2,
+          "avg_deaths": 15.9,
+          "avg_assists": 7.0
+        },
+        "Inconnu": {
+          "match_count": 7,
+          "win_rate": 0.7142857142857143,
+          "avg_score": 4407.285714285715,
+          "avg_kills": 15.714285714285714,
+          "avg_deaths": 15.571428571428571,
+          "avg_assists": 6.285714285714286
+        },
+        "Masculin": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 4758.428571428572,
+          "avg_kills": 16.571428571428573,
+          "avg_deaths": 16.857142857142858,
+          "avg_assists": 6.285714285714286
+        },
+        "Non-binaire": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 4438.25,
+          "avg_kills": 15.5,
+          "avg_deaths": 15.25,
+          "avg_assists": 7.25
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "Gabriel#sau6",
+      "match_count": 8,
+      "favorite_agents": [
+        [
+          "Raze",
+          2
+        ],
+        [
+          "Phoenix",
+          1
+        ],
+        [
+          "Jett",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ],
+        [
+          "Yoru",
+          1
+        ],
+        [
+          "Sova",
+          1
+        ],
+        [
+          "Omen",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 4679.0,
+          "avg_kills": 17.0,
+          "avg_deaths": 12.166666666666666,
+          "avg_assists": 1.8333333333333333
+        },
+        "Inconnu": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 1801.0,
+          "avg_kills": 7.0,
+          "avg_deaths": 3.0,
+          "avg_assists": 2.0
+        },
+        "Masculin": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 3381.75,
+          "avg_kills": 12.5,
+          "avg_deaths": 8.5,
+          "avg_assists": 1.75
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 8,
+          "win_rate": 0.5,
+          "avg_score": 4065.375,
+          "avg_kills": 14.875,
+          "avg_deaths": 11.75,
+          "avg_assists": 1.625
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 1.0,
+          "avg_score": 4902.666666666667,
+          "avg_kills": 18.333333333333332,
+          "avg_deaths": 9.666666666666666,
+          "avg_assists": 3.0
+        },
+        "Masculin": {
+          "match_count": 7,
+          "win_rate": 0.42857142857142855,
+          "avg_score": 3841.8571428571427,
+          "avg_kills": 13.857142857142858,
+          "avg_deaths": 11.142857142857142,
+          "avg_assists": 1.2857142857142858
+        },
+        "Non-binaire": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 4391.333333333333,
+          "avg_kills": 16.0,
+          "avg_deaths": 15.666666666666666,
+          "avg_assists": 2.0
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "ZERO SUIT Samus#naked",
+      "match_count": 7,
+      "favorite_agents": [
+        [
+          "Iso",
+          2
+        ],
+        [
+          "Waylay",
+          1
+        ],
+        [
+          "Vyse",
+          1
+        ],
+        [
+          "Jett",
+          1
+        ],
+        [
+          "Neon",
+          1
+        ],
+        [
+          "Omen",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 6,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 1818.3333333333333,
+          "avg_kills": 6.5,
+          "avg_deaths": 6.166666666666667,
+          "avg_assists": 1.3333333333333333
+        },
+        "Masculin": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 1654.25,
+          "avg_kills": 6.0,
+          "avg_deaths": 7.25,
+          "avg_assists": 1.0
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 7,
+          "win_rate": 0.5714285714285714,
+          "avg_score": 1795.2857142857142,
+          "avg_kills": 6.428571428571429,
+          "avg_deaths": 6.142857142857143,
+          "avg_assists": 1.2857142857142858
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 2418.3333333333335,
+          "avg_kills": 8.333333333333334,
+          "avg_deaths": 5.0,
+          "avg_assists": 2.0
+        },
+        "Masculin": {
+          "match_count": 6,
+          "win_rate": 0.5,
+          "avg_score": 1780.8333333333333,
+          "avg_kills": 6.5,
+          "avg_deaths": 6.666666666666667,
+          "avg_assists": 1.0
+        },
+        "Non-binaire": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 1701.0,
+          "avg_kills": 6.25,
+          "avg_deaths": 6.5,
+          "avg_assists": 1.0
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "Ben1ØLaden#Pog",
+      "match_count": 6,
+      "favorite_agents": [
+        [
+          "Jett",
+          2
+        ],
+        [
+          "Reyna",
+          1
+        ],
+        [
+          "Skye",
+          1
+        ],
+        [
+          "Astra",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 5764.5,
+          "avg_kills": 18.5,
+          "avg_deaths": 16.75,
+          "avg_assists": 4.5
+        },
+        "Inconnu": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 6528.0,
+          "avg_kills": 21.0,
+          "avg_deaths": 18.0,
+          "avg_assists": 5.0
+        },
+        "Masculin": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 5900.5,
+          "avg_kills": 20.5,
+          "avg_deaths": 16.0,
+          "avg_assists": 3.0
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 6,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 5809.833333333333,
+          "avg_kills": 19.166666666666668,
+          "avg_deaths": 16.5,
+          "avg_assists": 4.0
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.0,
+          "avg_score": 4133.333333333333,
+          "avg_kills": 13.333333333333334,
+          "avg_deaths": 15.666666666666666,
+          "avg_assists": 3.6666666666666665
+        },
+        "Masculin": {
+          "match_count": 5,
+          "win_rate": 0.4,
+          "avg_score": 6564.4,
+          "avg_kills": 21.8,
+          "avg_deaths": 16.8,
+          "avg_assists": 4.4
+        },
+        "Non-binaire": {
+          "match_count": 2,
+          "win_rate": 1.0,
+          "avg_score": 9897.5,
+          "avg_kills": 33.5,
+          "avg_deaths": 19.5,
+          "avg_assists": 5.5
+        }
+      },
+      "cluster_id": 0
+    },
+    {
+      "riot_id": "barns200#7462",
+      "match_count": 6,
+      "favorite_agents": [
+        [
+          "Gekko",
+          5
+        ],
+        [
+          "Sage",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 6,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 3271.1666666666665,
+          "avg_kills": 11.333333333333334,
+          "avg_deaths": 14.833333333333334,
+          "avg_assists": 6.166666666666667
+        },
+        "Masculin": {
+          "match_count": 1,
+          "win_rate": 1.0,
+          "avg_score": 3640.0,
+          "avg_kills": 13.0,
+          "avg_deaths": 12.0,
+          "avg_assists": 10.0
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 6,
+          "win_rate": 0.6666666666666666,
+          "avg_score": 3271.1666666666665,
+          "avg_kills": 11.333333333333334,
+          "avg_deaths": 14.833333333333334,
+          "avg_assists": 6.166666666666667
+        },
+        "Inconnu": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 3424.0,
+          "avg_kills": 12.0,
+          "avg_deaths": 12.5,
+          "avg_assists": 7.25
+        },
+        "Masculin": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 3240.2,
+          "avg_kills": 11.6,
+          "avg_deaths": 15.8,
+          "avg_assists": 5.6
+        },
+        "Non-binaire": {
+          "match_count": 2,
+          "win_rate": 0.5,
+          "avg_score": 3315.0,
+          "avg_kills": 12.5,
+          "avg_deaths": 14.0,
+          "avg_assists": 5.0
+        }
+      },
+      "cluster_id": 1
+    },
+    {
+      "riot_id": "caca prime#prout",
+      "match_count": 5,
+      "favorite_agents": [
+        [
+          "Miks",
+          1
+        ],
+        [
+          "Veto",
+          1
+        ],
+        [
+          "Breach",
+          1
+        ],
+        [
+          "Fade",
+          1
+        ],
+        [
+          "Cypher",
+          1
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 1295.8,
+          "avg_kills": 4.8,
+          "avg_deaths": 7.8,
+          "avg_assists": 4.2
+        },
+        "Masculin": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 297.0,
+          "avg_kills": 1.0,
+          "avg_deaths": 5.0,
+          "avg_assists": 1.0
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 5,
+          "win_rate": 0.6,
+          "avg_score": 1295.8,
+          "avg_kills": 4.8,
+          "avg_deaths": 7.8,
+          "avg_assists": 4.2
+        },
+        "Inconnu": {
+          "match_count": 4,
+          "win_rate": 0.5,
+          "avg_score": 1111.75,
+          "avg_kills": 4.0,
+          "avg_deaths": 7.5,
+          "avg_assists": 5.0
+        },
+        "Masculin": {
+          "match_count": 4,
+          "win_rate": 0.75,
+          "avg_score": 1334.25,
+          "avg_kills": 5.0,
+          "avg_deaths": 5.5,
+          "avg_assists": 5.0
+        }
+      },
+      "cluster_id": 3
+    },
+    {
+      "riot_id": "kurczakboy#simp",
+      "match_count": 5,
+      "favorite_agents": [
+        [
+          "Iso",
+          5
+        ]
+      ],
+      "vs_dominant_gender": {
+        "Féminin": {
+          "match_count": 4,
+          "win_rate": 0.25,
+          "avg_score": 757.75,
+          "avg_kills": 2.75,
+          "avg_deaths": 5.5,
+          "avg_assists": 1.0
+        },
+        "Masculin": {
+          "match_count": 2,
+          "win_rate": 0.0,
+          "avg_score": 877.5,
+          "avg_kills": 3.0,
+          "avg_deaths": 6.5,
+          "avg_assists": 0.5
+        }
+      },
+      "vs_presence_gender": {
+        "Féminin": {
+          "match_count": 5,
+          "win_rate": 0.2,
+          "avg_score": 834.8,
+          "avg_kills": 3.0,
+          "avg_deaths": 5.8,
+          "avg_assists": 0.8
+        },
+        "Inconnu": {
+          "match_count": 3,
+          "win_rate": 0.3333333333333333,
+          "avg_score": 619.6666666666666,
+          "avg_kills": 2.0,
+          "avg_deaths": 5.666666666666667,
+          "avg_assists": 0.6666666666666666
+        },
+        "Masculin": {
+          "match_count": 5,
+          "win_rate": 0.2,
+          "avg_score": 834.8,
+          "avg_kills": 3.0,
+          "avg_deaths": 5.8,
+          "avg_assists": 0.8
+        },
+        "Non-binaire": {
+          "match_count": 1,
+          "win_rate": 0.0,
+          "avg_score": 1544.0,
+          "avg_kills": 6.0,
+          "avg_deaths": 6.0,
+          "avg_assists": 1.0
+        }
+      },
+      "cluster_id": 3
+    }
+  ]
+}

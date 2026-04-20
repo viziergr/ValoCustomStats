@@ -27,6 +27,18 @@ Mini site PHP pour tester des appels personnalises a une API de statistiques Val
 - `view_player_vs_agent.py` : interface simple pour consulter un joueur contre un agent
 - `analyze_weapon_drops.py` : infere des dons/receptions probables d'armes via une heuristique economique
 - `plot_player_vs_agents.py` : genere un graphe PNG des performances d'un joueur contre les agents
+- `analyze_weapon_stats.py` : analyse les armes (usage, kills, degats estimes, efficacite)
+- `analyze_friendly_fire.py` : analyse le friendly fire entrant/sortant par joueur
+- `plot_shot_zone_heatmap.py` : heatmap joueur x head/body/leg
+- `ml_shot_zone_profiles.py` : clustering des joueurs selon leurs zones de tir
+- `analyze_player_stability.py` : variance, CV et tendances recentes des joueurs
+- `analyze_duo_trio_synergies.py` : synergies duo/trio avec IC, taille d'effet et correction BH
+- `plot_profile_projection.py` : projection PCA 2D des profils de joueurs
+- `data_science_glossary.md` : glossaire des metriques et notions statistiques
+- `script_hub.py` : hub pour retrouver et lancer les scripts principaux
+- `analyze_player_agent_matchups.py` : analyse un joueur en tant qu'agent, contre les agents ennemis et round par round
+- `view_player_agent_vs_agent.py` : interface pour consulter joueur + agent joué vs agent ennemi
+- `plot_player_agent_matchups_heatmap.py` : heatmap joueur+agent joué vs agent ennemi
 
 ## Installation sur Debian 12
 
@@ -114,6 +126,26 @@ L'interface permet de:
 - choisir le dossier de sortie, par defaut `json/`
 - ecrire un fichier JSON par compte, compatible avec les scripts de split
 
+## Hub des scripts
+
+Si tu veux un point d'entree unique pour retrouver les scripts Python du projet:
+
+```bash
+python3 script_hub.py
+```
+
+Le hub regroupe les scripts par categories et permet de lancer leurs commandes par defaut:
+
+- collecte
+- exploration
+- rapports
+- ML
+- graphes
+
+Tu as aussi un glossaire des notions statistiques ici:
+
+- `data_science_glossary.md`
+
 ## Premiere analyse ML
 
 Tu peux lancer une premiere analyse des profils de joueurs a partir de `matches_output`:
@@ -146,6 +178,23 @@ Le script genere par defaut:
 
 - `plots/players_scatter.png`
 - `plots/teammates_network.png`
+
+## Notebook pandas / seaborn
+
+Tu peux aussi explorer les rapports dans un notebook Jupyter avec:
+
+```bash
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+pip install -r requirements-analytics.txt
+jupyter lab
+```
+
+Point de depart fourni:
+
+- `analysis_notebook.ipynb`
+
+Il charge les rapports JSON en `DataFrame` `pandas` et propose plusieurs vues / graphes `seaborn`.
 
 ## Analyser les regions d'origine des agents
 
@@ -260,6 +309,139 @@ Attention:
 - ce n'est pas une verite exacte
 - c'est une inference probable basee sur `loadout_value`, `remaining` et les armes de la team
 
+## Analyse globale des armes
+
+Tu peux aussi analyser les armes utilisees dans les exports:
+
+```bash
+python3 analyze_weapon_stats.py
+```
+
+Le script genere:
+
+- `weapon_stats_report.json`
+- `weapon_stats_report.txt`
+
+Il donne notamment:
+
+- les armes les plus equipees
+- les armes avec le plus de kills
+- les armes avec le plus de degats estimes
+- les armes les moins efficaces
+- les armes les plus efficaces
+
+Important:
+
+- "arme la plus achetee" est ici approximee par l'arme la plus souvent equipee au debut du round
+- les degats par arme sont estimes a partir des `damage_events` attribues a l'arme equipee sur ce round
+
+## Friendly fire
+
+Tu peux aussi sortir les stats de friendly fire:
+
+```bash
+python3 analyze_friendly_fire.py --min-matches 10
+```
+
+Le script genere:
+
+- `friendly_fire_report.json`
+- `friendly_fire_report.txt`
+
+Il donne notamment:
+
+- le friendly fire sortant par joueur
+- le friendly fire entrant par joueur
+- les moyennes par match
+
+## Heatmap des zones de tir
+
+Tu peux generer une heatmap simple `joueur x head/body/leg`:
+
+```bash
+python3 plot_shot_zone_heatmap.py --min-matches 10
+```
+
+Le script genere:
+
+- `shot_zone_heatmap_report.json`
+- `plots/shot_zone_heatmap.png`
+
+## Clusters des zones de tir
+
+Tu peux aussi clusteriser les joueurs selon leur repartition `head/body/leg`:
+
+```bash
+python3 ml_shot_zone_profiles.py --min-matches 10
+```
+
+Le script genere:
+
+- `shot_zone_clusters.json`
+- `shot_zone_clusters.txt`
+
+Il sort des groupes du style:
+
+- precision tete
+- centre de masse
+- profil jambes
+- profil equilibre
+
+## Stabilite des joueurs
+
+Tu peux analyser la stabilite et la variance:
+
+```bash
+python3 analyze_player_stability.py --min-matches 10
+```
+
+Le script genere:
+
+- `player_stability_report.json`
+- `player_stability_report.txt`
+
+Il donne notamment:
+
+- ecart-type du score
+- coefficient de variation
+- intervalle de confiance du score moyen
+- tendance recente sur les 5 derniers matchs
+- labels de stabilite
+
+## Synergies duo/trio
+
+Tu peux chercher les combinaisons qui surperforment:
+
+```bash
+python3 analyze_duo_trio_synergies.py --min-shared-matches 5 --max-group-size 3
+```
+
+Le script genere:
+
+- `synergy_report.json`
+- `synergy_report.txt`
+
+Il donne notamment:
+
+- winrate observe
+- winrate attendu
+- IC de Wilson
+- taille d'effet
+- p-value
+- q-value avec correction Benjamini-Hochberg
+
+## Projection PCA des profils
+
+Tu peux aussi visualiser les profils des joueurs en 2D:
+
+```bash
+python3 plot_profile_projection.py --min-matches 10
+```
+
+Le script genere:
+
+- `plots/player_profiles_pca.png`
+
 ## Graphe joueur vs agents
 
 Tu peux generer un graphe pour voir comment un joueur se comporte contre les agents:
@@ -271,3 +453,39 @@ python3 plot_player_vs_agents.py --player "Lagia#0102"
 Par defaut, le script lit `agent_impact_report.json` et ecrit:
 
 - `plots/Lagia_0102_vs_agents.png`
+
+## Joueur en tant qu'agent vs agents ennemis
+
+Tu peux analyser les performances d'un joueur quand il joue un agent donne:
+
+```bash
+python3 analyze_player_agent_matchups.py
+```
+
+Le script genere:
+
+- `player_agent_matchups_report.json`
+- `player_agent_matchups_report.txt`
+
+Il donne:
+
+- une vue `joueur + agent joué` contre les agents ennemis
+- une vue round par round agrégée pour ce joueur quand il joue cet agent
+
+## Interface joueur + agent joué vs agent ennemi
+
+```bash
+python3 view_player_agent_vs_agent.py
+```
+
+L'interface lit `player_agent_matchups_report.json`.
+
+## Heatmap joueur + agent joué vs agent ennemi
+
+```bash
+python3 plot_player_agent_matchups_heatmap.py
+```
+
+Par defaut, le script genere:
+
+- `plots/player_agent_matchups_heatmap.png`

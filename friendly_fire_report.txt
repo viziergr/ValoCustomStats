@@ -1,0 +1,51 @@
+Friendly fire
+Matchs analyses: 196
+Filtre min_matches: 10
+
+Top outgoing
+- 3ceraptor#EUW: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Ang3lFall#003: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Ben1ØLaden#Pog: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- BladeO#KCORP: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Gabriel#sau6: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Hallux goûtu#MIAM: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Kaisen#9999: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Lagia#0102: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Lox#728: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Natew#EUW: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- RougailSaucisse#ABG: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- Xern0#EUW: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- autostopom#al7qp: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+- demooo#0000: outgoing=0.0 incoming=0.0 outgoing/match=0.00
+
+Top incoming
+- 3ceraptor#EUW: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Ang3lFall#003: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Ben1ØLaden#Pog: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- BladeO#KCORP: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Gabriel#sau6: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Hallux goûtu#MIAM: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Kaisen#9999: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Lagia#0102: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Lox#728: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Natew#EUW: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- RougailSaucisse#ABG: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- Xern0#EUW: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- autostopom#al7qp: incoming=0.0 outgoing=0.0 incoming/match=0.00
+- demooo#0000: incoming=0.0 outgoing=0.0 incoming/match=0.00
+
+Detail complet
+- 3ceraptor#EUW: matchs=141 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Ang3lFall#003: matchs=145 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Ben1ØLaden#Pog: matchs=13 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- BladeO#KCORP: matchs=20 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Gabriel#sau6: matchs=71 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Hallux goûtu#MIAM: matchs=149 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Kaisen#9999: matchs=101 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Lagia#0102: matchs=145 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Lox#728: matchs=124 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Natew#EUW: matchs=144 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- RougailSaucisse#ABG: matchs=55 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- Xern0#EUW: matchs=99 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- autostopom#al7qp: matchs=37 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0
+- demooo#0000: matchs=141 outgoing=0.0 incoming=0.0 net=0.0 afk_rounds=0.0 spawn_rounds=0.0

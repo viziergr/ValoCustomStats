@@ -6,3 +6,5 @@ batch_test/
 batch_flat_test/
 __pycache__/
 *.pyc
+.venv/
+.ipynb_checkpoints/

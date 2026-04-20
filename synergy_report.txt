@@ -1,0 +1,143 @@
+Synergies duo/trio
+Filtres: min_shared_matches=5, max_group_size=3
+Combinaisons analysees: 134
+
+Top synergies positives
+
+Top synergies negatives
+
+Detail complet
+- taille=2 | Hallux goûtu#MIAM + RougailSaucisse#ABG: matchs=5 win=80.00% ci95=[37.55%, 96.38%] attendu=55.96% lift=24.04% q=0.9977 verdict=non concluant score_lift=-12.66%
+- taille=2 | Hallux goûtu#MIAM + Natew#EUW: matchs=11 win=72.73% ci95=[43.43%, 90.25%] attendu=55.32% lift=17.41% q=0.9977 verdict=non concluant score_lift=16.30%
+- taille=2 | Natew#EUW + Xern0#EUW: matchs=10 win=70.00% ci95=[39.68%, 89.22%] attendu=53.78% lift=16.22% q=0.9977 verdict=non concluant score_lift=9.43%
+- taille=2 | 3ceraptor#EUW + Natew#EUW: matchs=13 win=69.23% ci95=[42.37%, 87.32%] attendu=54.57% lift=14.66% q=0.9977 verdict=non concluant score_lift=4.98%
+- taille=2 | Ang3lFall#003 + Natew#EUW: matchs=19 win=68.42% ci95=[46.01%, 84.64%] attendu=56.01% lift=12.41% q=0.9977 verdict=non concluant score_lift=16.43%
+- taille=2 | Knut#crepe + demooo#0000: matchs=10 win=70.00% ci95=[39.68%, 89.22%] attendu=60.39% lift=9.61% q=0.9977 verdict=non concluant score_lift=-2.13%
+- taille=2 | Kaisen#9999 + Natew#EUW: matchs=29 win=65.52% ci95=[47.34%, 80.06%] attendu=57.04% lift=8.48% q=0.9977 verdict=non concluant score_lift=4.51%
+- taille=2 | Hedarabe#GMK + Knut#crepe: matchs=10 win=70.00% ci95=[39.68%, 89.22%] attendu=61.56% lift=8.44% q=0.9977 verdict=non concluant score_lift=9.06%
+- taille=2 | barns200#7462 + demooo#0000: matchs=6 win=66.67% ci95=[30.00%, 90.32%] attendu=58.72% lift=7.94% q=0.9977 verdict=non concluant score_lift=-2.86%
+- taille=2 | THE DOMINANT ONE#ONTOP + Tamokime#PISS: matchs=20 win=60.00% ci95=[38.66%, 78.12%] attendu=53.45% lift=6.55% q=0.9977 verdict=non concluant score_lift=3.87%
+- taille=2 | Gabriel#sau6 + Lagia#0102: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=54.17% lift=5.83% q=0.9977 verdict=non concluant score_lift=-23.06%
+- taille=2 | RougailSaucisse#ABG + Xern0#EUW: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=54.42% lift=5.58% q=0.9977 verdict=non concluant score_lift=-2.58%
+- taille=2 | Kaisen#9999 + Xern0#EUW: matchs=11 win=54.55% ci95=[28.01%, 78.73%] attendu=49.60% lift=4.95% q=0.9977 verdict=non concluant score_lift=0.58%
+- taille=2 | Lagia#0102 + Xern0#EUW: matchs=13 win=53.85% ci95=[29.14%, 76.79%] attendu=49.56% lift=4.29% q=0.9977 verdict=non concluant score_lift=-16.55%
+- taille=2 | Hallux goûtu#MIAM + Xern0#EUW: matchs=27 win=51.85% ci95=[33.99%, 69.26%] attendu=47.88% lift=3.98% q=0.9977 verdict=non concluant score_lift=-4.94%
+- taille=2 | Lagia#0102 + Natew#EUW: matchs=28 win=60.71% ci95=[42.41%, 76.43%] attendu=57.00% lift=3.71% q=0.9977 verdict=non concluant score_lift=-0.76%
+- taille=2 | Ang3lFall#003 + Lagia#0102: matchs=29 win=55.17% ci95=[37.55%, 71.59%] attendu=51.79% lift=3.39% q=0.9977 verdict=non concluant score_lift=5.51%
+- taille=2 | Lox#728 + Natew#EUW: matchs=10 win=60.00% ci95=[31.27%, 83.18%] attendu=56.85% lift=3.15% q=0.9977 verdict=non concluant score_lift=28.11%
+- taille=2 | Kaisen#9999 + Lagia#0102: matchs=43 win=55.81% ci95=[41.11%, 69.57%] attendu=52.82% lift=3.00% q=0.9977 verdict=non concluant score_lift=2.19%
+- taille=2 | Kaisen#9999 + autostopom#al7qp: matchs=12 win=58.33% ci95=[31.95%, 80.67%] attendu=55.38% lift=2.96% q=0.9977 verdict=non concluant score_lift=-1.06%
+- taille=2 | Ang3lFall#003 + Kaisen#9999: matchs=24 win=54.17% ci95=[35.07%, 72.11%] attendu=51.83% lift=2.34% q=0.9977 verdict=non concluant score_lift=4.82%
+- taille=2 | Jesus Christ#1707 + myo#mezzo: matchs=11 win=54.55% ci95=[28.01%, 78.73%] attendu=52.27% lift=2.27% q=0.9977 verdict=non concluant score_lift=8.18%
+- taille=2 | Ang3lFall#003 + Hallux goûtu#MIAM: matchs=46 win=52.17% ci95=[38.14%, 65.88%] attendu=50.10% lift=2.07% q=0.9977 verdict=non concluant score_lift=7.13%
+- taille=2 | Natew#EUW + demooo#0000: matchs=26 win=57.69% ci95=[38.95%, 74.46%] attendu=56.00% lift=1.69% q=0.9977 verdict=non concluant score_lift=6.24%
+- taille=2 | Lagia#0102 + demooo#0000: matchs=45 win=53.33% ci95=[39.08%, 67.07%] attendu=51.78% lift=1.55% q=0.9977 verdict=non concluant score_lift=11.09%
+- taille=2 | SEIICHI#L0V3U + demooo#0000: matchs=13 win=53.85% ci95=[29.14%, 76.79%] attendu=52.31% lift=1.53% q=0.9977 verdict=non concluant score_lift=-10.36%
+- taille=2 | Ang3lFall#003 + Xern0#EUW: matchs=20 win=50.00% ci95=[29.93%, 70.07%] attendu=48.57% lift=1.43% q=0.9977 verdict=non concluant score_lift=-1.79%
+- taille=2 | 3ceraptor#EUW + Hallux goûtu#MIAM: matchs=26 win=50.00% ci95=[32.06%, 67.94%] attendu=48.66% lift=1.34% q=0.9977 verdict=non concluant score_lift=1.09%
+- taille=2 | 3ceraptor#EUW + Lagia#0102: matchs=31 win=51.61% ci95=[34.84%, 68.03%] attendu=50.35% lift=1.27% q=0.9977 verdict=non concluant score_lift=8.37%
+- taille=2 | Hedarabe#GMK + demooo#0000: matchs=32 win=53.12% ci95=[36.45%, 69.13%] attendu=51.95% lift=1.17% q=0.9977 verdict=non concluant score_lift=-6.87%
+- taille=2 | Lox#728 + myo#mezzo: matchs=50 win=52.00% ci95=[38.51%, 65.20%] attendu=51.24% lift=0.76% q=0.9977 verdict=non concluant score_lift=-33.55%
+- taille=2 | Natew#EUW + autostopom#al7qp: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=59.56% lift=0.44% q=0.9977 verdict=non concluant score_lift=-8.22%
+- taille=2 | Hallux goûtu#MIAM + Lagia#0102: matchs=33 win=51.52% ci95=[35.22%, 67.50%] attendu=51.09% lift=0.42% q=0.9977 verdict=non concluant score_lift=6.22%
+- taille=2 | Lox#728 + autostopom#al7qp: matchs=9 win=55.56% ci95=[26.66%, 81.12%] attendu=55.18% lift=0.37% q=0.9977 verdict=non concluant score_lift=25.73%
+- taille=2 | Hedarabe#GMK + barns200#7462: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=59.90% lift=0.10% q=0.9977 verdict=non concluant score_lift=7.26%
+- taille=2 | Lagia#0102 + Lox#728: matchs=21 win=52.38% ci95=[32.37%, 71.66%] attendu=52.63% lift=-0.25% q=0.9977 verdict=non concluant score_lift=28.37%
+- taille=2 | SEIICHI#L0V3U + barns200#7462: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=60.26% lift=-0.26% q=0.9977 verdict=non concluant score_lift=11.66%
+- taille=2 | Xern0#EUW + demooo#0000: matchs=21 win=47.62% ci95=[28.34%, 67.63%] attendu=48.56% lift=-0.94% q=0.9977 verdict=non concluant score_lift=2.73%
+- taille=2 | 3ceraptor#EUW + Ang3lFall#003: matchs=21 win=47.62% ci95=[28.34%, 67.63%] attendu=49.36% lift=-1.74% q=0.9977 verdict=non concluant score_lift=2.57%
+- taille=2 | Kaisen#9999 + demooo#0000: matchs=42 win=50.00% ci95=[35.53%, 64.47%] attendu=51.82% lift=-1.82% q=0.9977 verdict=non concluant score_lift=5.63%
+- taille=2 | Knut#crepe + SEIICHI#L0V3U: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=61.92% lift=-1.92% q=0.9977 verdict=non concluant score_lift=13.95%
+- taille=2 | 3ceraptor#EUW + demooo#0000: matchs=36 win=47.22% ci95=[31.99%, 62.99%] attendu=49.35% lift=-2.13% q=0.9977 verdict=non concluant score_lift=3.13%
+- taille=2 | Ang3lFall#003 + demooo#0000: matchs=35 win=48.57% ci95=[32.99%, 64.43%] attendu=50.79% lift=-2.22% q=0.9977 verdict=non concluant score_lift=2.07%
+- taille=2 | Hallux goûtu#MIAM + Kaisen#9999: matchs=31 win=48.39% ci95=[31.97%, 65.16%] attendu=51.13% lift=-2.75% q=0.9977 verdict=non concluant score_lift=6.11%
+- taille=2 | Hedarabe#GMK + SEIICHI#L0V3U: matchs=12 win=50.00% ci95=[25.38%, 74.62%] attendu=53.49% lift=-3.49% q=0.9977 verdict=non concluant score_lift=1.61%
+- taille=2 | Hallux goûtu#MIAM + Lox#728: matchs=36 win=47.22% ci95=[31.99%, 62.99%] attendu=50.94% lift=-3.72% q=0.9977 verdict=non concluant score_lift=25.65%
+- taille=2 | Ang3lFall#003 + Lox#728: matchs=23 win=47.83% ci95=[29.24%, 67.04%] attendu=51.63% lift=-3.81% q=0.9977 verdict=non concluant score_lift=39.27%
+- taille=2 | Hallux goûtu#MIAM + demooo#0000: matchs=39 win=46.15% ci95=[31.57%, 61.43%] attendu=50.10% lift=-3.94% q=0.9977 verdict=non concluant score_lift=1.59%
+- taille=2 | 3ceraptor#EUW + Lox#728: matchs=13 win=46.15% ci95=[23.21%, 70.86%] attendu=50.20% lift=-4.04% q=0.9977 verdict=non concluant score_lift=22.74%
+- taille=2 | 3ceraptor#EUW + Kaisen#9999: matchs=26 win=46.15% ci95=[28.76%, 64.54%] attendu=50.39% lift=-4.23% q=0.9977 verdict=non concluant score_lift=2.29%
+- taille=2 | 3ceraptor#EUW + Xern0#EUW: matchs=7 win=42.86% ci95=[15.82%, 74.95%] attendu=47.13% lift=-4.27% q=0.9977 verdict=non concluant score_lift=3.57%
+- taille=2 | Lox#728 + demooo#0000: matchs=26 win=46.15% ci95=[28.76%, 64.54%] attendu=51.63% lift=-5.47% q=0.9977 verdict=non concluant score_lift=25.21%
+- taille=2 | Lox#728 + Xern0#EUW: matchs=14 win=42.86% ci95=[21.38%, 67.41%] attendu=49.41% lift=-6.55% q=0.9977 verdict=non concluant score_lift=19.29%
+- taille=2 | Knut#crepe + barns200#7462: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=68.33% lift=-8.33% q=0.9977 verdict=non concluant score_lift=4.04%
+- taille=2 | Kaisen#9999 + Lox#728: matchs=16 win=43.75% ci95=[23.10%, 66.82%] attendu=52.67% lift=-8.92% q=0.9977 verdict=non concluant score_lift=35.07%
+- taille=2 | Gabriel#sau6 + Hallux goûtu#MIAM: matchs=5 win=40.00% ci95=[11.76%, 76.93%] attendu=52.48% lift=-12.48% q=0.9977 verdict=non concluant score_lift=9.84%
+- taille=2 | Ghibleee#1312 + myo#mezzo: matchs=16 win=25.00% ci95=[10.18%, 49.50%] attendu=37.50% lift=-12.50% q=0.9977 verdict=non concluant score_lift=-3.43%
+- taille=2 | Tamokime#PISS + myo#mezzo: matchs=5 win=40.00% ci95=[11.76%, 76.93%] attendu=53.00% lift=-13.00% q=0.9977 verdict=non concluant score_lift=-22.28%
+- taille=2 | Hallux goûtu#MIAM + autostopom#al7qp: matchs=5 win=40.00% ci95=[11.76%, 76.93%] attendu=53.65% lift=-13.65% q=0.9977 verdict=non concluant score_lift=-12.66%
+- taille=2 | Gabriel#sau6 + Lox#728: matchs=5 win=40.00% ci95=[11.76%, 76.93%] attendu=54.02% lift=-14.02% q=0.9977 verdict=non concluant score_lift=34.05%
+- taille=2 | THE DOMINANT ONE#ONTOP + kurczakboy#simp: matchs=5 win=20.00% ci95=[3.62%, 62.45%] attendu=35.45% lift=-15.45% q=0.9977 verdict=non concluant score_lift=7.41%
+- taille=3 | Hallux goûtu#MIAM + Kaisen#9999 + Natew#EUW: matchs=5 win=80.00% ci95=[37.55%, 96.38%] attendu=54.50% lift=25.50% q=0.9977 verdict=non concluant score_lift=20.99%
+- taille=3 | Ang3lFall#003 + Hallux goûtu#MIAM + Natew#EUW: matchs=9 win=77.78% ci95=[45.26%, 93.68%] attendu=53.81% lift=23.97% q=0.9977 verdict=non concluant score_lift=21.78%
+- taille=3 | 3ceraptor#EUW + Lagia#0102 + Natew#EUW: matchs=8 win=75.00% ci95=[40.93%, 92.85%] attendu=53.97% lift=21.03% q=0.9977 verdict=non concluant score_lift=-2.88%
+- taille=3 | 3ceraptor#EUW + Kaisen#9999 + Natew#EUW: matchs=10 win=70.00% ci95=[39.68%, 89.22%] attendu=54.00% lift=16.00% q=0.9977 verdict=non concluant score_lift=5.53%
+- taille=3 | Hallux goûtu#MIAM + Natew#EUW + Xern0#EUW: matchs=6 win=66.67% ci95=[30.00%, 90.32%] attendu=52.33% lift=14.34% q=0.9977 verdict=non concluant score_lift=10.27%
+- taille=3 | Ang3lFall#003 + Natew#EUW + Xern0#EUW: matchs=6 win=66.67% ci95=[30.00%, 90.32%] attendu=52.79% lift=13.88% q=0.9977 verdict=non concluant score_lift=14.13%
+- taille=3 | Kaisen#9999 + Xern0#EUW + demooo#0000: matchs=8 win=62.50% ci95=[30.57%, 86.32%] attendu=49.99% lift=12.51% q=0.9977 verdict=non concluant score_lift=3.70%
+- taille=3 | 3ceraptor#EUW + Hallux goûtu#MIAM + Xern0#EUW: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=47.89% lift=12.11% q=0.9977 verdict=non concluant score_lift=6.94%
+- taille=3 | Hedarabe#GMK + Knut#crepe + demooo#0000: matchs=10 win=70.00% ci95=[39.68%, 89.22%] attendu=57.97% lift=12.03% q=0.9977 verdict=non concluant score_lift=3.99%
+- taille=3 | Lagia#0102 + Natew#EUW + demooo#0000: matchs=18 win=66.67% ci95=[43.75%, 83.72%] attendu=54.93% lift=11.74% q=0.9977 verdict=non concluant score_lift=7.96%
+- taille=3 | Ang3lFall#003 + Kaisen#9999 + Natew#EUW: matchs=9 win=66.67% ci95=[35.42%, 87.94%] attendu=54.96% lift=11.71% q=0.9977 verdict=non concluant score_lift=20.06%
+- taille=3 | Kaisen#9999 + Lagia#0102 + Natew#EUW: matchs=21 win=66.67% ci95=[45.37%, 82.81%] attendu=55.62% lift=11.05% q=0.9977 verdict=non concluant score_lift=0.57%
+- taille=3 | 3ceraptor#EUW + Natew#EUW + demooo#0000: matchs=11 win=63.64% ci95=[35.38%, 84.83%] attendu=53.31% lift=10.33% q=0.9977 verdict=non concluant score_lift=-2.20%
+- taille=3 | Ang3lFall#003 + Lagia#0102 + Natew#EUW: matchs=11 win=63.64% ci95=[35.38%, 84.83%] attendu=54.93% lift=8.70% q=0.9977 verdict=non concluant score_lift=10.45%
+- taille=3 | Ang3lFall#003 + Lagia#0102 + Lox#728: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=52.02% lift=7.98% q=0.9977 verdict=non concluant score_lift=28.12%
+- taille=3 | Hallux goûtu#MIAM + Kaisen#9999 + Xern0#EUW: matchs=7 win=57.14% ci95=[25.05%, 84.18%] attendu=49.54% lift=7.61% q=0.9977 verdict=non concluant score_lift=6.62%
+- taille=3 | Lagia#0102 + Natew#EUW + Xern0#EUW: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=53.45% lift=6.55% q=0.9977 verdict=non concluant score_lift=-1.25%
+- taille=3 | Kaisen#9999 + Lagia#0102 + Xern0#EUW: matchs=7 win=57.14% ci95=[25.05%, 84.18%] attendu=50.66% lift=6.48% q=0.9977 verdict=non concluant score_lift=-0.20%
+- taille=3 | Kaisen#9999 + Natew#EUW + demooo#0000: matchs=18 win=61.11% ci95=[38.62%, 79.70%] attendu=54.95% lift=6.16% q=0.9977 verdict=non concluant score_lift=7.34%
+- taille=3 | Ang3lFall#003 + Kaisen#9999 + Lagia#0102: matchs=19 win=57.89% ci95=[36.28%, 76.86%] attendu=52.14% lift=5.75% q=0.9977 verdict=non concluant score_lift=4.12%
+- taille=3 | Ang3lFall#003 + Natew#EUW + demooo#0000: matchs=10 win=60.00% ci95=[31.27%, 83.18%] attendu=54.27% lift=5.73% q=0.9977 verdict=non concluant score_lift=12.03%
+- taille=3 | Lagia#0102 + Xern0#EUW + demooo#0000: matchs=9 win=55.56% ci95=[26.66%, 81.12%] attendu=49.97% lift=5.59% q=0.9977 verdict=non concluant score_lift=2.78%
+- taille=3 | Ang3lFall#003 + Hallux goûtu#MIAM + Kaisen#9999: matchs=16 win=56.25% ci95=[33.18%, 76.90%] attendu=51.02% lift=5.23% q=0.9977 verdict=non concluant score_lift=8.16%
+- taille=3 | Ang3lFall#003 + Hallux goûtu#MIAM + Lagia#0102: matchs=18 win=55.56% ci95=[33.72%, 75.44%] attendu=50.99% lift=4.56% q=0.9977 verdict=non concluant score_lift=15.46%
+- taille=3 | 3ceraptor#EUW + Lagia#0102 + Lox#728: matchs=9 win=55.56% ci95=[26.66%, 81.12%] attendu=51.06% lift=4.50% q=0.9977 verdict=non concluant score_lift=21.14%
+- taille=3 | Kaisen#9999 + Lox#728 + Natew#EUW: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=55.52% lift=4.48% q=0.9977 verdict=non concluant score_lift=11.22%
+- taille=3 | 3ceraptor#EUW + Ang3lFall#003 + Hallux goûtu#MIAM: matchs=13 win=53.85% ci95=[29.14%, 76.79%] attendu=49.37% lift=4.47% q=0.9977 verdict=non concluant score_lift=12.24%
+- taille=3 | Ang3lFall#003 + Lagia#0102 + demooo#0000: matchs=18 win=55.56% ci95=[33.72%, 75.44%] attendu=51.45% lift=4.10% q=0.9977 verdict=non concluant score_lift=8.26%
+- taille=3 | Ang3lFall#003 + Hallux goûtu#MIAM + Xern0#EUW: matchs=17 win=52.94% ci95=[30.96%, 73.84%] attendu=48.85% lift=4.09% q=0.9977 verdict=non concluant score_lift=0.98%
+- taille=3 | 3ceraptor#EUW + Lagia#0102 + demooo#0000: matchs=26 win=53.85% ci95=[35.46%, 71.24%] attendu=50.49% lift=3.35% q=0.9977 verdict=non concluant score_lift=10.07%
+- taille=3 | Hedarabe#GMK + barns200#7462 + demooo#0000: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=56.86% lift=3.14% q=0.9977 verdict=non concluant score_lift=-1.34%
+- taille=3 | SEIICHI#L0V3U + barns200#7462 + demooo#0000: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=57.10% lift=2.90% q=0.9977 verdict=non concluant score_lift=2.02%
+- taille=3 | Kaisen#9999 + Lagia#0102 + Lox#728: matchs=9 win=55.56% ci95=[26.66%, 81.12%] attendu=52.70% lift=2.85% q=0.9977 verdict=non concluant score_lift=23.70%
+- taille=3 | Kaisen#9999 + Natew#EUW + autostopom#al7qp: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=57.33% lift=2.67% q=0.9977 verdict=non concluant score_lift=-8.64%
+- taille=3 | Ang3lFall#003 + Kaisen#9999 + demooo#0000: matchs=13 win=53.85% ci95=[29.14%, 76.79%] attendu=51.48% lift=2.37% q=0.9977 verdict=non concluant score_lift=2.65%
+- taille=3 | Hallux goûtu#MIAM + Lagia#0102 + Lox#728: matchs=13 win=53.85% ci95=[29.14%, 76.79%] attendu=51.55% lift=2.29% q=0.9977 verdict=non concluant score_lift=12.32%
+- taille=3 | Hedarabe#GMK + SEIICHI#L0V3U + barns200#7462: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=57.88% lift=2.12% q=0.9977 verdict=non concluant score_lift=12.39%
+- taille=3 | Knut#crepe + SEIICHI#L0V3U + demooo#0000: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=58.21% lift=1.79% q=0.9977 verdict=non concluant score_lift=4.33%
+- taille=3 | Lagia#0102 + Lox#728 + Natew#EUW: matchs=7 win=57.14% ci95=[25.05%, 84.18%] attendu=55.49% lift=1.65% q=0.9977 verdict=non concluant score_lift=5.47%
+- taille=3 | Kaisen#9999 + Lagia#0102 + demooo#0000: matchs=30 win=53.33% ci95=[36.14%, 69.77%] attendu=52.14% lift=1.19% q=0.9977 verdict=non concluant score_lift=6.21%
+- taille=3 | Hedarabe#GMK + Knut#crepe + SEIICHI#L0V3U: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=58.99% lift=1.01% q=0.9977 verdict=non concluant score_lift=13.94%
+- taille=3 | Hallux goûtu#MIAM + Kaisen#9999 + Lagia#0102: matchs=19 win=52.63% ci95=[31.71%, 72.67%] attendu=51.68% lift=0.95% q=0.9977 verdict=non concluant score_lift=9.99%
+- taille=3 | 3ceraptor#EUW + Hallux goûtu#MIAM + Lox#728: matchs=10 win=50.00% ci95=[23.66%, 76.34%] attendu=49.93% lift=0.07% q=0.9977 verdict=non concluant score_lift=6.28%
+- taille=3 | 3ceraptor#EUW + Hallux goûtu#MIAM + Lagia#0102: matchs=16 win=50.00% ci95=[28.00%, 72.00%] attendu=50.04% lift=-0.04% q=0.9977 verdict=non concluant score_lift=7.68%
+- taille=3 | 3ceraptor#EUW + Lox#728 + demooo#0000: matchs=10 win=50.00% ci95=[23.66%, 76.34%] attendu=50.39% lift=-0.39% q=0.9977 verdict=non concluant score_lift=17.60%
+- taille=3 | 3ceraptor#EUW + Ang3lFall#003 + Lagia#0102: matchs=12 win=50.00% ci95=[25.38%, 74.62%] attendu=50.50% lift=-0.50% q=0.9977 verdict=non concluant score_lift=15.33%
+- taille=3 | Hallux goûtu#MIAM + Lagia#0102 + demooo#0000: matchs=20 win=50.00% ci95=[29.93%, 70.07%] attendu=50.99% lift=-0.99% q=0.9977 verdict=non concluant score_lift=11.58%
+- taille=3 | Ang3lFall#003 + Kaisen#9999 + Lox#728: matchs=6 win=50.00% ci95=[18.76%, 81.24%] attendu=52.04% lift=-2.04% q=0.9977 verdict=non concluant score_lift=30.75%
+- taille=3 | Hallux goûtu#MIAM + Xern0#EUW + demooo#0000: matchs=15 win=46.67% ci95=[24.81%, 69.88%] attendu=48.84% lift=-2.18% q=0.9977 verdict=non concluant score_lift=1.16%
+- taille=3 | Knut#crepe + barns200#7462 + demooo#0000: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=62.48% lift=-2.48% q=0.9977 verdict=non concluant score_lift=-2.85%
+- taille=3 | Hedarabe#GMK + SEIICHI#L0V3U + demooo#0000: matchs=12 win=50.00% ci95=[25.38%, 74.62%] attendu=52.58% lift=-2.58% q=0.9977 verdict=non concluant score_lift=-7.64%
+- taille=3 | 3ceraptor#EUW + Hallux goûtu#MIAM + demooo#0000: matchs=15 win=46.67% ci95=[24.81%, 69.88%] attendu=49.37% lift=-2.70% q=0.9977 verdict=non concluant score_lift=1.26%
+- taille=3 | Ang3lFall#003 + Hallux goûtu#MIAM + Lox#728: matchs=23 win=47.83% ci95=[29.24%, 67.04%] attendu=50.89% lift=-3.07% q=0.9977 verdict=non concluant score_lift=23.13%
+- taille=3 | 3ceraptor#EUW + Kaisen#9999 + demooo#0000: matchs=19 win=47.37% ci95=[27.33%, 68.29%] attendu=50.52% lift=-3.15% q=0.9977 verdict=non concluant score_lift=0.29%
+- taille=3 | Hedarabe#GMK + Knut#crepe + barns200#7462: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=63.26% lift=-3.26% q=0.9977 verdict=non concluant score_lift=7.38%
+- taille=3 | Knut#crepe + SEIICHI#L0V3U + barns200#7462: matchs=5 win=60.00% ci95=[23.07%, 88.24%] attendu=63.50% lift=-3.50% q=0.9977 verdict=non concluant score_lift=10.21%
+- taille=3 | 3ceraptor#EUW + Kaisen#9999 + Lagia#0102: matchs=17 win=47.06% ci95=[26.16%, 69.04%] attendu=51.18% lift=-4.13% q=0.9977 verdict=non concluant score_lift=5.53%
+- taille=3 | 3ceraptor#EUW + Ang3lFall#003 + demooo#0000: matchs=11 win=45.45% ci95=[21.27%, 71.99%] attendu=49.83% lift=-4.38% q=0.9977 verdict=non concluant score_lift=-4.28%
+- taille=3 | Ang3lFall#003 + Lox#728 + Xern0#EUW: matchs=11 win=45.45% ci95=[21.27%, 71.99%] attendu=49.87% lift=-4.42% q=0.9977 verdict=non concluant score_lift=20.01%
+- taille=3 | Ang3lFall#003 + Hallux goûtu#MIAM + demooo#0000: matchs=20 win=45.00% ci95=[25.82%, 65.79%] attendu=50.33% lift=-5.33% q=0.9977 verdict=non concluant score_lift=3.53%
+- taille=3 | Lox#728 + Xern0#EUW + demooo#0000: matchs=9 win=44.44% ci95=[18.88%, 73.34%] attendu=49.87% lift=-5.42% q=0.9977 verdict=non concluant score_lift=13.11%
+- taille=3 | Hallux goûtu#MIAM + Lox#728 + demooo#0000: matchs=20 win=45.00% ci95=[25.82%, 65.79%] attendu=50.89% lift=-5.89% q=0.9977 verdict=non concluant score_lift=13.14%
+- taille=3 | Hallux goûtu#MIAM + Lox#728 + Xern0#EUW: matchs=14 win=42.86% ci95=[21.38%, 67.41%] attendu=49.41% lift=-6.55% q=0.9977 verdict=non concluant score_lift=14.12%
+- taille=3 | Lagia#0102 + Lox#728 + demooo#0000: matchs=9 win=44.44% ci95=[18.88%, 73.34%] attendu=52.01% lift=-7.57% q=0.9977 verdict=non concluant score_lift=29.07%
+- taille=3 | Ang3lFall#003 + Xern0#EUW + demooo#0000: matchs=12 win=41.67% ci95=[19.33%, 68.05%] attendu=49.31% lift=-7.64% q=0.9977 verdict=non concluant score_lift=2.03%
+- taille=3 | 3ceraptor#EUW + Ang3lFall#003 + Kaisen#9999: matchs=7 win=42.86% ci95=[15.82%, 74.95%] attendu=50.52% lift=-7.67% q=0.9977 verdict=non concluant score_lift=9.29%
+- taille=3 | Hallux goûtu#MIAM + Kaisen#9999 + demooo#0000: matchs=19 win=42.11% ci95=[23.14%, 63.72%] attendu=51.02% lift=-8.91% q=0.9977 verdict=non concluant score_lift=2.06%
+- taille=3 | Hallux goûtu#MIAM + Lagia#0102 + Xern0#EUW: matchs=5 win=40.00% ci95=[11.76%, 76.93%] attendu=49.51% lift=-9.51% q=0.9977 verdict=non concluant score_lift=-10.98%
+- taille=3 | Ang3lFall#003 + Lox#728 + demooo#0000: matchs=12 win=41.67% ci95=[19.33%, 68.05%] attendu=51.35% lift=-9.68% q=0.9977 verdict=non concluant score_lift=17.87%
+- taille=3 | 3ceraptor#EUW + Hallux goûtu#MIAM + Kaisen#9999: matchs=13 win=38.46% ci95=[17.71%, 64.48%] attendu=50.06% lift=-11.60% q=0.9977 verdict=non concluant score_lift=3.94%
+- taille=3 | Gabriel#sau6 + Hallux goûtu#MIAM + Lox#728: matchs=5 win=40.00% ci95=[11.76%, 76.93%] attendu=52.48% lift=-12.48% q=0.9977 verdict=non concluant score_lift=19.74%
+- taille=3 | Hallux goûtu#MIAM + Kaisen#9999 + Lox#728: matchs=11 win=36.36% ci95=[15.17%, 64.62%] attendu=51.58% lift=-15.22% q=0.9977 verdict=non concluant score_lift=20.84%
+- taille=3 | Kaisen#9999 + Lox#728 + demooo#0000: matchs=8 win=25.00% ci95=[7.15%, 59.07%] attendu=52.04% lift=-27.04% q=0.9977 verdict=non concluant score_lift=15.83%

@@ -180,6 +180,7 @@ def fetch_matches_for_puuid(
     since_date: date,
     region: str,
     platform: str,
+    mode: str | None,
     api_key: str | None,
     rate_limiter: RateLimiter,
     output_dir: Path,
@@ -192,7 +193,10 @@ def fetch_matches_for_puuid(
     reached_older_match = False
 
     while True:
-        query = parse.urlencode({"size": PAGE_SIZE, "start": start})
+        query_params: dict[str, Any] = {"size": PAGE_SIZE, "start": start}
+        if mode:
+            query_params["mode"] = mode
+        query = parse.urlencode(query_params)
         url = f"{API_BASE_URL}/valorant/v4/by-puuid/matches/{region}/{platform}/{puuid}?{query}"
         log_callback(f"[{puuid}] Recuperation page start={start}...")
 
@@ -308,8 +312,20 @@ class FetchMatchesApp:
             row=3, column=0, columnspan=2, sticky="ew", padx=(0, 8)
         )
 
-        self.fetch_button = tk.Button(container, text="Lancer la recuperation", command=self.run_fetch)
-        self.fetch_button.grid(row=3, column=3, sticky="ew", pady=(10, 0))
+        button_row = tk.Frame(container)
+        button_row.grid(row=3, column=3, sticky="ew", pady=(10, 0))
+        button_row.columnconfigure(0, weight=1)
+        button_row.columnconfigure(1, weight=1)
+
+        self.fetch_button = tk.Button(button_row, text="Lancer la recuperation", command=self.run_fetch)
+        self.fetch_button.grid(row=0, column=0, sticky="ew")
+
+        self.fetch_custom_button = tk.Button(
+            button_row,
+            text="Recuperer les customs",
+            command=self.run_fetch_custom,
+        )
+        self.fetch_custom_button.grid(row=0, column=1, sticky="ew", padx=(8, 0))
 
         tk.Label(container, text="PUUIDs a recuperer (un par ligne)").grid(
             row=4, column=0, columnspan=4, sticky="w", pady=(12, 0)
@@ -361,6 +377,12 @@ class FetchMatchesApp:
             self.root.after(200, self.flush_log_queue)
 
     def run_fetch(self) -> None:
+        self._start_fetch(mode=None)
+
+    def run_fetch_custom(self) -> None:
+        self._start_fetch(mode="custom")
+
+    def _start_fetch(self, mode: str | None) -> None:
         try:
             if self.is_running:
                 raise ValueError("Une recuperation est deja en cours.")
@@ -377,14 +399,19 @@ class FetchMatchesApp:
 
             self.is_running = True
             self.fetch_button.config(state="disabled")
-            self.log(f"Demarrage de la recuperation pour {len(puuids)} compte(s) depuis {since_date.isoformat()}.")
+            self.fetch_custom_button.config(state="disabled")
+            mode_label = mode or "tous modes"
+            self.log(
+                f"Demarrage de la recuperation pour {len(puuids)} compte(s) depuis {since_date.isoformat()} "
+                f"(mode={mode_label})."
+            )
             self.log(f"Limite configuree: {MAX_REQUESTS_PER_MINUTE} requetes par minute maximum.")
             self.log(f"Dossier de sortie: {output_dir.resolve()}")
             self.log("L'interface reste active pendant les attentes de rate limit.")
 
             worker = Thread(
                 target=self._run_fetch_worker,
-                args=(since_date, puuids, output_dir, region, platform, api_key),
+                args=(since_date, puuids, output_dir, region, platform, mode, api_key),
                 daemon=True,
             )
             worker.start()
@@ -399,6 +426,7 @@ class FetchMatchesApp:
         output_dir: Path,
         region: str,
         platform: str,
+        mode: str | None,
         api_key: str | None,
     ) -> None:
         try:
@@ -412,6 +440,7 @@ class FetchMatchesApp:
                     since_date=since_date,
                     region=region,
                     platform=platform,
+                    mode=mode,
                     api_key=api_key,
                     rate_limiter=rate_limiter,
                     output_dir=output_dir,
@@ -439,6 +468,7 @@ class FetchMatchesApp:
     def _finish_run(self) -> None:
         self.is_running = False
         self.fetch_button.config(state="normal")
+        self.fetch_custom_button.config(state="normal")
 
 
 def main() -> None:

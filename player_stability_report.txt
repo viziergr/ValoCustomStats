@@ -1,0 +1,89 @@
+Stabilite des joueurs
+Filtre min_matches: 10
+Joueurs analyses: 18
+
+Top stabilite
+- autostopom#al7qp: label=En baisse avg_score=5267.1 std=840.3 cv=0.160 recent_delta=-17.91%
+- SEIICHI#L0V3U: label=En baisse avg_score=5168.7 std=1189.9 cv=0.230 recent_delta=-25.24%
+- Knut#crepe: label=En baisse avg_score=4615.6 std=1285.6 cv=0.279 recent_delta=-14.08%
+- Hedarabe#GMK: label=En baisse avg_score=4019.3 std=1151.8 cv=0.287 recent_delta=-18.92%
+- Kaisen#9999: label=En baisse avg_score=4388.0 std=1359.4 cv=0.310 recent_delta=-26.97%
+- demooo#0000: label=En progression avg_score=5538.6 std=1837.1 cv=0.332 recent_delta=18.58%
+- Ghibleee#1312: label=En baisse avg_score=1689.3 std=587.1 cv=0.348 recent_delta=-29.37%
+- Tamokime#PISS: label=En progression avg_score=1979.6 std=729.3 cv=0.368 recent_delta=36.63%
+- Natew#EUW: label=Plutot stable avg_score=4649.0 std=1727.2 cv=0.372 recent_delta=-7.18%
+- Ang3lFall#003: label=En progression avg_score=2245.8 std=836.9 cv=0.373 recent_delta=28.75%
+
+Top explosivite
+- Lox#728: label=Tres explosif avg_score=3730.2 std=2485.2 cv=0.666 recent_delta=92.44%
+- Xern0#EUW: label=Tres explosif avg_score=4030.8 std=2325.1 cv=0.577 recent_delta=-21.94%
+- Jesus Christ#1707: label=Tres explosif avg_score=1421.0 std=733.5 cv=0.516 recent_delta=-14.06%
+- THE DOMINANT ONE#ONTOP: label=Tres explosif avg_score=1950.7 std=896.7 cv=0.460 recent_delta=-18.30%
+- myo#mezzo: label=Tres explosif avg_score=2006.3 std=905.3 cv=0.451 recent_delta=5.99%
+- 3ceraptor#EUW: label=Tres explosif avg_score=3152.1 std=1390.7 cv=0.441 recent_delta=33.57%
+- Hallux goûtu#MIAM: label=Tres explosif avg_score=3568.8 std=1528.1 cv=0.428 recent_delta=-4.26%
+- Lagia#0102: label=Plutot stable avg_score=4069.0 std=1530.1 cv=0.376 recent_delta=-5.35%
+- Ang3lFall#003: label=En progression avg_score=2245.8 std=836.9 cv=0.373 recent_delta=28.75%
+- Natew#EUW: label=Plutot stable avg_score=4649.0 std=1727.2 cv=0.372 recent_delta=-7.18%
+
+Meilleures tendances recentes
+- Lox#728: label=Tres explosif avg_score=3730.2 std=2485.2 cv=0.666 recent_delta=92.44%
+- Tamokime#PISS: label=En progression avg_score=1979.6 std=729.3 cv=0.368 recent_delta=36.63%
+- 3ceraptor#EUW: label=Tres explosif avg_score=3152.1 std=1390.7 cv=0.441 recent_delta=33.57%
+- Ang3lFall#003: label=En progression avg_score=2245.8 std=836.9 cv=0.373 recent_delta=28.75%
+- demooo#0000: label=En progression avg_score=5538.6 std=1837.1 cv=0.332 recent_delta=18.58%
+- myo#mezzo: label=Tres explosif avg_score=2006.3 std=905.3 cv=0.451 recent_delta=5.99%
+- Hallux goûtu#MIAM: label=Tres explosif avg_score=3568.8 std=1528.1 cv=0.428 recent_delta=-4.26%
+- Lagia#0102: label=Plutot stable avg_score=4069.0 std=1530.1 cv=0.376 recent_delta=-5.35%
+- Natew#EUW: label=Plutot stable avg_score=4649.0 std=1727.2 cv=0.372 recent_delta=-7.18%
+- Jesus Christ#1707: label=Tres explosif avg_score=1421.0 std=733.5 cv=0.516 recent_delta=-14.06%
+
+Pires tendances recentes
+- Ghibleee#1312: label=En baisse avg_score=1689.3 std=587.1 cv=0.348 recent_delta=-29.37%
+- Kaisen#9999: label=En baisse avg_score=4388.0 std=1359.4 cv=0.310 recent_delta=-26.97%
+- SEIICHI#L0V3U: label=En baisse avg_score=5168.7 std=1189.9 cv=0.230 recent_delta=-25.24%
+- Xern0#EUW: label=Tres explosif avg_score=4030.8 std=2325.1 cv=0.577 recent_delta=-21.94%
+- Hedarabe#GMK: label=En baisse avg_score=4019.3 std=1151.8 cv=0.287 recent_delta=-18.92%
+- THE DOMINANT ONE#ONTOP: label=Tres explosif avg_score=1950.7 std=896.7 cv=0.460 recent_delta=-18.30%
+- autostopom#al7qp: label=En baisse avg_score=5267.1 std=840.3 cv=0.160 recent_delta=-17.91%
+- Knut#crepe: label=En baisse avg_score=4615.6 std=1285.6 cv=0.279 recent_delta=-14.08%
+- Jesus Christ#1707: label=Tres explosif avg_score=1421.0 std=733.5 cv=0.516 recent_delta=-14.06%
+- Natew#EUW: label=Plutot stable avg_score=4649.0 std=1727.2 cv=0.372 recent_delta=-7.18%
+
+Detail complet
+- autostopom#al7qp: matchs=19 label=En baisse avg_score=5267.1 cv=0.160 ci95=[4889.3, 5644.9] recent_delta=-17.91% best=7330 worst=4034
+  La moyenne recente est nettement en dessous de la moyenne historique.
+- SEIICHI#L0V3U: matchs=13 label=En baisse avg_score=5168.7 cv=0.230 ci95=[4521.8, 5815.5] recent_delta=-25.24% best=7430 worst=3125
+  La moyenne recente est nettement en dessous de la moyenne historique.
+- Knut#crepe: matchs=10 label=En baisse avg_score=4615.6 cv=0.279 ci95=[3818.8, 5412.4] recent_delta=-14.08% best=7257 worst=2939
+  La moyenne recente est nettement en dessous de la moyenne historique.
+- Hedarabe#GMK: matchs=32 label=En baisse avg_score=4019.3 cv=0.287 ci95=[3620.2, 4418.4] recent_delta=-18.92% best=6403 worst=2083
+  La moyenne recente est nettement en dessous de la moyenne historique.
+- Kaisen#9999: matchs=70 label=En baisse avg_score=4388.0 cv=0.310 ci95=[4069.5, 4706.4] recent_delta=-26.97% best=8931 worst=2300
+  La moyenne recente est nettement en dessous de la moyenne historique.
+- demooo#0000: matchs=128 label=En progression avg_score=5538.6 cv=0.332 ci95=[5220.4, 5856.9] recent_delta=18.58% best=9725 worst=1361
+  La moyenne recente est nettement au-dessus de la moyenne historique.
+- Ghibleee#1312: matchs=16 label=En baisse avg_score=1689.3 cv=0.348 ci95=[1401.7, 1977.0] recent_delta=-29.37% best=2767 worst=603
+  La moyenne recente est nettement en dessous de la moyenne historique.
+- Tamokime#PISS: matchs=25 label=En progression avg_score=1979.6 cv=0.368 ci95=[1693.8, 2265.5] recent_delta=36.63% best=4005 worst=993
+  La moyenne recente est nettement au-dessus de la moyenne historique.
+- Natew#EUW: matchs=49 label=Plutot stable avg_score=4649.0 cv=0.372 ci95=[4165.3, 5132.6] recent_delta=-7.18% best=8687 worst=403
+  Profil intermediaire avec une variance presente mais pas extreme.
+- Ang3lFall#003: matchs=63 label=En progression avg_score=2245.8 cv=0.373 ci95=[2039.1, 2452.5] recent_delta=28.75% best=4645 worst=681
+  La moyenne recente est nettement au-dessus de la moyenne historique.
+- Lagia#0102: matchs=72 label=Plutot stable avg_score=4069.0 cv=0.376 ci95=[3715.6, 4422.5] recent_delta=-5.35% best=8069 worst=1140
+  Profil intermediaire avec une variance presente mais pas extreme.
+- Hallux goûtu#MIAM: matchs=85 label=Tres explosif avg_score=3568.8 cv=0.428 ci95=[3243.9, 3893.6] recent_delta=-4.26% best=7551 worst=348
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
+- 3ceraptor#EUW: matchs=48 label=Tres explosif avg_score=3152.1 cv=0.441 ci95=[2758.7, 3545.6] recent_delta=33.57% best=6400 worst=0
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
+- myo#mezzo: matchs=120 label=Tres explosif avg_score=2006.3 cv=0.451 ci95=[1844.3, 2168.2] recent_delta=5.99% best=4639 worst=387
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
+- THE DOMINANT ONE#ONTOP: matchs=55 label=Tres explosif avg_score=1950.7 cv=0.460 ci95=[1713.8, 2187.7] recent_delta=-18.30% best=4272 worst=548
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
+- Jesus Christ#1707: matchs=11 label=Tres explosif avg_score=1421.0 cv=0.516 ci95=[987.5, 1854.5] recent_delta=-14.06% best=2646 worst=363
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
+- Xern0#EUW: matchs=41 label=Tres explosif avg_score=4030.8 cv=0.577 ci95=[3319.0, 4742.5] recent_delta=-21.94% best=11923 worst=755
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
+- Lox#728: matchs=101 label=Tres explosif avg_score=3730.2 cv=0.666 ci95=[3245.5, 4214.9] recent_delta=92.44% best=10920 worst=105
+  Le joueur alterne plus fortement entre gros matchs et matchs faibles.
